@@ -96,7 +96,9 @@ private fun EditBody(state: EditUiState, viewModel: EditViewModel, onCancel: () 
         Box(Modifier.weight(1f).fillMaxWidth()) {
             if (state.loading) CircularProgressIndicator(Modifier.align(Alignment.Center)) else EditPreview(state, viewModel)
         }
-        if (!state.loading) EditTools(state, viewModel)
+        if (!state.loading) {
+            EditTools(state.recipe, state.tool, state.cropShape, state.filterThumbnails, viewModel, onSelectTool = viewModel::selectTool)
+        }
     }
 }
 
