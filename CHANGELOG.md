@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.1 — 2026-11-28
+
+- Fixed a dark outline around the eikon icon in the Android app drawer. The adaptive icon now uses an opaque background that follows the launcher's icon shape.
+
 ## 1.3.0 — 2026-10-22
 
 - **The text OCR finds in a photo can now be selected and copied where it is actually written**, zoomed in on the photo itself (long-press and drag, the system's own copy menu), not only read as one block in the info panel, which still works exactly as before. Analysis now also boxes each recognized word (`media_ocr_word`, database version 11); the viewer lines an invisible, stretched-to-fit copy of each line up over the picture inside a `SelectionContainer`, one selectable per line, because Compose puts a line break between every two selectables when it copies (per word, a copied sentence would come out one word per line). Only over the photo as it was taken, not a cropped, straightened or rotated edit of it, since the boxes no longer line up with one. **Photos whose text was already read go back in the text step's queue once** (the migration to version 11 forgets that step for them, and only for them; photos where no text was found are not read again), because their text has no boxes yet: until the analysis has read them again, which takes seconds per photo, there is nothing to select on them, and Settings counts them as not done. **Not tried on a device yet**: sizing each line's invisible text to the box OCR found depends on real font rendering, and dragging a selection handle has to politely lose to the photo's own pinch/pan, which were only exercised against each other, not against this.
