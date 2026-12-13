@@ -14,7 +14,7 @@
 
     <!-- Permissions -->
     <string name="permission_title">Tavi fotoattēli paliek tavā ierīcē</string>
-    <string name="permission_body">eikon ir nepieciešama piekļuve taviem fotoattēliem un video, lai tos rādītu. Tie paliek tavā ierīcē: nekas netiek augšupielādēts, ja vien tu neiestatīsi dublēšanu uz savu serveri.</string>
+    <string name="permission_body">Echoes Gallery ir nepieciešama piekļuve taviem fotoattēliem un video, lai tos rādītu. Tie paliek tavā ierīcē: nekas netiek augšupielādēts, ja vien tu neiestatīsi dublēšanu uz savu serveri.</string>
     <string name="permission_grant">Atļaut piekļuvi</string>
     <string name="permission_denied">Piekļuve tika liegta. Tu vari to atļaut sistēmas iestatījumos.</string>
     <string name="permission_open_settings">Atvērt iestatījumus</string>
@@ -125,11 +125,11 @@
     <string name="theme_light">Gaišs</string>
     <string name="theme_dark">Tumšs</string>
     <string name="settings_privacy">Privātums</string>
-    <string name="settings_privacy_body">eikon darbojas tavā ierīcē. Tam nav konta un nav lietojuma analītikas, un tā dati ir izslēgti no Android dublējumkopijām.\n\nTavi fotoattēli nekad netiek kopēti: eikon uztur lokālu indeksu ar failu datiem (nosaukums, datums, izmērs, mape), lai bibliotēka atvērtos uzreiz. Izdzēšot lietotni, tiek izdzēsts arī indekss.</string>
+    <string name="settings_privacy_body">Echoes Gallery darbojas tavā ierīcē. Tam nav konta un nav lietojuma analītikas, un tā dati ir izslēgti no Android dublējumkopijām.\n\nTavi fotoattēli nekad netiek kopēti: Echoes Gallery uztur lokālu indeksu ar failu datiem (nosaukums, datums, izmērs, mape), lai bibliotēka atvērtos uzreiz. Izdzēšot lietotni, tiek izdzēsts arī indekss.</string>
     <string name="settings_storage_encrypted">Bibliotēkas datubāze (indekss, albumi, labojumi, parakstu teksti un analīzes atradumi) šajā tālrunī ir šifrēta ar AES-256. Tās atslēgu glabā Android Keystore.</string>
-    <string name="settings_storage_not_encrypted">Neizdevās šifrēt bibliotēkas datubāzi (%1$s), tāpēc tā joprojām ir glabāta nešifrēta. eikon mēģina vēlreiz katrā palaišanas reizē.</string>
+    <string name="settings_storage_not_encrypted">Neizdevās šifrēt bibliotēkas datubāzi (%1$s), tāpēc tā joprojām ir glabāta nešifrēta. Echoes Gallery mēģina vēlreiz katrā palaišanas reizē.</string>
     <string name="settings_storage_reset_title">Bibliotēkas datubāze sākta no jauna</string>
-    <string name="settings_storage_reset">Atslēga, kas aizsargāja bibliotēkas datubāzi, tika zaudēta, tāpēc eikon bija jāizveido jauna. Tevis pievienotie albumi, labojumi, parakstu teksti un vārdi ir pazuduši. Tavi fotoattēli ir neskarti, un analīze tiks palaista vēlreiz.</string>
+    <string name="settings_storage_reset">Atslēga, kas aizsargāja bibliotēkas datubāzi, tika zaudēta, tāpēc Echoes Gallery bija jāizveido jauna. Tevis pievienotie albumi, labojumi, parakstu teksti un vārdi ir pazuduši. Tavi fotoattēli ir neskarti, un analīze tiks palaista vēlreiz.</string>
     <string name="settings_storage_reset_ok">Sapratu</string>
     <string name="settings_about">Par lietotni</string>
     <string name="settings_licenses">Atvērtā koda licences</string>
@@ -246,7 +246,7 @@
     <string name="setting_lock_hidden">Pieprasīt autentifikāciju sadaļai „Paslēptie”</string>
     <string name="setting_lock_trash">Pieprasīt autentifikāciju sadaļai „Nesen dzēstie”</string>
     <string name="setting_show_hidden">Rādīt „Paslēptie” kolekcijās</string>
-    <string name="setting_secure_screens">Slēpt eikon nesenajās lietotnēs un bloķēt ekrānuzņēmumus</string>
+    <string name="setting_secure_screens">Slēpt Echoes Gallery nesenajās lietotnēs un bloķēt ekrānuzņēmumus</string>
     <string name="settings_security_body">Paslēptie vienumi netiek iekļauti bibliotēkā, kolekcijās un meklēšanā, un „Paslēpto” atvēršanai tiek prasīts tavs pirksta nospiedums, seja vai ekrāna bloķēšana. Paši faili nav šifrēti un paliek tālruņa parastajā krātuvē, kur citas lietotnes ar piekļuvi fotoattēliem tos joprojām var redzēt.</string>
 
     <!-- Search -->
@@ -276,7 +276,7 @@
     <string name="setting_analyze_places">Atrast fotoattēlus pēc vietas</string>
     <string name="setting_analyze_semantic">Atrast fotoattēlus pēc tā, ko tie rāda</string>
     <string name="setting_analyze_people">Atrast cilvēkus fotoattēlos</string>
-    <string name="setting_analyze_people_note">Sejas tiek atrastas un salīdzinātas tikai šajā tālrunī. Nekas par seju to nekad neatstāj, un eikon nekad nemēģina nevienu atpazīt: tas tikai grupē sejas, kas ir līdzīgas, un grupām vārdus dod tu.</string>
+    <string name="setting_analyze_people_note">Sejas tiek atrastas un salīdzinātas tikai šajā tālrunī. Nekas par seju to nekad neatstāj, un Echoes Gallery nekad nemēģina nevienu atpazīt: tas tikai grupē sejas, kas ir līdzīgas, un grupām vārdus dod tu.</string>
     <string name="setting_analyze_duplicates">Atrast dublētus fotoattēlus</string>
     <string name="setting_analyze_text">Atrast tekstu fotoattēlos</string>
     <string name="analysis_location_permission">Android slēpj no lietotnēm, kur fotoattēli uzņemti, līdz tu to atļauj.</string>
@@ -308,7 +308,7 @@
     <string name="person_remove_from_people">Nav seja</string>
     <string name="people_show_hidden">Rādīt paslēptos cilvēkus (%1$d)</string>
     <string name="people_hide_hidden">Slēpt paslēptos cilvēkus</string>
-    <string name="people_empty_off">Cilvēki ir izslēgti. Ieslēdz „Atrast cilvēkus fotoattēlos” sadaļā Iestatījumi, Analīze, un eikon sagrupēs atrastās sejas. Viss paliek šajā tālrunī.</string>
+    <string name="people_empty_off">Cilvēki ir izslēgti. Ieslēdz „Atrast cilvēkus fotoattēlos” sadaļā Iestatījumi, Analīze, un Echoes Gallery sagrupēs atrastās sejas. Viss paliek šajā tālrunī.</string>
     <string name="people_empty_working">Sejas vēl nav atrastas (analizēti %1$d %% tavu fotoattēlu). Analīze darbojas fonā uzlādes laikā.</string>
     <string name="people_empty_done">Tavos fotoattēlos sejas netika atrastas.</string>
     <string name="people_go_settings">Atvērt iestatījumus</string>
@@ -347,9 +347,9 @@
     <string name="collection_places">Vietas</string>
     <string name="places_map_note">Tikai valstu kontūras un lielāko pilsētu nosaukumi: kartes attēli netiek lejupielādēti, un neviena pozīcija nekad neatstāj tālruni. Lai tuvinātu, savelc pirkstus vai veic dubultskārienu, pieskaries marķierim, lai redzētu tā fotoattēlus.</string>
     <string name="places_map_description">Karte ar vietām, kur uzņemti tavi fotoattēli, ar marķieriem fotoattēlu grupām</string>
-    <string name="places_empty_off">Vietas ir izslēgtas. Ieslēdz „Atrast fotoattēlus pēc vietas” sadaļā Iestatījumi, Analīze, un eikon bezsaistē noteiks, kur uzņemti tavi fotoattēli, pēc to GPS datiem.</string>
+    <string name="places_empty_off">Vietas ir izslēgtas. Ieslēdz „Atrast fotoattēlus pēc vietas” sadaļā Iestatījumi, Analīze, un Echoes Gallery bezsaistē noteiks, kur uzņemti tavi fotoattēli, pēc to GPS datiem.</string>
     <string name="places_empty_working">Vietas vēl nav atrastas (analizēti %1$d %% tavu fotoattēlu). Analīze darbojas fonā uzlādes laikā.</string>
-    <string name="places_empty_done">Nevienam no taviem fotoattēliem nav pozīcijas, vai arī eikon var nebūt atļaujas lasīt fotoattēlu atrašanās vietas (Iestatījumi, Analīze).</string>
+    <string name="places_empty_done">Nevienam no taviem fotoattēliem nav pozīcijas, vai arī Echoes Gallery var nebūt atļaujas lasīt fotoattēlu atrašanās vietas (Iestatījumi, Analīze).</string>
     <string name="section_places">Vietas un ceļojumi</string>
 
     <!-- Trips -->
@@ -363,7 +363,7 @@
         <item quantity="one">%d diena</item>
         <item quantity="other">%d dienas</item>
     </plurals>
-    <string name="trips_empty">Ceļojumi netika atrasti. Ceļojums ir dienu virkne ar vismaz 10 fotoattēliem, kas pavadīta vismaz 100 km attālumā no vietas, kur uzņem lielāko daļu tavu fotoattēlu. Tam eikon ir vajadzīgas fotoattēlu pozīcijas: ieslēdz „Atrast fotoattēlus pēc vietas” sadaļā Iestatījumi, Analīze.</string>
+    <string name="trips_empty">Ceļojumi netika atrasti. Ceļojums ir dienu virkne ar vismaz 10 fotoattēliem, kas pavadīta vismaz 100 km attālumā no vietas, kur uzņem lielāko daļu tavu fotoattēlu. Tam Echoes Gallery ir vajadzīgas fotoattēlu pozīcijas: ieslēdz „Atrast fotoattēlus pēc vietas” sadaļā Iestatījumi, Analīze.</string>
 
     <!-- Duplicates and similar shots -->
     <string name="section_cleanup">Sakārtošana</string>
@@ -371,7 +371,7 @@
     <string name="collection_similar">Līdzīgi kadri</string>
     <string name="duplicates_title">Dublikāti</string>
     <string name="similar_title">Līdzīgi kadri</string>
-    <string name="duplicates_note">eikon tos tikai atrod. Nekas netiek noņemts, kamēr tu neapstiprini paša Android dialoglodziņā, un noņemtie fotoattēli nonāk sadaļā „Nesen dzēstie”, kur tu vari tos atjaunot. Ja fotoattēls, ko esi pievienojis albumiem, ir kopēts: kopija, ko paturi, pievienojas šiem albumiem.</string>
+    <string name="duplicates_note">Echoes Gallery tos tikai atrod. Nekas netiek noņemts, kamēr tu neapstiprini paša Android dialoglodziņā, un noņemtie fotoattēli nonāk sadaļā „Nesen dzēstie”, kur tu vari tos atjaunot. Ja fotoattēls, ko esi pievienojis albumiem, ir kopēts: kopija, ko paturi, pievienojas šiem albumiem.</string>
     <plurals name="duplicate_exact">
         <item quantity="zero">%d identisku failu</item>
         <item quantity="one">%d identisks fails</item>
@@ -402,7 +402,7 @@
     <string name="duplicate_marked">Tiks pārvietots</string>
     <string name="duplicate_dismiss">Tie nav dublikāti</string>
     <string name="similar_dismiss">Tie nav līdzīgi</string>
-    <string name="duplicates_empty_off">Dublikāti ir izslēgti. Ieslēdz „Atrast dublētus fotoattēlus” sadaļā Iestatījumi, Analīze. eikon veido tavu fotoattēlu pirkstu nospiedumus tikai šajā tālrunī, bez jebkāda modeļa.</string>
+    <string name="duplicates_empty_off">Dublikāti ir izslēgti. Ieslēdz „Atrast dublētus fotoattēlus” sadaļā Iestatījumi, Analīze. Echoes Gallery veido tavu fotoattēlu pirkstu nospiedumus tikai šajā tālrunī, bez jebkāda modeļa.</string>
     <string name="similar_empty_off">Līdzīgiem kadriem nepieciešams „Atrast fotoattēlus pēc tā, ko tie rāda” sadaļā Iestatījumi, Analīze: tas salīdzina, ko rāda katrs fotoattēls, fotoattēliem, kas uzņemti divu minūšu laikā viens no otra.</string>
     <string name="duplicates_empty_working">Vēl nekas nav atrasts (analizēti %1$d %%). Analīze darbojas fonā uzlādes laikā.</string>
     <string name="duplicates_empty_done">Dublikāti netika atrasti.</string>
@@ -431,7 +431,7 @@
     <string name="memory_replay">Atskaņot vēlreiz</string>
     <string name="memory_reset">Atsaukt manas izvēles</string>
     <string name="memory_done">Gatavs. Savas izvēles tu vari atsaukt Atmiņu izvēlnē.</string>
-    <string name="memories_empty">Atmiņu vēl nav. eikon tās veido no datumiem, ceļojumiem, gadalaikiem un tevis nosauktajiem cilvēkiem: „Šajā dienā”, „Pirms gada”, ceļojumi un nedēļas nogales prom no mājām, gadalaiks, kāds noteiktā gadā. Ceļojumiem un nedēļas nogalēm vajadzīgas Vietas, cilvēkiem vajadzīgi Cilvēki (Iestatījumi, Analīze). Nekas neatstāj tālruni.</string>
+    <string name="memories_empty">Atmiņu vēl nav. Echoes Gallery tās veido no datumiem, ceļojumiem, gadalaikiem un tevis nosauktajiem cilvēkiem: „Šajā dienā”, „Pirms gada”, ceļojumi un nedēļas nogales prom no mājām, gadalaiks, kāds noteiktā gadā. Ceļojumiem un nedēļas nogalēm vajadzīgas Vietas, cilvēkiem vajadzīgi Cilvēki (Iestatījumi, Analīze). Nekas neatstāj tālruni.</string>
     <string name="memories_note">Veidotas no datumiem, vietām un nosauktiem cilvēkiem pēc vienkāršiem noteikumiem; mūzikas nav, un fotoattēli tiek izvēlēti pēc izlases, izmēra un sejām, nevis pēc tā, cik labi tie izskatās.</string>
     <string name="memory_no_photos">Šai atmiņai vairs nav fotoattēlu, ko rādīt.</string>
 
@@ -533,7 +533,7 @@
     <string name="caption_edit">Rediģēt parakstu</string>
     <string name="caption_title">Paraksts</string>
     <string name="caption_hint">Daži vārdi par šo fotoattēlu</string>
-    <string name="caption_note">Tiek glabāts tikai eikon; fotoattēla fails netiek mainīts. Meklēšana to atrod.</string>
+    <string name="caption_note">Tiek glabāts tikai Echoes Gallery; fotoattēla fails netiek mainīts. Meklēšana to atrod.</string>
     <string name="date_change">Mainīt datumu un laiku</string>
     <string name="date_revert">Atjaunot sākotnējo datumu</string>
     <string name="date_time_title">Diennakts laiks</string>
@@ -549,7 +549,7 @@
     <string name="info_map_description">Neliela karte, kas rāda, kur fotoattēls uzņemts</string>
     <string name="metadata_done">Gatavs. Fotoattēls tagad norāda šo; oriģināls ir saglabāts, lai tu varētu to atjaunot.</string>
     <string name="metadata_not_writable">Šāda veida failu nevar mainīt.</string>
-    <string name="metadata_needs_permission">Lai mainītu fotoattēla datumu vai atrašanās vietu, eikon ir jāspēj nolasīt, kur fotoattēli uzņemti: citādi Android tam rāda kopiju bez atrašanās vietas, un saglabāšana to izdzēstu.</string>
+    <string name="metadata_needs_permission">Lai mainītu fotoattēla datumu vai atrašanās vietu, Echoes Gallery ir jāspēj nolasīt, kur fotoattēli uzņemti: citādi Android tam rāda kopiju bez atrašanās vietas, un saglabāšana to izdzēstu.</string>
     <string name="metadata_nothing_to_revert">Nav ko atjaunot.</string>
     <string name="metadata_interrupted">Iepriekšēja šī fotoattēla maiņa netika pabeigta. Tā oriģināls ir saglabāts: atjauno to, pirms maini ko citu.</string>
     <string name="metadata_failed">Izmaiņa nesanāca. Fotoattēls tika atgriezts tieši tāds, kāds tas bija.</string>
@@ -591,7 +591,7 @@
 
     <!-- Backup to your own server -->
     <string name="backup_title">Dublēšana uz savu serveri</string>
-    <string name="backup_intro">Kopē tavus fotoattēlus un video uz serveri, ko tu uztur pats, izmantojot šifrētu savienojumu. Nekas neatstāj šo tālruni, kamēr tu neieslēdz dublēšanu, viss iet tikai uz zemāk norādīto serveri, un eikon nekad neizdzēš un nemaina neko tajā. Parole vai atslēga tiek glabāta šifrēta Android Keystore.</string>
+    <string name="backup_intro">Kopē tavus fotoattēlus un video uz serveri, ko tu uztur pats, izmantojot šifrētu savienojumu. Nekas neatstāj šo tālruni, kamēr tu neieslēdz dublēšanu, viss iet tikai uz zemāk norādīto serveri, un Echoes Gallery nekad neizdzēš un nemaina neko tajā. Parole vai atslēga tiek glabāta šifrēta Android Keystore.</string>
     <string name="backup_kind_immich">Immich (arī tas, ko instalē Umbrel)</string>
     <string name="backup_kind_nextcloud">Nextcloud vai jebkurš WebDAV serveris</string>
     <string name="backup_address">Servera adrese (https://…)</string>
@@ -648,34 +648,34 @@
     <string name="backup_retry_refused">Mēģināt vēlreiz noraidītos</string>
 
     <!-- Network consent -->
-    <string name="network_allow">Atļaut eikon izmantot internetu</string>
-    <string name="network_allow_note">Izslēgts, kamēr tu neieslēdz. eikon izmanto tīklu tikai, lai kopētu tavus fotoattēlus uz zemāk norādīto serveri, un tikai pēc tam, kad esi iestatījis serveri un ieslēdzis dublēšanu. Kad tas ir izslēgts, nekas nevar nekur savienoties.</string>
-    <string name="settings_privacy_network">eikon var iet tiešsaistē tikai vienam nolūkam: neobligātai tavu fotoattēlu dublēšanai uz serveri, ko tu uztur pats. Tā ir izslēgta, līdz tu to atļauj (Iestatījumi, Dublēšana) un iestati serveri. Nav lietojuma analītikas, nav reklāmu, nav kontu, nav Google pakalpojumu un nav mūsu mākoņa: tāda nav.</string>
+    <string name="network_allow">Atļaut Echoes Gallery izmantot internetu</string>
+    <string name="network_allow_note">Izslēgts, kamēr tu neieslēdz. Echoes Gallery izmanto tīklu tikai, lai kopētu tavus fotoattēlus uz zemāk norādīto serveri, un tikai pēc tam, kad esi iestatījis serveri un ieslēdzis dublēšanu. Kad tas ir izslēgts, nekas nevar nekur savienoties.</string>
+    <string name="settings_privacy_network">Echoes Gallery var iet tiešsaistē tikai vienam nolūkam: neobligātai tavu fotoattēlu dublēšanai uz serveri, ko tu uztur pats. Tā ir izslēgta, līdz tu to atļauj (Iestatījumi, Dublēšana) un iestati serveri. Nav lietojuma analītikas, nav reklāmu, nav kontu, nav Google pakalpojumu un nav mūsu mākoņa: tāda nav.</string>
 
     <!-- First-run screens -->
     <string name="onboarding_intro_title">Tavi fotoattēli, tavā tālrunī</string>
-    <string name="onboarding_intro_body">eikon ir fotoattēlu un video galerija operētājsistēmai Android. Tā rāda attēlus, ko tavs tālrunis jau glabā, atrod tos pēc datuma, vietas, cilvēkiem vai tā, ko tie rāda, un rediģē tos, nekad neskarot oriģinālus.</string>
+    <string name="onboarding_intro_body">Echoes Gallery ir fotoattēlu un video galerija operētājsistēmai Android. Tā rāda attēlus, ko tavs tālrunis jau glabā, atrod tos pēc datuma, vietas, cilvēkiem vai tā, ko tie rāda, un rediģē tos, nekad neskarot oriģinālus.</string>
     <string name="onboarding_point_local">Viss paliek šajā ierīcē. Nav konta, nav lietojuma analītikas, nav reklāmu.</string>
     <string name="onboarding_point_independent">Tā nepaļaujas uz neko ārpus tava tālruņa: nav Google pakalpojumu, nav mākoņa, nav trešo pušu serveru.</string>
     <string name="onboarding_point_yours">Ja vēlies dublējumkopiju, tā iet tikai uz serveri, ko tu uztur pats, un tikai tad, ja to iestati.</string>
     <string name="onboarding_next">Tālāk</string>
     <string name="onboarding_start">Sākt</string>
     <string name="onboarding_page">%1$d. lappuse no %2$d</string>
-    <string name="onboarding_permissions_title">Ko eikon lūdz un kāpēc</string>
+    <string name="onboarding_permissions_title">Ko Echoes Gallery lūdz un kāpēc</string>
     <string name="onboarding_permissions_intro">Nepieciešama ir tikai pirmā. Jebkuru no tām vari mainīt vēlāk Iestatījumos vai tālruņa iestatījumos.</string>
     <string name="onboarding_perm_media_title">Fotoattēli un video</string>
-    <string name="onboarding_perm_media_body">Lai eikon varētu rādīt tavu bibliotēku. Tā lasa failus tur, kur Android tos jau glabā, un nekopē tos nekur. Ja vēlies, vari atļaut tikai dažus fotoattēlus.</string>
+    <string name="onboarding_perm_media_body">Lai Echoes Gallery varētu rādīt tavu bibliotēku. Tā lasa failus tur, kur Android tos jau glabā, un nekopē tos nekur. Ja vēlies, vari atļaut tikai dažus fotoattēlus.</string>
     <string name="onboarding_perm_location_title">Fotoattēlu atrašanās vietas (neobligāti)</string>
-    <string name="onboarding_perm_location_body">Android slēpj no lietotnēm, kur fotoattēls uzņemts, ja vien tu to neatļauj. eikon to izmanto, lai rādītu fotoattēla vietu bezsaistes kartē un meklētu pēc vietas. Vietas tiek aprēķinātas tālrunī: neviena pozīcija netiek sūtīta nekur.</string>
+    <string name="onboarding_perm_location_body">Android slēpj no lietotnēm, kur fotoattēls uzņemts, ja vien tu to neatļauj. Echoes Gallery to izmanto, lai rādītu fotoattēla vietu bezsaistes kartē un meklētu pēc vietas. Vietas tiek aprēķinātas tālrunī: neviena pozīcija netiek sūtīta nekur.</string>
     <string name="onboarding_perm_network_title">Internets (neobligāti)</string>
-    <string name="onboarding_perm_network_body">Tiek izmantots vienam nolūkam: tavu fotoattēlu kopēšanai uz serveri, ko tu uztur pats (Immich, Nextcloud), ja to kādreiz iestatīsi. Citādi eikon nekad nesavienojas ne ar ko. Tas ir izslēgts, līdz tu to ieslēdz šeit, un vari to jebkurā laikā atkal izslēgt Iestatījumos.</string>
+    <string name="onboarding_perm_network_body">Tiek izmantots vienam nolūkam: tavu fotoattēlu kopēšanai uz serveri, ko tu uztur pats (Immich, Nextcloud), ja to kādreiz iestatīsi. Citādi Echoes Gallery nekad nesavienojas ne ar ko. Tas ir izslēgts, līdz tu to ieslēdz šeit, un vari to jebkurā laikā atkal izslēgt Iestatījumos.</string>
     <string name="onboarding_allow">Atļaut</string>
     <string name="onboarding_allowed">Atļauts</string>
     <string name="onboarding_promise">Nekas šeit nav atkarīgs no kaut kā ārpus tava tālruņa: nav Google pakalpojumu, nav kontu, nav lietojuma analītikas. Tavi fotoattēli paliek šajā ierīcē vai, ja tu tā izvēlies, iet uz tavu paša serveri.</string>
 
     <!-- Support -->
     <string name="support_title">Atbalsts</string>
-    <string name="support_body">eikon ir bezmaksas, tam nav reklāmu un tas tevi neizseko. Ja tas tev patīk, vari nosūtīt dažus sat, izmantojot Lightning tīklu.</string>
+    <string name="support_body">Echoes Gallery ir bezmaksas, tam nav reklāmu un tas tevi neizseko. Ja tas tev patīk, vari nosūtīt dažus sat, izmantojot Lightning tīklu.</string>
     <string name="support_button">Ziedot ar Lightning</string>
     <string name="support_copied">Lightning maks nav atrasts — adrese nokopēta: %1$s</string>
 

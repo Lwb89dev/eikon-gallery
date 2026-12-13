@@ -14,7 +14,7 @@
 
     <!-- Permissions -->
     <string name="permission_title">Fotografiile tale rămân pe dispozitivul tău</string>
-    <string name="permission_body">eikon are nevoie de acces la fotografiile și videoclipurile tale ca să le afișeze. Ele rămân pe dispozitivul tău: nimic nu este încărcat, decât dacă configurezi o copie de rezervă pe un server propriu.</string>
+    <string name="permission_body">Echoes Gallery are nevoie de acces la fotografiile și videoclipurile tale ca să le afișeze. Ele rămân pe dispozitivul tău: nimic nu este încărcat, decât dacă configurezi o copie de rezervă pe un server propriu.</string>
     <string name="permission_grant">Permite accesul</string>
     <string name="permission_denied">Accesul a fost refuzat. Îl poți permite din setările sistemului.</string>
     <string name="permission_open_settings">Deschide setările</string>
@@ -125,11 +125,11 @@
     <string name="theme_light">Luminos</string>
     <string name="theme_dark">Întunecat</string>
     <string name="settings_privacy">Confidențialitate</string>
-    <string name="settings_privacy_body">eikon funcționează pe dispozitivul tău. Nu are cont și nici analiză de utilizare, iar datele sale sunt excluse din copiile de rezervă Android.\n\nFotografiile tale nu sunt niciodată copiate: eikon păstrează un index local cu detaliile fișierelor (nume, dată, dimensiune, dosar), astfel încât biblioteca să se deschidă instantaneu. Ștergerea aplicației șterge și indexul.</string>
+    <string name="settings_privacy_body">Echoes Gallery funcționează pe dispozitivul tău. Nu are cont și nici analiză de utilizare, iar datele sale sunt excluse din copiile de rezervă Android.\n\nFotografiile tale nu sunt niciodată copiate: Echoes Gallery păstrează un index local cu detaliile fișierelor (nume, dată, dimensiune, dosar), astfel încât biblioteca să se deschidă instantaneu. Ștergerea aplicației șterge și indexul.</string>
     <string name="settings_storage_encrypted">Baza de date a bibliotecii (indexul, albumele, editările, descrierile și ceea ce a găsit analiza) este criptată pe acest telefon cu AES-256. Cheia ei este păstrată de Android Keystore.</string>
-    <string name="settings_storage_not_encrypted">Baza de date a bibliotecii nu a putut fi criptată (%1$s), așa că este în continuare stocată necriptat. eikon încearcă din nou la fiecare pornire.</string>
+    <string name="settings_storage_not_encrypted">Baza de date a bibliotecii nu a putut fi criptată (%1$s), așa că este în continuare stocată necriptat. Echoes Gallery încearcă din nou la fiecare pornire.</string>
     <string name="settings_storage_reset_title">Baza de date a bibliotecii a fost refăcută</string>
-    <string name="settings_storage_reset">Cheia care proteja baza de date a bibliotecii s-a pierdut, așa că eikon a trebuit să creeze una nouă. Albumele, editările, descrierile și numele pe care le adăugaseși au dispărut. Fotografiile tale sunt neatinse, iar analiza va rula din nou.</string>
+    <string name="settings_storage_reset">Cheia care proteja baza de date a bibliotecii s-a pierdut, așa că Echoes Gallery a trebuit să creeze una nouă. Albumele, editările, descrierile și numele pe care le adăugaseși au dispărut. Fotografiile tale sunt neatinse, iar analiza va rula din nou.</string>
     <string name="settings_storage_reset_ok">Am înțeles</string>
     <string name="settings_about">Despre</string>
     <string name="settings_licenses">Licențe open-source</string>
@@ -246,7 +246,7 @@
     <string name="setting_lock_hidden">Cere autentificare pentru „Ascunse”</string>
     <string name="setting_lock_trash">Cere autentificare pentru „Șterse recent”</string>
     <string name="setting_show_hidden">Afișează „Ascunse” în Colecții</string>
-    <string name="setting_secure_screens">Ascunde eikon în aplicațiile recente și blochează capturile de ecran</string>
+    <string name="setting_secure_screens">Ascunde Echoes Gallery în aplicațiile recente și blochează capturile de ecran</string>
     <string name="settings_security_body">Elementele ascunse sunt lăsate în afara bibliotecii, a colecțiilor și a căutării, iar deschiderea „Ascunse” cere amprenta, fața sau blocarea ecranului. Fișierele în sine nu sunt criptate și rămân în stocarea obișnuită a telefonului, unde alte aplicații cu acces la fotografii le pot vedea în continuare.</string>
 
     <!-- Search -->
@@ -276,7 +276,7 @@
     <string name="setting_analyze_places">Găsește fotografii după loc</string>
     <string name="setting_analyze_semantic">Găsește fotografii după ce arată</string>
     <string name="setting_analyze_people">Găsește persoane în fotografii</string>
-    <string name="setting_analyze_people_note">Fețele sunt găsite și comparate numai pe acest telefon. Nimic despre o față nu îl părăsește vreodată, iar eikon nu încearcă niciodată să recunoască pe cineva: doar grupează fețele care seamănă între ele, iar grupurilor le dai tu nume.</string>
+    <string name="setting_analyze_people_note">Fețele sunt găsite și comparate numai pe acest telefon. Nimic despre o față nu îl părăsește vreodată, iar Echoes Gallery nu încearcă niciodată să recunoască pe cineva: doar grupează fețele care seamănă între ele, iar grupurilor le dai tu nume.</string>
     <string name="setting_analyze_duplicates">Găsește fotografii duplicate</string>
     <string name="setting_analyze_text">Găsește text în fotografii</string>
     <string name="analysis_location_permission">Android ascunde față de aplicații unde au fost făcute fotografiile până când permiți acest lucru.</string>
@@ -308,7 +308,7 @@
     <string name="person_remove_from_people">Nu este o față</string>
     <string name="people_show_hidden">Afișează persoanele ascunse (%1$d)</string>
     <string name="people_hide_hidden">Ascunde persoanele ascunse</string>
-    <string name="people_empty_off">„Persoane” este dezactivat. Activează „Găsește persoane în fotografii” în Setări, Analiză, iar eikon va grupa fețele pe care le găsește. Totul rămâne pe acest telefon.</string>
+    <string name="people_empty_off">„Persoane” este dezactivat. Activează „Găsește persoane în fotografii” în Setări, Analiză, iar Echoes Gallery va grupa fețele pe care le găsește. Totul rămâne pe acest telefon.</string>
     <string name="people_empty_working">Încă nu au fost găsite fețe (%1$d %% din fotografiile tale au fost analizate). Analiza rulează în fundal în timp ce telefonul se încarcă.</string>
     <string name="people_empty_done">Nu au fost găsite fețe în fotografiile tale.</string>
     <string name="people_go_settings">Deschide setările</string>
@@ -347,9 +347,9 @@
     <string name="collection_places">Locuri</string>
     <string name="places_map_note">Doar contururile țărilor și numele orașelor mai mari: nu se descarcă nicio imagine de hartă, iar nicio poziție nu părăsește vreodată telefonul. Ciupește sau atinge de două ori pentru a mări; atinge un marcaj ca să vezi fotografiile lui.</string>
     <string name="places_map_description">Harta locurilor unde au fost făcute fotografiile tale, cu marcaje pentru grupuri de fotografii</string>
-    <string name="places_empty_off">„Locuri” este dezactivat. Activează „Găsește fotografii după loc” în Setări, Analiză, iar eikon va determina offline unde au fost făcute fotografiile tale, pe baza datelor GPS.</string>
+    <string name="places_empty_off">„Locuri” este dezactivat. Activează „Găsește fotografii după loc” în Setări, Analiză, iar Echoes Gallery va determina offline unde au fost făcute fotografiile tale, pe baza datelor GPS.</string>
     <string name="places_empty_working">Încă nu au fost găsite locuri (%1$d %% din fotografiile tale au fost analizate). Analiza rulează în fundal în timp ce telefonul se încarcă.</string>
-    <string name="places_empty_done">Nicio fotografie de-a ta nu are o poziție sau este posibil ca eikon să nu aibă voie să citească locațiile fotografiilor (Setări, Analiză).</string>
+    <string name="places_empty_done">Nicio fotografie de-a ta nu are o poziție sau este posibil ca Echoes Gallery să nu aibă voie să citească locațiile fotografiilor (Setări, Analiză).</string>
     <string name="section_places">Locuri și călătorii</string>
 
     <!-- Trips -->
@@ -363,7 +363,7 @@
         <item quantity="few">%d zile</item>
         <item quantity="other">%d de zile</item>
     </plurals>
-    <string name="trips_empty">Nu au fost găsite călătorii. O călătorie este o succesiune de zile, cu cel puțin 10 fotografii, petrecute la cel puțin 100 km de locul unde sunt făcute majoritatea fotografiilor tale. Pentru asta, eikon are nevoie de pozițiile fotografiilor: activează „Găsește fotografii după loc” în Setări, Analiză.</string>
+    <string name="trips_empty">Nu au fost găsite călătorii. O călătorie este o succesiune de zile, cu cel puțin 10 fotografii, petrecute la cel puțin 100 km de locul unde sunt făcute majoritatea fotografiilor tale. Pentru asta, Echoes Gallery are nevoie de pozițiile fotografiilor: activează „Găsește fotografii după loc” în Setări, Analiză.</string>
 
     <!-- Duplicates and similar shots -->
     <string name="section_cleanup">Curățare</string>
@@ -371,7 +371,7 @@
     <string name="collection_similar">Fotografii similare</string>
     <string name="duplicates_title">Duplicate</string>
     <string name="similar_title">Fotografii similare</string>
-    <string name="duplicates_note">eikon doar le găsește. Nimic nu este eliminat până nu confirmi în dialogul propriu al Android, iar fotografiile eliminate merg la „Șterse recent”, de unde le poți restaura. Pentru copiile unei fotografii pe care ai adăugat-o în albume: copia pe care o păstrezi intră în acele albume.</string>
+    <string name="duplicates_note">Echoes Gallery doar le găsește. Nimic nu este eliminat până nu confirmi în dialogul propriu al Android, iar fotografiile eliminate merg la „Șterse recent”, de unde le poți restaura. Pentru copiile unei fotografii pe care ai adăugat-o în albume: copia pe care o păstrezi intră în acele albume.</string>
     <plurals name="duplicate_exact">
         <item quantity="one">%d fișier identic</item>
         <item quantity="few">%d fișiere identice</item>
@@ -402,7 +402,7 @@
     <string name="duplicate_marked">De mutat</string>
     <string name="duplicate_dismiss">Acestea nu sunt duplicate</string>
     <string name="similar_dismiss">Acestea nu sunt similare</string>
-    <string name="duplicates_empty_off">„Duplicate” este dezactivat. Activează „Găsește fotografii duplicate” în Setări, Analiză. eikon calculează amprenta fotografiilor tale numai pe acest telefon, fără niciun model.</string>
+    <string name="duplicates_empty_off">„Duplicate” este dezactivat. Activează „Găsește fotografii duplicate” în Setări, Analiză. Echoes Gallery calculează amprenta fotografiilor tale numai pe acest telefon, fără niciun model.</string>
     <string name="similar_empty_off">„Fotografii similare” are nevoie de „Găsește fotografii după ce arată” în Setări, Analiză: compară ce arată fiecare fotografie, pentru fotografiile făcute la mai puțin de două minute una de alta.</string>
     <string name="duplicates_empty_working">Încă nu s-a găsit nimic (%1$d %% analizat). Analiza rulează în fundal în timp ce telefonul se încarcă.</string>
     <string name="duplicates_empty_done">Nu au fost găsite duplicate.</string>
@@ -431,7 +431,7 @@
     <string name="memory_replay">Redă din nou</string>
     <string name="memory_reset">Anulează alegerile mele</string>
     <string name="memory_done">Gata. Îți poți anula alegerile din meniul Amintirilor.</string>
-    <string name="memories_empty">Încă nu există amintiri. eikon le creează din date, călătorii, anotimpuri și persoanele cărora le-ai dat nume: „În această zi”, „Acum un an”, călătorii și weekenduri în afara orașului, un anotimp, cineva într-un an. Călătoriile și weekendurile au nevoie de Locuri, persoanele au nevoie de Persoane (Setări, Analiză). Nimic nu părăsește telefonul.</string>
+    <string name="memories_empty">Încă nu există amintiri. Echoes Gallery le creează din date, călătorii, anotimpuri și persoanele cărora le-ai dat nume: „În această zi”, „Acum un an”, călătorii și weekenduri în afara orașului, un anotimp, cineva într-un an. Călătoriile și weekendurile au nevoie de Locuri, persoanele au nevoie de Persoane (Setări, Analiză). Nimic nu părăsește telefonul.</string>
     <string name="memories_note">Create din date, locuri și persoane numite, cu reguli simple; nu există muzică, iar fotografiile sunt alese după favorite, dimensiune și fețe, nu după cât de bine arată.</string>
     <string name="memory_no_photos">Această amintire nu mai are fotografii de afișat.</string>
 
@@ -533,7 +533,7 @@
     <string name="caption_edit">Editează descrierea</string>
     <string name="caption_title">Descriere</string>
     <string name="caption_hint">Câteva cuvinte despre această fotografie</string>
-    <string name="caption_note">Păstrată doar în eikon; fișierul fotografiei nu este modificat. Căutarea o găsește.</string>
+    <string name="caption_note">Păstrată doar în Echoes Gallery; fișierul fotografiei nu este modificat. Căutarea o găsește.</string>
     <string name="date_change">Schimbă data și ora</string>
     <string name="date_revert">Restaurează data originală</string>
     <string name="date_time_title">Ora din zi</string>
@@ -549,7 +549,7 @@
     <string name="info_map_description">O hartă mică ce arată unde a fost făcută fotografia</string>
     <string name="metadata_done">Gata. Fotografia spune acum acest lucru; originalul este păstrat ca să îl poți restaura.</string>
     <string name="metadata_not_writable">Acest tip de fișier nu poate fi modificat.</string>
-    <string name="metadata_needs_permission">Pentru a schimba data sau locația unei fotografii, eikon trebuie să poată citi unde au fost făcute fotografiile: altfel, Android îi arată o copie fără locație, iar salvarea ar șterge-o.</string>
+    <string name="metadata_needs_permission">Pentru a schimba data sau locația unei fotografii, Echoes Gallery trebuie să poată citi unde au fost făcute fotografiile: altfel, Android îi arată o copie fără locație, iar salvarea ar șterge-o.</string>
     <string name="metadata_nothing_to_revert">Nu există nimic de restaurat.</string>
     <string name="metadata_interrupted">O modificare anterioară a acestei fotografii nu s-a încheiat. Originalul ei este păstrat: restaurează-l înainte de a schimba altceva.</string>
     <string name="metadata_failed">Modificarea nu a funcționat. Fotografia a fost pusă înapoi exact așa cum era.</string>
@@ -591,7 +591,7 @@
 
     <!-- Backup to your own server -->
     <string name="backup_title">Copie de rezervă pe propriul server</string>
-    <string name="backup_intro">Copiază fotografiile și videoclipurile tale pe un server pe care îl administrezi tu, printr-o conexiune criptată. Nimic nu părăsește acest telefon până nu activezi copia de rezervă, totul merge numai pe serverul de mai jos, iar eikon nu șterge și nu modifică niciodată nimic pe el. Parola sau cheia este păstrată criptată, în Android Keystore.</string>
+    <string name="backup_intro">Copiază fotografiile și videoclipurile tale pe un server pe care îl administrezi tu, printr-o conexiune criptată. Nimic nu părăsește acest telefon până nu activezi copia de rezervă, totul merge numai pe serverul de mai jos, iar Echoes Gallery nu șterge și nu modifică niciodată nimic pe el. Parola sau cheia este păstrată criptată, în Android Keystore.</string>
     <string name="backup_kind_immich">Immich (și ceea ce instalează Umbrel)</string>
     <string name="backup_kind_nextcloud">Nextcloud sau orice server WebDAV</string>
     <string name="backup_address">Adresa serverului (https://…)</string>
@@ -648,34 +648,34 @@
     <string name="backup_retry_refused">Reîncearcă cele refuzate</string>
 
     <!-- Network consent -->
-    <string name="network_allow">Permite ca eikon să folosească internetul</string>
-    <string name="network_allow_note">Dezactivat până când îl activezi. eikon folosește rețeaua doar pentru a copia fotografiile tale pe serverul de mai jos, și numai după ce ai configurat unul și ai activat copia de rezervă. Cu aceasta dezactivată, nimic nu se poate conecta nicăieri.</string>
-    <string name="settings_privacy_network">eikon se poate conecta la internet pentru un singur lucru: copia de rezervă opțională a fotografiilor tale pe un server pe care îl administrezi tu. Este dezactivată până o permiți (Setări, Copie de rezervă) și configurezi serverul. Fără analiză de utilizare, fără reclame, fără conturi, fără servicii Google și fără un cloud al nostru: nu există niciunul.</string>
+    <string name="network_allow">Permite ca Echoes Gallery să folosească internetul</string>
+    <string name="network_allow_note">Dezactivat până când îl activezi. Echoes Gallery folosește rețeaua doar pentru a copia fotografiile tale pe serverul de mai jos, și numai după ce ai configurat unul și ai activat copia de rezervă. Cu aceasta dezactivată, nimic nu se poate conecta nicăieri.</string>
+    <string name="settings_privacy_network">Echoes Gallery se poate conecta la internet pentru un singur lucru: copia de rezervă opțională a fotografiilor tale pe un server pe care îl administrezi tu. Este dezactivată până o permiți (Setări, Copie de rezervă) și configurezi serverul. Fără analiză de utilizare, fără reclame, fără conturi, fără servicii Google și fără un cloud al nostru: nu există niciunul.</string>
 
     <!-- First-run screens -->
     <string name="onboarding_intro_title">Fotografiile tale, pe telefonul tău</string>
-    <string name="onboarding_intro_body">eikon este o galerie de fotografii și videoclipuri pentru Android. Afișează imaginile pe care telefonul le păstrează deja, le găsește după dată, loc, persoane sau ceea ce arată și le editează fără să atingă vreodată originalele.</string>
+    <string name="onboarding_intro_body">Echoes Gallery este o galerie de fotografii și videoclipuri pentru Android. Afișează imaginile pe care telefonul le păstrează deja, le găsește după dată, loc, persoane sau ceea ce arată și le editează fără să atingă vreodată originalele.</string>
     <string name="onboarding_point_local">Totul rămâne pe acest dispozitiv. Fără cont, fără analiză de utilizare, fără reclame.</string>
     <string name="onboarding_point_independent">Nu se bazează pe nimic din afara telefonului tău: fără servicii Google, fără cloud, fără servere ale unor terți.</string>
     <string name="onboarding_point_yours">Dacă dorești o copie de rezervă, ea merge numai pe un server pe care îl administrezi tu și numai dacă o configurezi.</string>
     <string name="onboarding_next">Înainte</string>
     <string name="onboarding_start">Începe</string>
     <string name="onboarding_page">Pagina %1$d din %2$d</string>
-    <string name="onboarding_permissions_title">Ce cere eikon și de ce</string>
+    <string name="onboarding_permissions_title">Ce cere Echoes Gallery și de ce</string>
     <string name="onboarding_permissions_intro">Doar prima este necesară. Poți schimba oricare dintre ele mai târziu, în Setări sau în setările telefonului.</string>
     <string name="onboarding_perm_media_title">Fotografii și videoclipuri</string>
-    <string name="onboarding_perm_media_body">Pentru ca eikon să poată afișa biblioteca ta. Citește fișierele acolo unde Android le păstrează deja și nu le copiază nicăieri. Dacă preferi, poți permite doar unele fotografii.</string>
+    <string name="onboarding_perm_media_body">Pentru ca Echoes Gallery să poată afișa biblioteca ta. Citește fișierele acolo unde Android le păstrează deja și nu le copiază nicăieri. Dacă preferi, poți permite doar unele fotografii.</string>
     <string name="onboarding_perm_location_title">Locațiile fotografiilor (opțional)</string>
-    <string name="onboarding_perm_location_body">Android ascunde față de aplicații unde a fost făcută o fotografie, dacă nu permiți acest lucru. eikon îl folosește pentru a arăta locul unei fotografii pe o hartă offline și pentru a căuta după loc. Locurile sunt determinate pe telefon: nicio poziție nu este trimisă vreodată nicăieri.</string>
+    <string name="onboarding_perm_location_body">Android ascunde față de aplicații unde a fost făcută o fotografie, dacă nu permiți acest lucru. Echoes Gallery îl folosește pentru a arăta locul unei fotografii pe o hartă offline și pentru a căuta după loc. Locurile sunt determinate pe telefon: nicio poziție nu este trimisă vreodată nicăieri.</string>
     <string name="onboarding_perm_network_title">Internet (opțional)</string>
-    <string name="onboarding_perm_network_body">Folosit pentru un singur lucru: copierea fotografiilor tale pe un server pe care îl administrezi tu (Immich, Nextcloud), dacă îl vei configura vreodată. Altfel, eikon nu se conectează la nimic. Este dezactivat până îl activezi aici și îl poți dezactiva din nou oricând în Setări.</string>
+    <string name="onboarding_perm_network_body">Folosit pentru un singur lucru: copierea fotografiilor tale pe un server pe care îl administrezi tu (Immich, Nextcloud), dacă îl vei configura vreodată. Altfel, Echoes Gallery nu se conectează la nimic. Este dezactivat până îl activezi aici și îl poți dezactiva din nou oricând în Setări.</string>
     <string name="onboarding_allow">Permite</string>
     <string name="onboarding_allowed">Permis</string>
     <string name="onboarding_promise">Nimic de aici nu depinde de ceva din afara telefonului tău: fără servicii Google, fără conturi, fără analiză de utilizare. Fotografiile tale rămân pe acest dispozitiv sau, dacă alegi, merg pe propriul tău server.</string>
 
     <!-- Support -->
     <string name="support_title">Sprijin</string>
-    <string name="support_body">eikon este gratuit, nu are reclame și nu te urmărește. Dacă îți place, poți trimite câțiva sats prin rețeaua Lightning.</string>
+    <string name="support_body">Echoes Gallery este gratuit, nu are reclame și nu te urmărește. Dacă îți place, poți trimite câțiva sats prin rețeaua Lightning.</string>
     <string name="support_button">Donează prin Lightning</string>
     <string name="support_copied">Nu s-a găsit niciun portofel Lightning — adresa a fost copiată: %1$s</string>
 

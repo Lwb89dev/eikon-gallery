@@ -31,7 +31,7 @@ internal class ImmichTarget(
 
     private fun url(vararg segments: String): HttpUrl = api.newBuilder().apply { segments.forEach(::addPathSegments) }.build()
 
-    private fun request(url: HttpUrl) = Request.Builder().url(url).header("x-api-key", apiKey).header("Accept", "application/json").header("User-Agent", "eikon")
+    private fun request(url: HttpUrl) = Request.Builder().url(url).header("x-api-key", apiKey).header("Accept", "application/json").header("User-Agent", "EchoesGallery")
 
     override suspend fun check(): ServerCheck {
         ping()
@@ -80,7 +80,7 @@ internal class ImmichTarget(
         val post = request(url("assets/bulk-upload-check")).post(body.toRequestBody(JSON)).build()
         val results = Http.send(client, post).use { response ->
             if (!response.isSuccessful) throw Http.failure(response, "assets/bulk-upload-check")
-            json(response).map()?.get("results").list() ?: throw BackupException.Misconfigured("Immich answered in a way this version of eikon does not understand.")
+            json(response).map()?.get("results").list() ?: throw BackupException.Misconfigured("Immich answered in a way this version of Echoes Gallery does not understand.")
         }
         val already = results.mapNotNull { it.map() }
             .filter { it["action"] == "reject" && it["reason"] == "duplicate" }

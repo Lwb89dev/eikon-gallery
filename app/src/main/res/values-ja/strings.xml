@@ -14,7 +14,7 @@
 
     <!-- Permissions -->
     <string name="permission_title">写真はお使いの端末に残ります</string>
-    <string name="permission_body">eikon が写真や動画を表示するには、それらへのアクセスが必要です。写真や動画は端末に残り、ご自身のサーバーへのバックアップを設定しない限り、何もアップロードされません。</string>
+    <string name="permission_body">Echoes Gallery が写真や動画を表示するには、それらへのアクセスが必要です。写真や動画は端末に残り、ご自身のサーバーへのバックアップを設定しない限り、何もアップロードされません。</string>
     <string name="permission_grant">アクセスを許可</string>
     <string name="permission_denied">アクセスが拒否されました。システム設定で許可できます。</string>
     <string name="permission_open_settings">設定を開く</string>
@@ -121,11 +121,11 @@
     <string name="theme_light">ライト</string>
     <string name="theme_dark">ダーク</string>
     <string name="settings_privacy">プライバシー</string>
-    <string name="settings_privacy_body">eikon は端末上で動作します。アカウントも利用状況の分析もなく、データは Android のバックアップの対象外です。\n\n写真がコピーされることはありません。eikon はライブラリをすぐに開けるよう、ファイルの情報(名前、日付、サイズ、フォルダ)のローカルなインデックスだけを保持します。アプリを削除すると、インデックスも削除されます。</string>
+    <string name="settings_privacy_body">Echoes Gallery は端末上で動作します。アカウントも利用状況の分析もなく、データは Android のバックアップの対象外です。\n\n写真がコピーされることはありません。Echoes Gallery はライブラリをすぐに開けるよう、ファイルの情報(名前、日付、サイズ、フォルダ)のローカルなインデックスだけを保持します。アプリを削除すると、インデックスも削除されます。</string>
     <string name="settings_storage_encrypted">ライブラリのデータベース(インデックス、アルバム、編集内容、キャプション、分析結果)は、この端末上で AES-256 により暗号化されています。鍵は Android Keystore が保管します。</string>
-    <string name="settings_storage_not_encrypted">ライブラリのデータベースを暗号化できなかったため(%1$s)、暗号化されないまま保存されています。eikon は起動のたびに再試行します。</string>
+    <string name="settings_storage_not_encrypted">ライブラリのデータベースを暗号化できなかったため(%1$s)、暗号化されないまま保存されています。Echoes Gallery は起動のたびに再試行します。</string>
     <string name="settings_storage_reset_title">ライブラリのデータベースを作り直しました</string>
-    <string name="settings_storage_reset">ライブラリのデータベースを保護していた鍵が失われたため、eikon は新しいデータベースを作成する必要がありました。追加したアルバム、編集内容、キャプション、名前は失われました。写真自体には影響はなく、分析は再度実行されます。</string>
+    <string name="settings_storage_reset">ライブラリのデータベースを保護していた鍵が失われたため、Echoes Gallery は新しいデータベースを作成する必要がありました。追加したアルバム、編集内容、キャプション、名前は失われました。写真自体には影響はなく、分析は再度実行されます。</string>
     <string name="settings_storage_reset_ok">了解</string>
     <string name="settings_about">このアプリについて</string>
     <string name="settings_licenses">オープンソースライセンス</string>
@@ -226,7 +226,7 @@
     <string name="setting_lock_hidden">「非表示」を開くときに認証を要求</string>
     <string name="setting_lock_trash">「最近削除した項目」を開くときに認証を要求</string>
     <string name="setting_show_hidden">「コレクション」に「非表示」を表示</string>
-    <string name="setting_secure_screens">最近使ったアプリで eikon を隠し、スクリーンショットを禁止</string>
+    <string name="setting_secure_screens">最近使ったアプリで Echoes Gallery を隠し、スクリーンショットを禁止</string>
     <string name="settings_security_body">非表示の項目は、ライブラリ、コレクション、検索に表示されず、「非表示」を開くには指紋、顔、または画面ロックが必要です。ファイル自体は暗号化されず、端末の通常のストレージに残るため、写真へのアクセス権を持つ他のアプリからは引き続き見えます。</string>
 
     <!-- Search -->
@@ -256,7 +256,7 @@
     <string name="setting_analyze_places">場所で写真を探す</string>
     <string name="setting_analyze_semantic">写っているもので写真を探す</string>
     <string name="setting_analyze_people">写真から人物を探す</string>
-    <string name="setting_analyze_people_note">顔の検出と比較は、この端末上だけで行われます。顔に関する情報が端末の外に出ることはなく、eikon が誰かを特定しようとすることもありません。似た顔をグループにまとめるだけで、グループの名前はご自身で付けます。</string>
+    <string name="setting_analyze_people_note">顔の検出と比較は、この端末上だけで行われます。顔に関する情報が端末の外に出ることはなく、Echoes Gallery が誰かを特定しようとすることもありません。似た顔をグループにまとめるだけで、グループの名前はご自身で付けます。</string>
     <string name="setting_analyze_duplicates">重複した写真を探す</string>
     <string name="setting_analyze_text">写真内のテキストを探す</string>
     <string name="analysis_location_permission">許可するまで、Android は写真の撮影場所をアプリから隠します。</string>
@@ -288,7 +288,7 @@
     <string name="person_remove_from_people">顔ではない</string>
     <string name="people_show_hidden">非表示の人物を表示(%1$d)</string>
     <string name="people_hide_hidden">非表示の人物を隠す</string>
-    <string name="people_empty_off">「人物」はオフです。「設定」の「分析」で「写真から人物を探す」をオンにすると、eikon が見つけた顔をグループにまとめます。すべてこの端末の中に留まります。</string>
+    <string name="people_empty_off">「人物」はオフです。「設定」の「分析」で「写真から人物を探す」をオンにすると、Echoes Gallery が見つけた顔をグループにまとめます。すべてこの端末の中に留まります。</string>
     <string name="people_empty_working">顔はまだ見つかっていません(写真の %1$d%% を分析済み)。分析は充電中にバックグラウンドで実行されます。</string>
     <string name="people_empty_done">写真から顔は見つかりませんでした。</string>
     <string name="people_go_settings">設定を開く</string>
@@ -321,9 +321,9 @@
     <string name="collection_places">場所</string>
     <string name="places_map_note">国の輪郭と大きな都市の名前だけを使用します。地図画像はダウンロードされず、位置情報が端末の外に出ることもありません。ピンチまたはダブルタップで拡大でき、マーカーをタップすると写真が表示されます。</string>
     <string name="places_map_description">写真の撮影場所の地図。写真のグループごとにマーカーが付いています</string>
-    <string name="places_empty_off">「場所」はオフです。「設定」の「分析」で「場所で写真を探す」をオンにすると、eikon が写真の GPS データから撮影場所をオフラインで割り出します。</string>
+    <string name="places_empty_off">「場所」はオフです。「設定」の「分析」で「場所で写真を探す」をオンにすると、Echoes Gallery が写真の GPS データから撮影場所をオフラインで割り出します。</string>
     <string name="places_empty_working">場所はまだ見つかっていません(写真の %1$d%% を分析済み)。分析は充電中にバックグラウンドで実行されます。</string>
-    <string name="places_empty_done">位置情報を持つ写真がないか、eikon に写真の位置情報を読み取る権限がない可能性があります(設定、分析)。</string>
+    <string name="places_empty_done">位置情報を持つ写真がないか、Echoes Gallery に写真の位置情報を読み取る権限がない可能性があります(設定、分析)。</string>
     <string name="section_places">場所と旅行</string>
 
     <!-- Trips -->
@@ -335,7 +335,7 @@
     <plurals name="trip_summary_days">
         <item quantity="other">%d 日間</item>
     </plurals>
-    <string name="trips_empty">旅行は見つかりませんでした。旅行とは、写真の大半を撮影している場所から 100 km 以上離れて過ごし、10 枚以上の写真がある連続した日々のことです。そのため eikon には写真の位置情報が必要です。「設定」の「分析」で「場所で写真を探す」をオンにしてください。</string>
+    <string name="trips_empty">旅行は見つかりませんでした。旅行とは、写真の大半を撮影している場所から 100 km 以上離れて過ごし、10 枚以上の写真がある連続した日々のことです。そのため Echoes Gallery には写真の位置情報が必要です。「設定」の「分析」で「場所で写真を探す」をオンにしてください。</string>
 
     <!-- Duplicates and similar shots -->
     <string name="section_cleanup">整理</string>
@@ -343,7 +343,7 @@
     <string name="collection_similar">類似ショット</string>
     <string name="duplicates_title">重複</string>
     <string name="similar_title">類似ショット</string>
-    <string name="duplicates_note">eikon は見つけるだけです。Android 自身のダイアログで確認するまで何も削除されず、削除した写真は「最近削除した項目」に移動し、そこから復元できます。アルバムに追加した写真のコピーの場合、残したコピーがそれらのアルバムに追加されます。</string>
+    <string name="duplicates_note">Echoes Gallery は見つけるだけです。Android 自身のダイアログで確認するまで何も削除されず、削除した写真は「最近削除した項目」に移動し、そこから復元できます。アルバムに追加した写真のコピーの場合、残したコピーがそれらのアルバムに追加されます。</string>
     <plurals name="duplicate_exact">
         <item quantity="other">同一のファイル %d 件</item>
     </plurals>
@@ -364,7 +364,7 @@
     <string name="duplicate_marked">移動予定</string>
     <string name="duplicate_dismiss">これらは重複ではありません</string>
     <string name="similar_dismiss">これらは似ていません</string>
-    <string name="duplicates_empty_off">「重複」はオフです。「設定」の「分析」で「重複した写真を探す」をオンにしてください。eikon はモデルを使わず、この端末上だけで写真のフィンガープリントを作成します。</string>
+    <string name="duplicates_empty_off">「重複」はオフです。「設定」の「分析」で「重複した写真を探す」をオンにしてください。Echoes Gallery はモデルを使わず、この端末上だけで写真のフィンガープリントを作成します。</string>
     <string name="similar_empty_off">「類似ショット」には、「設定」の「分析」で「写っているもので写真を探す」が必要です。2 分以内に撮影された写真について、それぞれに写っているものを比較します。</string>
     <string name="duplicates_empty_working">まだ何も見つかっていません(%1$d%% を分析済み)。分析は充電中にバックグラウンドで実行されます。</string>
     <string name="duplicates_empty_done">重複は見つかりませんでした。</string>
@@ -393,7 +393,7 @@
     <string name="memory_replay">もう一度再生</string>
     <string name="memory_reset">選択を元に戻す</string>
     <string name="memory_done">完了しました。選択は「メモリー」のメニューから元に戻せます。</string>
-    <string name="memories_empty">メモリーはまだありません。eikon は、日付、旅行、季節、名前を付けた人物から、「この日」「1 年前」、旅行や週末のおでかけ、季節、ある年の誰か、といったメモリーを作ります。旅行と週末には「場所」、人物には「人物」が必要です(設定、分析)。何も端末の外には出ません。</string>
+    <string name="memories_empty">メモリーはまだありません。Echoes Gallery は、日付、旅行、季節、名前を付けた人物から、「この日」「1 年前」、旅行や週末のおでかけ、季節、ある年の誰か、といったメモリーを作ります。旅行と週末には「場所」、人物には「人物」が必要です(設定、分析)。何も端末の外には出ません。</string>
     <string name="memories_note">日付、場所、名前を付けた人物から単純なルールで作られます。音楽はなく、写真はお気に入り、サイズ、顔をもとに選ばれ、写りの良さでは選ばれません。</string>
     <string name="memory_no_photos">このメモリーには、表示できる写真がもうありません。</string>
 
@@ -491,7 +491,7 @@
     <string name="caption_edit">キャプションを編集</string>
     <string name="caption_title">キャプション</string>
     <string name="caption_hint">この写真についての一言</string>
-    <string name="caption_note">eikon の中にだけ保存され、写真のファイルは変更されません。検索で見つけられます。</string>
+    <string name="caption_note">Echoes Gallery の中にだけ保存され、写真のファイルは変更されません。検索で見つけられます。</string>
     <string name="date_change">日付と時刻を変更</string>
     <string name="date_revert">元の日付に戻す</string>
     <string name="date_time_title">時刻</string>
@@ -507,7 +507,7 @@
     <string name="info_map_description">写真の撮影場所を示す小さな地図</string>
     <string name="metadata_done">完了しました。写真にはこの内容が反映されました。元のファイルは保持されているので、復元できます。</string>
     <string name="metadata_not_writable">この種類のファイルは変更できません。</string>
-    <string name="metadata_needs_permission">写真の日付や位置情報を変更するには、eikon が写真の撮影場所を読み取れる必要があります。そうでないと、Android は位置情報を取り除いたコピーを渡し、保存すると位置情報が消えてしまいます。</string>
+    <string name="metadata_needs_permission">写真の日付や位置情報を変更するには、Echoes Gallery が写真の撮影場所を読み取れる必要があります。そうでないと、Android は位置情報を取り除いたコピーを渡し、保存すると位置情報が消えてしまいます。</string>
     <string name="metadata_nothing_to_revert">復元するものはありません。</string>
     <string name="metadata_interrupted">この写真に対する以前の変更が完了していません。元のファイルは保持されています。他の変更をする前に復元してください。</string>
     <string name="metadata_failed">変更に失敗しました。写真は元のとおりに戻されました。</string>
@@ -549,7 +549,7 @@
 
     <!-- Backup to your own server -->
     <string name="backup_title">ご自身のサーバーへのバックアップ</string>
-    <string name="backup_intro">写真と動画を、ご自身で運用しているサーバーへ暗号化された接続でコピーします。バックアップをオンにするまで、何もこの端末の外には出ません。送信先は下記のサーバーだけで、eikon がサーバー上のものを削除したり変更したりすることは一切ありません。パスワードまたはキーは、Android Keystore に暗号化して保管されます。</string>
+    <string name="backup_intro">写真と動画を、ご自身で運用しているサーバーへ暗号化された接続でコピーします。バックアップをオンにするまで、何もこの端末の外には出ません。送信先は下記のサーバーだけで、Echoes Gallery がサーバー上のものを削除したり変更したりすることは一切ありません。パスワードまたはキーは、Android Keystore に暗号化して保管されます。</string>
     <string name="backup_kind_immich">Immich(Umbrel がインストールするものも同じ)</string>
     <string name="backup_kind_nextcloud">Nextcloud、または任意の WebDAV サーバー</string>
     <string name="backup_address">サーバーのアドレス(https://…)</string>
@@ -602,34 +602,34 @@
     <string name="backup_retry_refused">拒否されたものを再試行</string>
 
     <!-- Network consent -->
-    <string name="network_allow">eikon にインターネットの使用を許可</string>
-    <string name="network_allow_note">オンにするまでオフです。eikon がネットワークを使うのは、写真を下のサーバーにコピーするときだけで、サーバーを設定しバックアップをオンにした後に限ります。これをオフにすると、何もどこにも接続できません。</string>
-    <string name="settings_privacy_network">eikon がオンラインになるのは、ひとつの目的のためだけです。それは、ご自身で運用しているサーバーへの、任意の写真のバックアップです。これは、許可(設定、バックアップ)してサーバーを設定するまでオフのままです。利用状況の分析、広告、アカウント、Google のサービス、そして私たち独自のクラウドは、一切ありません。</string>
+    <string name="network_allow">Echoes Gallery にインターネットの使用を許可</string>
+    <string name="network_allow_note">オンにするまでオフです。Echoes Gallery がネットワークを使うのは、写真を下のサーバーにコピーするときだけで、サーバーを設定しバックアップをオンにした後に限ります。これをオフにすると、何もどこにも接続できません。</string>
+    <string name="settings_privacy_network">Echoes Gallery がオンラインになるのは、ひとつの目的のためだけです。それは、ご自身で運用しているサーバーへの、任意の写真のバックアップです。これは、許可(設定、バックアップ)してサーバーを設定するまでオフのままです。利用状況の分析、広告、アカウント、Google のサービス、そして私たち独自のクラウドは、一切ありません。</string>
 
     <!-- First-run screens -->
     <string name="onboarding_intro_title">あなたの写真は、あなたの端末に</string>
-    <string name="onboarding_intro_body">eikon は Android 向けの写真・動画ギャラリーです。端末がすでに保存している画像を表示し、日付、場所、人物、写っているものから見つけ、オリジナルには一切触れずに編集します。</string>
+    <string name="onboarding_intro_body">Echoes Gallery は Android 向けの写真・動画ギャラリーです。端末がすでに保存している画像を表示し、日付、場所、人物、写っているものから見つけ、オリジナルには一切触れずに編集します。</string>
     <string name="onboarding_point_local">すべてこの端末の中に留まります。アカウントも、利用状況の分析も、広告もありません。</string>
     <string name="onboarding_point_independent">端末の外にあるものには一切頼りません。Google のサービスも、クラウドも、第三者のサーバーもありません。</string>
     <string name="onboarding_point_yours">バックアップは、ご自身で運用しているサーバーにだけ送られ、設定した場合に限ります。</string>
     <string name="onboarding_next">次へ</string>
     <string name="onboarding_start">はじめる</string>
     <string name="onboarding_page">%2$d ページ中 %1$d ページ目</string>
-    <string name="onboarding_permissions_title">eikon が求めるものと、その理由</string>
+    <string name="onboarding_permissions_title">Echoes Gallery が求めるものと、その理由</string>
     <string name="onboarding_permissions_intro">必要なのは最初の 1 つだけです。どれも、あとで「設定」や端末の設定から変更できます。</string>
     <string name="onboarding_perm_media_title">写真と動画</string>
-    <string name="onboarding_perm_media_body">eikon がライブラリを表示するために必要です。Android がすでに保存している場所のファイルを読み取るだけで、どこにもコピーしません。ご希望であれば、一部の写真だけを許可することもできます。</string>
+    <string name="onboarding_perm_media_body">Echoes Gallery がライブラリを表示するために必要です。Android がすでに保存している場所のファイルを読み取るだけで、どこにもコピーしません。ご希望であれば、一部の写真だけを許可することもできます。</string>
     <string name="onboarding_perm_location_title">写真の位置情報(任意)</string>
-    <string name="onboarding_perm_location_body">許可しない限り、Android は写真の撮影場所をアプリから隠します。eikon は、オフライン地図に写真の場所を表示したり、場所で検索したりするためにこれを使います。場所は端末上で割り出され、位置情報がどこかに送信されることはありません。</string>
+    <string name="onboarding_perm_location_body">許可しない限り、Android は写真の撮影場所をアプリから隠します。Echoes Gallery は、オフライン地図に写真の場所を表示したり、場所で検索したりするためにこれを使います。場所は端末上で割り出され、位置情報がどこかに送信されることはありません。</string>
     <string name="onboarding_perm_network_title">インターネット(任意)</string>
-    <string name="onboarding_perm_network_body">使うのはひとつの目的だけです。将来設定した場合に、ご自身で運用しているサーバー(Immich、Nextcloud)に写真をコピーすることです。それ以外では、eikon は何にも接続しません。ここでオンにするまでオフで、「設定」でいつでもオフに戻せます。</string>
+    <string name="onboarding_perm_network_body">使うのはひとつの目的だけです。将来設定した場合に、ご自身で運用しているサーバー(Immich、Nextcloud)に写真をコピーすることです。それ以外では、Echoes Gallery は何にも接続しません。ここでオンにするまでオフで、「設定」でいつでもオフに戻せます。</string>
     <string name="onboarding_allow">許可</string>
     <string name="onboarding_allowed">許可済み</string>
     <string name="onboarding_promise">ここでは、端末の外にあるものには何も依存しません。Google のサービスも、アカウントも、利用状況の分析もありません。写真はこの端末に留まるか、選択した場合に限り、ご自身のサーバーに送られます。</string>
 
     <!-- Support -->
     <string name="support_title">サポート</string>
-    <string name="support_body">eikon は無料で、広告もなく、あなたを追跡しません。気に入っていただけたら、Lightning Network で少額の sats を送ることができます。</string>
+    <string name="support_body">Echoes Gallery は無料で、広告もなく、あなたを追跡しません。気に入っていただけたら、Lightning Network で少額の sats を送ることができます。</string>
     <string name="support_button">Lightning で寄付</string>
     <string name="support_copied">Lightning ウォレットが見つかりません — アドレスをコピーしました: %1$s</string>
 

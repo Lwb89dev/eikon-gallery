@@ -26,7 +26,7 @@ internal class NextcloudTarget(
 
     private fun files(): HttpUrl.Builder = baseUrl.newBuilder().addPathSegments("remote.php/dav/files").addPathSegment(username)
 
-    private fun request(url: HttpUrl) = Request.Builder().url(url).header("Authorization", authorization).header("User-Agent", "eikon")
+    private fun request(url: HttpUrl) = Request.Builder().url(url).header("Authorization", authorization).header("User-Agent", "EchoesGallery")
 
     override suspend fun check(): ServerCheck {
         val propfind = request(files().addPathSegment("").build()).header("Depth", "0")
@@ -43,7 +43,7 @@ internal class NextcloudTarget(
     }
 
     private suspend fun productVersion(): String? = try {
-        Http.send(client, Request.Builder().url(baseUrl.newBuilder().addPathSegment("status.php").build()).header("User-Agent", "eikon").get().build()).use { response ->
+        Http.send(client, Request.Builder().url(baseUrl.newBuilder().addPathSegment("status.php").build()).header("User-Agent", "EchoesGallery").get().build()).use { response ->
             if (!response.isSuccessful) return null
             val status = MiniJson.parse(response.body.string()).map() ?: return null
             status["version"] as? String

@@ -1,6 +1,6 @@
 # Third-party notices
 
-eikon's own source code is released under the [MIT License](LICENSE). The components and data below
+Echoes Gallery's own source code is released under the [MIT License](LICENSE). The components and data below
 are not covered by that license; each keeps its own.
 
 ## Data bundled in the app
@@ -23,7 +23,7 @@ All runtime libraries are Apache License 2.0 unless noted:
   DataStore, ExifInterface, Biometric, Core SplashScreen, WorkManager, Hilt integration, Media3
 - Coil, and Google's [Accompanist](https://github.com/google/accompanist) (`accompanist-drawablepainter`, a Compose helper it pulls in)
 - [ONNX Runtime](https://github.com/microsoft/onnxruntime) 1.28.0 (MIT License), Copyright (c) Microsoft Corporation. Runs the models above.
-- Dagger / Hilt, and what they pull in: [Guava](https://github.com/google/guava) (`guava`, `failureaccess`, `listenablefuture`), JSR-305 (`com.google.code.findbugs:jsr305`, a BSD-style license), and the `javax.inject`/`jakarta.inject` dependency-injection annotations. None of this is Google Play Services, Firebase or any other proprietary Google API: eikon depends on no closed API from Google or anyone else, checked by reading the full dependency tree (`./gradlew :app:dependencies`) and the shipped code for a Play-Services-style class or string. `com.google.dagger` and `com.google.guava` are Maven *group ids*, not a sign of anything closed: both are Apache-2.0 open-source projects Google publishes on GitHub.
+- Dagger / Hilt, and what they pull in: [Guava](https://github.com/google/guava) (`guava`, `failureaccess`, `listenablefuture`), JSR-305 (`com.google.code.findbugs:jsr305`, a BSD-style license), and the `javax.inject`/`jakarta.inject` dependency-injection annotations. None of this is Google Play Services, Firebase or any other proprietary Google API: Echoes Gallery depends on no closed API from Google or anyone else, checked by reading the full dependency tree (`./gradlew :app:dependencies`) and the shipped code for a Play-Services-style class or string. `com.google.dagger` and `com.google.guava` are Maven *group ids*, not a sign of anything closed: both are Apache-2.0 open-source projects Google publishes on GitHub.
 - [SQLCipher for Android](https://www.zetetic.net/sqlcipher/) 4.19.0, Community Edition (BSD-style license, full text below), Copyright (c) 2025 ZETETIC LLC. Encrypts the library's database on the phone. Its native library contains SQLite 3.53 (public domain) and LibTomCrypt (public domain).
 - [OkHttp](https://square.github.io/okhttp/) 5.5.0 and Okio (Apache License 2.0), Copyright Square, Inc. The HTTP client of the backup to your own server (used only after you allow it; in 1.0.0 it was only in the separate `backup` build).
 - kotlinx.coroutines and kotlinx.serialization (JetBrains, pulled in by Media3); JetBrains' own Compose Multiplatform artifacts (`org.jetbrains.compose.*`, `org.jetbrains.androidx.lifecycle`, `org.jetbrains.androidx.savedstate`) that some AndroidX libraries build on; the `org.jetbrains:annotations` and `org.jspecify:jspecify` nullness annotations. All Apache License 2.0.

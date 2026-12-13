@@ -1,7 +1,7 @@
-# Translating eikon
+# Translating Echoes Gallery
 
-eikon is available in **27 languages**: English (the original, `res/values`) and 26 translations. They are the other 23 official languages of the European Union (Bulgarian, Croatian, Czech, Danish, Dutch, Estonian, Finnish, French, German, Greek, Hungarian, Irish, Italian, Latvian, Lithuanian, Maltese,
-Polish, Portuguese, Romanian, Slovak, Slovenian, Spanish, Swedish), Chinese, Russian and Japanese. The phone's language picks one; from Android 13 the system settings also offer a language for eikon alone (`res/xml/locales_config.xml`).
+Echoes Gallery is available in **27 languages**: English (the original, `res/values`) and 26 translations. They are the other 23 official languages of the European Union (Bulgarian, Croatian, Czech, Danish, Dutch, Estonian, Finnish, French, German, Greek, Hungarian, Irish, Italian, Latvian, Lithuanian, Maltese,
+Polish, Portuguese, Romanian, Slovak, Slovenian, Spanish, Swedish), Chinese, Russian and Japanese. The phone's language picks one; from Android 13 the system settings also offer a language for Echoes Gallery alone (`res/xml/locales_config.xml`).
 
 ## Read this before trusting them
 

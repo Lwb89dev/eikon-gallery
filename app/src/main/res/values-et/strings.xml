@@ -14,7 +14,7 @@
 
     <!-- Permissions -->
     <string name="permission_title">Sinu fotod jäävad sinu seadmesse</string>
-    <string name="permission_body">eikon vajab juurdepääsu sinu fotodele ja videotele, et neid kuvada. Need jäävad sinu seadmesse: midagi ei laadita üles, kui sa just ei seadista varundamist oma serverisse.</string>
+    <string name="permission_body">Echoes Gallery vajab juurdepääsu sinu fotodele ja videotele, et neid kuvada. Need jäävad sinu seadmesse: midagi ei laadita üles, kui sa just ei seadista varundamist oma serverisse.</string>
     <string name="permission_grant">Luba juurdepääs</string>
     <string name="permission_denied">Juurdepääs keelati. Saad selle lubada süsteemi seadetes.</string>
     <string name="permission_open_settings">Ava seaded</string>
@@ -123,11 +123,11 @@
     <string name="theme_light">Hele</string>
     <string name="theme_dark">Tume</string>
     <string name="settings_privacy">Privaatsus</string>
-    <string name="settings_privacy_body">eikon töötab sinu seadmes. Sellel pole kontot ega kasutusanalüütikat ning selle andmed on Androidi varukoopiatest välja jäetud.\n\nSinu fotosid ei kopeerita kunagi: eikon peab kohalikku registrit failide andmetega (nimi, kuupäev, suurus, kaust), et kogu avaneks kohe. Rakenduse kustutamine kustutab ka registri.</string>
+    <string name="settings_privacy_body">Echoes Gallery töötab sinu seadmes. Sellel pole kontot ega kasutusanalüütikat ning selle andmed on Androidi varukoopiatest välja jäetud.\n\nSinu fotosid ei kopeerita kunagi: Echoes Gallery peab kohalikku registrit failide andmetega (nimi, kuupäev, suurus, kaust), et kogu avaneks kohe. Rakenduse kustutamine kustutab ka registri.</string>
     <string name="settings_storage_encrypted">Kogu andmebaas (register, albumid, muudatused, pildiallkirjad ja analüüsi leiud) on sellel telefonil krüptitud AES-256-ga. Selle võtit hoiab Android Keystore.</string>
-    <string name="settings_storage_not_encrypted">Kogu andmebaasi ei õnnestunud krüptida (%1$s), seega on see endiselt salvestatud krüptimata. eikon proovib uuesti iga käivitamisel.</string>
+    <string name="settings_storage_not_encrypted">Kogu andmebaasi ei õnnestunud krüptida (%1$s), seega on see endiselt salvestatud krüptimata. Echoes Gallery proovib uuesti iga käivitamisel.</string>
     <string name="settings_storage_reset_title">Kogu andmebaas alustati uuesti</string>
-    <string name="settings_storage_reset">Võti, mis kaitses kogu andmebaasi, läks kaotsi, seega pidi eikon looma uue. Sinu lisatud albumid, muudatused, pildiallkirjad ja nimed on kadunud. Sinu fotod on puutumata ning analüüs käivitub uuesti.</string>
+    <string name="settings_storage_reset">Võti, mis kaitses kogu andmebaasi, läks kaotsi, seega pidi Echoes Gallery looma uue. Sinu lisatud albumid, muudatused, pildiallkirjad ja nimed on kadunud. Sinu fotod on puutumata ning analüüs käivitub uuesti.</string>
     <string name="settings_storage_reset_ok">Selge</string>
     <string name="settings_about">Teave</string>
     <string name="settings_licenses">Avatud lähtekoodiga litsentsid</string>
@@ -236,7 +236,7 @@
     <string name="setting_lock_hidden">Nõua autentimist „Peidetud” avamiseks</string>
     <string name="setting_lock_trash">Nõua autentimist „Hiljuti kustutatud” avamiseks</string>
     <string name="setting_show_hidden">Näita „Peidetud” kollektsioonides</string>
-    <string name="setting_secure_screens">Peida eikon hiljutiste rakenduste seast ja blokeeri ekraanipildid</string>
+    <string name="setting_secure_screens">Peida Echoes Gallery hiljutiste rakenduste seast ja blokeeri ekraanipildid</string>
     <string name="settings_security_body">Peidetud üksused jäetakse kogust, kollektsioonidest ja otsingust välja ning „Peidetud” avamiseks küsitakse sinu sõrmejälge, nägu või ekraanilukku. Faile endid ei krüptita ja need jäävad telefoni tavalisse mällu, kus fotodele juurdepääsuga rakendused näevad neid endiselt.</string>
 
     <!-- Search -->
@@ -266,7 +266,7 @@
     <string name="setting_analyze_places">Leia fotosid koha järgi</string>
     <string name="setting_analyze_semantic">Leia fotosid selle järgi, mida need kujutavad</string>
     <string name="setting_analyze_people">Leia fotodelt inimesi</string>
-    <string name="setting_analyze_people_note">Nägusid leitakse ja võrreldakse ainult sellel telefonil. Midagi näo kohta ei lahku sellest kunagi ja eikon ei proovi kunagi kedagi ära tunda: ta rühmitab ainult üksteisega sarnaseid nägusid ning rühmadele paned nimed sina.</string>
+    <string name="setting_analyze_people_note">Nägusid leitakse ja võrreldakse ainult sellel telefonil. Midagi näo kohta ei lahku sellest kunagi ja Echoes Gallery ei proovi kunagi kedagi ära tunda: ta rühmitab ainult üksteisega sarnaseid nägusid ning rühmadele paned nimed sina.</string>
     <string name="setting_analyze_duplicates">Leia dubleerivaid fotosid</string>
     <string name="setting_analyze_text">Leia fotodelt teksti</string>
     <string name="analysis_location_permission">Android peidab rakenduste eest, kus fotod on tehtud, kuni sa seda lubad.</string>
@@ -298,7 +298,7 @@
     <string name="person_remove_from_people">Pole nägu</string>
     <string name="people_show_hidden">Näita peidetud inimesi (%1$d)</string>
     <string name="people_hide_hidden">Peida peidetud inimesed</string>
-    <string name="people_empty_off">Inimesed on välja lülitatud. Lülita kohas Seaded, Analüüs sisse „Leia fotodelt inimesi”, siis rühmitab eikon leitud näod. Kõik jääb sellesse telefoni.</string>
+    <string name="people_empty_off">Inimesed on välja lülitatud. Lülita kohas Seaded, Analüüs sisse „Leia fotodelt inimesi”, siis rühmitab Echoes Gallery leitud näod. Kõik jääb sellesse telefoni.</string>
     <string name="people_empty_working">Nägusid pole veel leitud (%1$d %% sinu fotodest analüüsitud). Analüüs töötab taustal laadimise ajal.</string>
     <string name="people_empty_done">Sinu fotodelt ei leitud nägusid.</string>
     <string name="people_go_settings">Ava seaded</string>
@@ -334,9 +334,9 @@
     <string name="collection_places">Kohad</string>
     <string name="places_map_note">Ainult riikide piirjooned ja suuremate linnade nimed: kaardipilte ei laadita alla ning ükski asukoht ei lahku kunagi telefonist. Suumimiseks näpista või topeltpuuduta, markerile puudutades näed selle fotosid.</string>
     <string name="places_map_description">Kaart sellest, kus sinu fotod on tehtud, fotorühmade markeritega</string>
-    <string name="places_empty_off">Kohad on välja lülitatud. Lülita kohas Seaded, Analüüs sisse „Leia fotosid koha järgi”, siis selgitab eikon võrguühenduseta välja, kus sinu fotod on tehtud, nende GPS-andmete põhjal.</string>
+    <string name="places_empty_off">Kohad on välja lülitatud. Lülita kohas Seaded, Analüüs sisse „Leia fotosid koha järgi”, siis selgitab Echoes Gallery võrguühenduseta välja, kus sinu fotod on tehtud, nende GPS-andmete põhjal.</string>
     <string name="places_empty_working">Kohti pole veel leitud (%1$d %% sinu fotodest analüüsitud). Analüüs töötab taustal laadimise ajal.</string>
-    <string name="places_empty_done">Ühelgi sinu fotol pole asukohta või eikonil ei pruugi olla luba fotode asukohti lugeda (Seaded, Analüüs).</string>
+    <string name="places_empty_done">Ühelgi sinu fotol pole asukohta või rakendusel Echoes Gallery ei pruugi olla luba fotode asukohti lugeda (Seaded, Analüüs).</string>
     <string name="section_places">Kohad ja reisid</string>
 
     <!-- Trips -->
@@ -349,7 +349,7 @@
         <item quantity="one">%d päev</item>
         <item quantity="other">%d päeva</item>
     </plurals>
-    <string name="trips_empty">Reise ei leitud. Reis on päevade jada, vähemalt 10 fotoga, mis on veedetud vähemalt 100 km kaugusel kohast, kus tehakse suurem osa sinu fotodest. Selleks vajab eikon fotode asukohti: lülita kohas Seaded, Analüüs sisse „Leia fotosid koha järgi”.</string>
+    <string name="trips_empty">Reise ei leitud. Reis on päevade jada, vähemalt 10 fotoga, mis on veedetud vähemalt 100 km kaugusel kohast, kus tehakse suurem osa sinu fotodest. Selleks vajab Echoes Gallery fotode asukohti: lülita kohas Seaded, Analüüs sisse „Leia fotosid koha järgi”.</string>
 
     <!-- Duplicates and similar shots -->
     <string name="section_cleanup">Korrastamine</string>
@@ -357,7 +357,7 @@
     <string name="collection_similar">Sarnased kaadrid</string>
     <string name="duplicates_title">Duplikaadid</string>
     <string name="similar_title">Sarnased kaadrid</string>
-    <string name="duplicates_note">eikon ainult leiab need. Midagi ei eemaldata enne, kui kinnitad Androidi enda dialoogiaknas, ja eemaldatud fotod lähevad kausta „Hiljuti kustutatud”, kust saad need taastada. Albumitesse lisatud foto koopiate puhul: sinu säilitatav koopia liidetakse nendesse albumitesse.</string>
+    <string name="duplicates_note">Echoes Gallery ainult leiab need. Midagi ei eemaldata enne, kui kinnitad Androidi enda dialoogiaknas, ja eemaldatud fotod lähevad kausta „Hiljuti kustutatud”, kust saad need taastada. Albumitesse lisatud foto koopiate puhul: sinu säilitatav koopia liidetakse nendesse albumitesse.</string>
     <plurals name="duplicate_exact">
         <item quantity="one">%d identne fail</item>
         <item quantity="other">%d identset faili</item>
@@ -383,7 +383,7 @@
     <string name="duplicate_marked">Teisaldatakse</string>
     <string name="duplicate_dismiss">Need pole duplikaadid</string>
     <string name="similar_dismiss">Need pole sarnased</string>
-    <string name="duplicates_empty_off">Duplikaadid on välja lülitatud. Lülita kohas Seaded, Analüüs sisse „Leia dubleerivaid fotosid”. eikon teeb sinu fotodest sõrmejäljed ainult sellel telefonil, ilma ühegi mudelita.</string>
+    <string name="duplicates_empty_off">Duplikaadid on välja lülitatud. Lülita kohas Seaded, Analüüs sisse „Leia dubleerivaid fotosid”. Echoes Gallery teeb sinu fotodest sõrmejäljed ainult sellel telefonil, ilma ühegi mudelita.</string>
     <string name="similar_empty_off">Sarnased kaadrid vajab kohas Seaded, Analüüs valikut „Leia fotosid selle järgi, mida need kujutavad”: see võrdleb, mida iga foto kujutab, kahe minuti jooksul tehtud fotode puhul.</string>
     <string name="duplicates_empty_working">Midagi pole veel leitud (%1$d %% analüüsitud). Analüüs töötab taustal laadimise ajal.</string>
     <string name="duplicates_empty_done">Duplikaate ei leitud.</string>
@@ -412,7 +412,7 @@
     <string name="memory_replay">Esita uuesti</string>
     <string name="memory_reset">Võta minu valikud tagasi</string>
     <string name="memory_done">Valmis. Oma valikud saad tagasi võtta Mälestuste menüüst.</string>
-    <string name="memories_empty">Mälestusi pole veel. eikon loob need kuupäevade, reiside, aastaaegade ja sinu nimetatud inimeste põhjal: „Sel päeval”, „Aasta tagasi”, reisid ja nädalavahetused kodust eemal, aastaaeg, keegi aasta jooksul. Reisid ja nädalavahetused vajavad Kohti, inimesed vajavad Inimesi (Seaded, Analüüs). Miski ei lahku telefonist.</string>
+    <string name="memories_empty">Mälestusi pole veel. Echoes Gallery loob need kuupäevade, reiside, aastaaegade ja sinu nimetatud inimeste põhjal: „Sel päeval”, „Aasta tagasi”, reisid ja nädalavahetused kodust eemal, aastaaeg, keegi aasta jooksul. Reisid ja nädalavahetused vajavad Kohti, inimesed vajavad Inimesi (Seaded, Analüüs). Miski ei lahku telefonist.</string>
     <string name="memories_note">Loodud kuupäevadest, kohtadest ja nimetatud inimestest lihtsate reeglitega; muusikat pole ning fotod valitakse lemmikute, suuruse ja nägude järgi, mitte selle järgi, kui head need välja näevad.</string>
     <string name="memory_no_photos">Sellel mälestusel pole enam kuvatavaid fotosid.</string>
 
@@ -512,7 +512,7 @@
     <string name="caption_edit">Muuda pildiallkirja</string>
     <string name="caption_title">Pildiallkiri</string>
     <string name="caption_hint">Mõni sõna sellest fotost</string>
-    <string name="caption_note">Hoitakse ainult eikonis; foto faili ei muudeta. Otsing leiab selle.</string>
+    <string name="caption_note">Hoitakse ainult rakenduses Echoes Gallery; foto faili ei muudeta. Otsing leiab selle.</string>
     <string name="date_change">Muuda kuupäeva ja kellaaega</string>
     <string name="date_revert">Taasta algne kuupäev</string>
     <string name="date_time_title">Kellaaeg</string>
@@ -528,7 +528,7 @@
     <string name="info_map_description">Väike kaart, mis näitab, kus foto on tehtud</string>
     <string name="metadata_done">Valmis. Foto ütleb nüüd seda; originaal on säilitatud, et saaksid selle taastada.</string>
     <string name="metadata_not_writable">Seda tüüpi faili ei saa muuta.</string>
-    <string name="metadata_needs_permission">Foto kuupäeva või asukoha muutmiseks peab eikon saama lugeda, kus fotod on tehtud: muidu näitab Android sellele koopiat ilma asukohata ja salvestamine kustutaks selle.</string>
+    <string name="metadata_needs_permission">Foto kuupäeva või asukoha muutmiseks peab Echoes Gallery saama lugeda, kus fotod on tehtud: muidu näitab Android sellele koopiat ilma asukohata ja salvestamine kustutaks selle.</string>
     <string name="metadata_nothing_to_revert">Pole midagi taastada.</string>
     <string name="metadata_interrupted">Selle foto varasem muudatus ei lõppenud. Selle originaal on säilitatud: taasta see enne kui midagi muud muudad.</string>
     <string name="metadata_failed">Muudatus ei õnnestunud. Foto pandi tagasi täpselt selliseks, nagu see oli.</string>
@@ -570,7 +570,7 @@
 
     <!-- Backup to your own server -->
     <string name="backup_title">Varundamine oma serverisse</string>
-    <string name="backup_intro">Kopeerib sinu fotod ja videod krüptitud ühenduse kaudu serverisse, mida sa ise haldad. Miski ei lahku sellest telefonist enne, kui lülitad varundamise sisse, kõik läheb ainult allolevasse serverisse ning eikon ei kustuta ega muuda seal kunagi midagi. Parooli või võtit hoitakse krüptituna Android Keystore’is.</string>
+    <string name="backup_intro">Kopeerib sinu fotod ja videod krüptitud ühenduse kaudu serverisse, mida sa ise haldad. Miski ei lahku sellest telefonist enne, kui lülitad varundamise sisse, kõik läheb ainult allolevasse serverisse ning Echoes Gallery ei kustuta ega muuda seal kunagi midagi. Parooli või võtit hoitakse krüptituna Android Keystore’is.</string>
     <string name="backup_kind_immich">Immich (ka see, mille Umbrel paigaldab)</string>
     <string name="backup_kind_nextcloud">Nextcloud või mistahes WebDAV-server</string>
     <string name="backup_address">Serveri aadress (https://…)</string>
@@ -625,34 +625,34 @@
     <string name="backup_retry_refused">Proovi tagasi lükatuid uuesti</string>
 
     <!-- Network consent -->
-    <string name="network_allow">Luba eikonil internetti kasutada</string>
-    <string name="network_allow_note">Väljas, kuni lülitad sisse. eikon kasutab võrku ainult sinu fotode kopeerimiseks allolevasse serverisse ja alles pärast seda, kui oled serveri seadistanud ja varundamise sisse lülitanud. Kui see on väljas, ei saa miski kuhugi ühenduda.</string>
-    <string name="settings_privacy_network">eikon võib minna võrku vaid ühe asja pärast: sinu fotode valikuline varundamine serverisse, mida sa ise haldad. See on väljas, kuni sa selle lubad (Seaded, Varundamine) ja serveri seadistad. Ei kasutusanalüütikat, ei reklaame, ei kontosid, ei Google’i teenuseid ega meie oma pilve: sellist pole olemas.</string>
+    <string name="network_allow">Luba rakendusel Echoes Gallery internetti kasutada</string>
+    <string name="network_allow_note">Väljas, kuni lülitad sisse. Echoes Gallery kasutab võrku ainult sinu fotode kopeerimiseks allolevasse serverisse ja alles pärast seda, kui oled serveri seadistanud ja varundamise sisse lülitanud. Kui see on väljas, ei saa miski kuhugi ühenduda.</string>
+    <string name="settings_privacy_network">Echoes Gallery võib minna võrku vaid ühe asja pärast: sinu fotode valikuline varundamine serverisse, mida sa ise haldad. See on väljas, kuni sa selle lubad (Seaded, Varundamine) ja serveri seadistad. Ei kasutusanalüütikat, ei reklaame, ei kontosid, ei Google’i teenuseid ega meie oma pilve: sellist pole olemas.</string>
 
     <!-- First-run screens -->
     <string name="onboarding_intro_title">Sinu fotod, sinu telefonis</string>
-    <string name="onboarding_intro_body">eikon on foto- ja videogalerii Androidile. See kuvab pildid, mida sinu telefon juba säilitab, leiab need kuupäeva, koha, inimeste või kujutatu järgi ning muudab neid, puudutamata kunagi originaale.</string>
+    <string name="onboarding_intro_body">Echoes Gallery on foto- ja videogalerii Androidile. See kuvab pildid, mida sinu telefon juba säilitab, leiab need kuupäeva, koha, inimeste või kujutatu järgi ning muudab neid, puudutamata kunagi originaale.</string>
     <string name="onboarding_point_local">Kõik jääb sellesse seadmesse. Ei kontot, ei kasutusanalüütikat, ei reklaame.</string>
     <string name="onboarding_point_independent">See ei toetu millelegi väljaspool sinu telefoni: ei Google’i teenuseid, ei pilve, ei kolmandate osapoolte servereid.</string>
     <string name="onboarding_point_yours">Kui soovid varukoopiat, läheb see ainult serverisse, mida sa ise haldad, ja ainult siis, kui sa selle seadistad.</string>
     <string name="onboarding_next">Edasi</string>
     <string name="onboarding_start">Alusta</string>
     <string name="onboarding_page">Leht %1$d / %2$d</string>
-    <string name="onboarding_permissions_title">Mida eikon küsib ja miks</string>
+    <string name="onboarding_permissions_title">Mida Echoes Gallery küsib ja miks</string>
     <string name="onboarding_permissions_intro">Vaja on ainult esimest. Igaüht neist saad hiljem muuta Seadetes või telefoni seadetes.</string>
     <string name="onboarding_perm_media_title">Fotod ja videod</string>
-    <string name="onboarding_perm_media_body">Et eikon saaks sinu kogu kuvada. See loeb faile seal, kus Android neid juba säilitab, ega kopeeri neid kuhugi. Soovi korral võid lubada vaid mõned fotod.</string>
+    <string name="onboarding_perm_media_body">Et Echoes Gallery saaks sinu kogu kuvada. See loeb faile seal, kus Android neid juba säilitab, ega kopeeri neid kuhugi. Soovi korral võid lubada vaid mõned fotod.</string>
     <string name="onboarding_perm_location_title">Fotode asukohad (valikuline)</string>
-    <string name="onboarding_perm_location_body">Android peidab rakenduste eest, kus foto on tehtud, kui sa seda ei luba. eikon kasutab seda foto koha näitamiseks võrguühenduseta kaardil ja koha järgi otsimiseks. Kohad arvutatakse telefonis: ühtegi asukohta ei saadeta kunagi kuhugi.</string>
+    <string name="onboarding_perm_location_body">Android peidab rakenduste eest, kus foto on tehtud, kui sa seda ei luba. Echoes Gallery kasutab seda foto koha näitamiseks võrguühenduseta kaardil ja koha järgi otsimiseks. Kohad arvutatakse telefonis: ühtegi asukohta ei saadeta kunagi kuhugi.</string>
     <string name="onboarding_perm_network_title">Internet (valikuline)</string>
-    <string name="onboarding_perm_network_body">Kasutatakse ainult ühe asja jaoks: sinu fotode kopeerimiseks serverisse, mida sa ise haldad (Immich, Nextcloud), kui sa selle kunagi seadistad. Muidu ei ühendu eikon kunagi millegagi. See on väljas, kuni lülitad selle siin sisse, ja saad selle igal ajal Seadetes uuesti välja lülitada.</string>
+    <string name="onboarding_perm_network_body">Kasutatakse ainult ühe asja jaoks: sinu fotode kopeerimiseks serverisse, mida sa ise haldad (Immich, Nextcloud), kui sa selle kunagi seadistad. Muidu ei ühendu Echoes Gallery kunagi millegagi. See on väljas, kuni lülitad selle siin sisse, ja saad selle igal ajal Seadetes uuesti välja lülitada.</string>
     <string name="onboarding_allow">Luba</string>
     <string name="onboarding_allowed">Lubatud</string>
     <string name="onboarding_promise">Miski siin ei sõltu millestki väljaspool sinu telefoni: ei Google’i teenuseid, ei kontosid, ei kasutusanalüütikat. Sinu fotod jäävad sellesse seadmesse või lähevad, kui nii valid, sinu enda serverisse.</string>
 
     <!-- Support -->
     <string name="support_title">Toetus</string>
-    <string name="support_body">eikon on tasuta, selles pole reklaame ja see ei jälgi sind. Kui see sulle meeldib, võid saata mõne sati Lightning-võrgu kaudu.</string>
+    <string name="support_body">Echoes Gallery on tasuta, selles pole reklaame ja see ei jälgi sind. Kui see sulle meeldib, võid saata mõne sati Lightning-võrgu kaudu.</string>
     <string name="support_button">Anneta Lightningiga</string>
     <string name="support_copied">Lightning-rahakotti ei leitud — aadress kopeeriti: %1$s</string>
 

@@ -14,7 +14,7 @@
 
     <!-- Permissions -->
     <string name="permission_title">Kuvasi pysyvät laitteellasi</string>
-    <string name="permission_body">eikon tarvitsee pääsyn kuviisi ja videoihisi voidakseen näyttää ne. Ne pysyvät laitteellasi: mitään ei lähetetä, ellet ota käyttöön varmuuskopiointia omalle palvelimellesi.</string>
+    <string name="permission_body">Echoes Gallery tarvitsee pääsyn kuviisi ja videoihisi voidakseen näyttää ne. Ne pysyvät laitteellasi: mitään ei lähetetä, ellet ota käyttöön varmuuskopiointia omalle palvelimellesi.</string>
     <string name="permission_grant">Salli pääsy</string>
     <string name="permission_denied">Pääsy evättiin. Voit sallia sen järjestelmän asetuksissa.</string>
     <string name="permission_open_settings">Avaa asetukset</string>
@@ -123,11 +123,11 @@
     <string name="theme_light">Vaalea</string>
     <string name="theme_dark">Tumma</string>
     <string name="settings_privacy">Yksityisyys</string>
-    <string name="settings_privacy_body">eikon toimii laitteellasi. Siinä ei ole tiliä eikä käytön analytiikkaa, ja sen tiedot on rajattu Androidin varmuuskopioiden ulkopuolelle.\n\nKuviasi ei koskaan kopioida: eikon pitää paikallista hakemistoa tiedostojen tiedoista (nimi, päivämäärä, koko, kansio), jotta kirjasto aukeaa heti. Sovelluksen poistaminen poistaa myös hakemiston.</string>
+    <string name="settings_privacy_body">Echoes Gallery toimii laitteellasi. Siinä ei ole tiliä eikä käytön analytiikkaa, ja sen tiedot on rajattu Androidin varmuuskopioiden ulkopuolelle.\n\nKuviasi ei koskaan kopioida: Echoes Gallery pitää paikallista hakemistoa tiedostojen tiedoista (nimi, päivämäärä, koko, kansio), jotta kirjasto aukeaa heti. Sovelluksen poistaminen poistaa myös hakemiston.</string>
     <string name="settings_storage_encrypted">Kirjaston tietokanta (hakemisto, albumit, muokkaukset, kuvatekstit ja analyysin löydökset) on salattu tällä puhelimella AES-256:lla. Sen avainta säilyttää Android Keystore.</string>
-    <string name="settings_storage_not_encrypted">Kirjaston tietokantaa ei voitu salata (%1$s), joten se on edelleen tallennettu salaamattomana. eikon yrittää uudelleen joka käynnistyksellä.</string>
+    <string name="settings_storage_not_encrypted">Kirjaston tietokantaa ei voitu salata (%1$s), joten se on edelleen tallennettu salaamattomana. Echoes Gallery yrittää uudelleen joka käynnistyksellä.</string>
     <string name="settings_storage_reset_title">Kirjaston tietokanta aloitettu alusta</string>
-    <string name="settings_storage_reset">Kirjaston tietokantaa suojannut avain hävisi, joten eikonin oli luotava uusi tietokanta. Lisäämäsi albumit, muokkaukset, kuvatekstit ja nimet ovat poissa. Kuvasi ovat koskemattomia, ja analyysi ajetaan uudelleen.</string>
+    <string name="settings_storage_reset">Kirjaston tietokantaa suojannut avain hävisi, joten Echoes Galleryn oli luotava uusi tietokanta. Lisäämäsi albumit, muokkaukset, kuvatekstit ja nimet ovat poissa. Kuvasi ovat koskemattomia, ja analyysi ajetaan uudelleen.</string>
     <string name="settings_storage_reset_ok">Selvä</string>
     <string name="settings_about">Tietoja</string>
     <string name="settings_licenses">Avoimen lähdekoodin lisenssit</string>
@@ -236,7 +236,7 @@
     <string name="setting_lock_hidden">Vaadi todennus ”Piilotetut”-kohtaan</string>
     <string name="setting_lock_trash">Vaadi todennus ”Äskettäin poistetut”-kohtaan</string>
     <string name="setting_show_hidden">Näytä ”Piilotetut” kokoelmissa</string>
-    <string name="setting_secure_screens">Piilota eikon viimeaikaisista sovelluksista ja estä näyttökuvat</string>
+    <string name="setting_secure_screens">Piilota Echoes Gallery viimeaikaisista sovelluksista ja estä näyttökuvat</string>
     <string name="settings_security_body">Piilotetut kohteet jäävät pois kirjastosta, kokoelmista ja hausta, ja ”Piilotetut”-kohdan avaaminen vaatii sormenjäljen, kasvot tai näytön lukituksen. Itse tiedostoja ei ole salattu, ja ne pysyvät puhelimesi tavallisessa tallennustilassa, jossa muut kuviin pääsevät sovellukset voivat yhä nähdä ne.</string>
 
     <!-- Search -->
@@ -266,7 +266,7 @@
     <string name="setting_analyze_places">Etsi kuvia paikan mukaan</string>
     <string name="setting_analyze_semantic">Etsi kuvia sen mukaan, mitä ne esittävät</string>
     <string name="setting_analyze_people">Etsi henkilöitä kuvista</string>
-    <string name="setting_analyze_people_note">Kasvot löydetään ja niitä verrataan vain tällä puhelimella. Mikään kasvoista ei koskaan poistu siitä, eikä eikon koskaan yritä tunnistaa ketään: se vain ryhmittelee toisiaan muistuttavat kasvot, ja ryhmille annat nimet sinä.</string>
+    <string name="setting_analyze_people_note">Kasvot löydetään ja niitä verrataan vain tällä puhelimella. Mikään kasvoista ei koskaan poistu siitä, eikä Echoes Gallery koskaan yritä tunnistaa ketään: se vain ryhmittelee toisiaan muistuttavat kasvot, ja ryhmille annat nimet sinä.</string>
     <string name="setting_analyze_duplicates">Etsi kaksoiskappaleita kuvista</string>
     <string name="setting_analyze_text">Etsi tekstiä kuvista</string>
     <string name="analysis_location_permission">Android piilottaa sovelluksilta, missä kuvat on otettu, kunnes sallit sen.</string>
@@ -298,7 +298,7 @@
     <string name="person_remove_from_people">Ei kasvot</string>
     <string name="people_show_hidden">Näytä piilotetut henkilöt (%1$d)</string>
     <string name="people_hide_hidden">Piilota piilotetut henkilöt</string>
-    <string name="people_empty_off">Henkilöt on pois päältä. Ota ”Etsi henkilöitä kuvista” käyttöön kohdassa Asetukset, Analyysi, niin eikon ryhmittelee löytämänsä kasvot. Kaikki pysyy tällä puhelimella.</string>
+    <string name="people_empty_off">Henkilöt on pois päältä. Ota ”Etsi henkilöitä kuvista” käyttöön kohdassa Asetukset, Analyysi, niin Echoes Gallery ryhmittelee löytämänsä kasvot. Kaikki pysyy tällä puhelimella.</string>
     <string name="people_empty_working">Kasvoja ei ole vielä löydetty (%1$d %% kuvistasi analysoitu). Analyysi toimii taustalla latauksen aikana.</string>
     <string name="people_empty_done">Kuvistasi ei löytynyt kasvoja.</string>
     <string name="people_go_settings">Avaa asetukset</string>
@@ -334,9 +334,9 @@
     <string name="collection_places">Paikat</string>
     <string name="places_map_note">Vain maiden ääriviivat ja suurempien kaupunkien nimet: karttakuvia ei ladata, eikä mikään sijainti poistu koskaan puhelimesta. Zoomaa nipistämällä tai kaksoisnapauttamalla, napauta merkkiä nähdäksesi sen kuvat.</string>
     <string name="places_map_description">Kartta paikoista, joissa kuvasi on otettu, ja merkit kuvaryhmille</string>
-    <string name="places_empty_off">Paikat on pois päältä. Ota ”Etsi kuvia paikan mukaan” käyttöön kohdassa Asetukset, Analyysi, niin eikon selvittää ilman verkkoyhteyttä, missä kuvasi on otettu, niiden GPS-tietojen perusteella.</string>
+    <string name="places_empty_off">Paikat on pois päältä. Ota ”Etsi kuvia paikan mukaan” käyttöön kohdassa Asetukset, Analyysi, niin Echoes Gallery selvittää ilman verkkoyhteyttä, missä kuvasi on otettu, niiden GPS-tietojen perusteella.</string>
     <string name="places_empty_working">Paikkoja ei ole vielä löydetty (%1$d %% kuvistasi analysoitu). Analyysi toimii taustalla latauksen aikana.</string>
-    <string name="places_empty_done">Yhdelläkään kuvallasi ei ole sijaintia, tai eikonilla ei ehkä ole lupaa lukea kuvien sijainteja (Asetukset, Analyysi).</string>
+    <string name="places_empty_done">Yhdelläkään kuvallasi ei ole sijaintia, tai Echoes Gallerylla ei ehkä ole lupaa lukea kuvien sijainteja (Asetukset, Analyysi).</string>
     <string name="section_places">Paikat ja matkat</string>
 
     <!-- Trips -->
@@ -349,7 +349,7 @@
         <item quantity="one">%d päivä</item>
         <item quantity="other">%d päivää</item>
     </plurals>
-    <string name="trips_empty">Matkoja ei löytynyt. Matka on joukko päiviä, joilta on vähintään 10 kuvaa ja jotka on vietetty vähintään 100 km:n päässä paikasta, jossa suurin osa kuvistasi otetaan. Tätä varten eikon tarvitsee kuvien sijainnit: ota ”Etsi kuvia paikan mukaan” käyttöön kohdassa Asetukset, Analyysi.</string>
+    <string name="trips_empty">Matkoja ei löytynyt. Matka on joukko päiviä, joilta on vähintään 10 kuvaa ja jotka on vietetty vähintään 100 km:n päässä paikasta, jossa suurin osa kuvistasi otetaan. Tätä varten Echoes Gallery tarvitsee kuvien sijainnit: ota ”Etsi kuvia paikan mukaan” käyttöön kohdassa Asetukset, Analyysi.</string>
 
     <!-- Duplicates and similar shots -->
     <string name="section_cleanup">Siivous</string>
@@ -357,7 +357,7 @@
     <string name="collection_similar">Samankaltaiset otokset</string>
     <string name="duplicates_title">Kaksoiskappaleet</string>
     <string name="similar_title">Samankaltaiset otokset</string>
-    <string name="duplicates_note">eikon vain löytää ne. Mitään ei poisteta, ennen kuin vahvistat Androidin omassa ikkunassa, ja poistetut kuvat siirtyvät kohtaan ”Äskettäin poistetut”, josta voit palauttaa ne. Albumeihin lisätyn kuvan kopioissa: säilyttämäsi kopio liittyy näihin albumeihin.</string>
+    <string name="duplicates_note">Echoes Gallery vain löytää ne. Mitään ei poisteta, ennen kuin vahvistat Androidin omassa ikkunassa, ja poistetut kuvat siirtyvät kohtaan ”Äskettäin poistetut”, josta voit palauttaa ne. Albumeihin lisätyn kuvan kopioissa: säilyttämäsi kopio liittyy näihin albumeihin.</string>
     <plurals name="duplicate_exact">
         <item quantity="one">%d identtinen tiedosto</item>
         <item quantity="other">%d identtistä tiedostoa</item>
@@ -383,7 +383,7 @@
     <string name="duplicate_marked">Siirretään</string>
     <string name="duplicate_dismiss">Nämä eivät ole kaksoiskappaleita</string>
     <string name="similar_dismiss">Nämä eivät ole samankaltaisia</string>
-    <string name="duplicates_empty_off">Kaksoiskappaleet on pois päältä. Ota ”Etsi kaksoiskappaleita kuvista” käyttöön kohdassa Asetukset, Analyysi. eikon laskee kuvistasi sormenjäljet vain tällä puhelimella, ilman mitään mallia.</string>
+    <string name="duplicates_empty_off">Kaksoiskappaleet on pois päältä. Ota ”Etsi kaksoiskappaleita kuvista” käyttöön kohdassa Asetukset, Analyysi. Echoes Gallery laskee kuvistasi sormenjäljet vain tällä puhelimella, ilman mitään mallia.</string>
     <string name="similar_empty_off">Samankaltaiset otokset vaatii ”Etsi kuvia sen mukaan, mitä ne esittävät” -asetuksen kohdassa Asetukset, Analyysi: se vertaa, mitä kukin kuva esittää, kahden minuutin sisällä otetuille kuville.</string>
     <string name="duplicates_empty_working">Mitään ei ole vielä löydetty (%1$d %% analysoitu). Analyysi toimii taustalla latauksen aikana.</string>
     <string name="duplicates_empty_done">Kaksoiskappaleita ei löytynyt.</string>
@@ -412,7 +412,7 @@
     <string name="memory_replay">Toista uudelleen</string>
     <string name="memory_reset">Kumoa valintani</string>
     <string name="memory_done">Valmis. Voit kumota valintasi Muistojen valikosta.</string>
-    <string name="memories_empty">Muistoja ei ole vielä. eikon luo ne päivämääristä, matkoista, vuodenajoista ja nimeämistäsi henkilöistä: ”Tänä päivänä”, ”Vuosi sitten”, matkat ja viikonloput poissa kotoa, vuodenaika, joku tiettynä vuonna. Matkat ja viikonloput tarvitsevat Paikat, henkilöt tarvitsevat Henkilöt (Asetukset, Analyysi). Mikään ei poistu puhelimesta.</string>
+    <string name="memories_empty">Muistoja ei ole vielä. Echoes Gallery luo ne päivämääristä, matkoista, vuodenajoista ja nimeämistäsi henkilöistä: ”Tänä päivänä”, ”Vuosi sitten”, matkat ja viikonloput poissa kotoa, vuodenaika, joku tiettynä vuonna. Matkat ja viikonloput tarvitsevat Paikat, henkilöt tarvitsevat Henkilöt (Asetukset, Analyysi). Mikään ei poistu puhelimesta.</string>
     <string name="memories_note">Luodaan päivämääristä, paikoista ja nimetyistä henkilöistä yksinkertaisilla säännöillä; musiikkia ei ole, ja kuvat valitaan suosikkien, koon ja kasvojen perusteella, ei sen mukaan, miten hyviä ne ovat.</string>
     <string name="memory_no_photos">Tällä muistolla ei ole enää näytettäviä kuvia.</string>
 
@@ -512,7 +512,7 @@
     <string name="caption_edit">Muokkaa kuvatekstiä</string>
     <string name="caption_title">Kuvateksti</string>
     <string name="caption_hint">Muutama sana tästä kuvasta</string>
-    <string name="caption_note">Säilytetään vain eikonissa; kuvan tiedostoa ei muuteta. Haku löytää sen.</string>
+    <string name="caption_note">Säilytetään vain Echoes Galleryssa; kuvan tiedostoa ei muuteta. Haku löytää sen.</string>
     <string name="date_change">Muuta päivämäärää ja kellonaikaa</string>
     <string name="date_revert">Palauta alkuperäinen päivämäärä</string>
     <string name="date_time_title">Kellonaika</string>
@@ -528,7 +528,7 @@
     <string name="info_map_description">Pieni kartta, joka näyttää, missä kuva on otettu</string>
     <string name="metadata_done">Valmis. Kuva kertoo nyt tämän; alkuperäinen säilytetään, jotta voit palauttaa sen.</string>
     <string name="metadata_not_writable">Tämän tyyppistä tiedostoa ei voi muuttaa.</string>
-    <string name="metadata_needs_permission">Kuvan päivämäärän tai sijainnin muuttaminen edellyttää, että eikon voi lukea, missä kuvat on otettu: ilman sitä Android näyttää sille kopion ilman sijaintia, ja tallennus poistaisi sen.</string>
+    <string name="metadata_needs_permission">Kuvan päivämäärän tai sijainnin muuttaminen edellyttää, että Echoes Gallery voi lukea, missä kuvat on otettu: ilman sitä Android näyttää sille kopion ilman sijaintia, ja tallennus poistaisi sen.</string>
     <string name="metadata_nothing_to_revert">Ei mitään palautettavaa.</string>
     <string name="metadata_interrupted">Tämän kuvan aiempi muutos ei valmistunut. Sen alkuperäinen on säilytetty: palauta se ennen kuin muutat mitään muuta.</string>
     <string name="metadata_failed">Muutos ei onnistunut. Kuva palautettiin täsmälleen sellaiseksi kuin se oli.</string>
@@ -570,7 +570,7 @@
 
     <!-- Backup to your own server -->
     <string name="backup_title">Varmuuskopiointi omalle palvelimelle</string>
-    <string name="backup_intro">Kopioi kuvasi ja videosi itse ylläpitämällesi palvelimelle salatun yhteyden kautta. Mikään ei poistu tältä puhelimelta, ennen kuin otat varmuuskopioinnin käyttöön, kaikki menee vain alla olevalle palvelimelle, eikä eikon koskaan poista tai muuta siellä mitään. Salasana tai avain säilytetään salattuna Android Keystoressa.</string>
+    <string name="backup_intro">Kopioi kuvasi ja videosi itse ylläpitämällesi palvelimelle salatun yhteyden kautta. Mikään ei poistu tältä puhelimelta, ennen kuin otat varmuuskopioinnin käyttöön, kaikki menee vain alla olevalle palvelimelle, eikä Echoes Gallery koskaan poista tai muuta siellä mitään. Salasana tai avain säilytetään salattuna Android Keystoressa.</string>
     <string name="backup_kind_immich">Immich (myös se, minkä Umbrel asentaa)</string>
     <string name="backup_kind_nextcloud">Nextcloud tai mikä tahansa WebDAV-palvelin</string>
     <string name="backup_address">Palvelimen osoite (https://…)</string>
@@ -625,34 +625,34 @@
     <string name="backup_retry_refused">Yritä hylättyjä uudelleen</string>
 
     <!-- Network consent -->
-    <string name="network_allow">Salli eikonin käyttää internetiä</string>
-    <string name="network_allow_note">Pois päältä, kunnes otat sen käyttöön. eikon käyttää verkkoa vain kuviesi kopioimiseen alla olevalle palvelimelle, ja vasta kun olet määrittänyt palvelimen ja ottanut varmuuskopioinnin käyttöön. Kun tämä on pois päältä, mikään ei voi muodostaa yhteyttä minnekään.</string>
-    <string name="settings_privacy_network">eikon voi mennä verkkoon vain yhtä asiaa varten: kuviesi valinnaista varmuuskopiointia itse ylläpitämällesi palvelimelle. Se on pois päältä, kunnes sallit sen (Asetukset, Varmuuskopiointi) ja määrität palvelimen. Ei käytön analytiikkaa, ei mainoksia, ei tilejä, ei Googlen palveluita eikä omaa pilveämme: sellaista ei ole.</string>
+    <string name="network_allow">Salli Echoes Galleryn käyttää internetiä</string>
+    <string name="network_allow_note">Pois päältä, kunnes otat sen käyttöön. Echoes Gallery käyttää verkkoa vain kuviesi kopioimiseen alla olevalle palvelimelle, ja vasta kun olet määrittänyt palvelimen ja ottanut varmuuskopioinnin käyttöön. Kun tämä on pois päältä, mikään ei voi muodostaa yhteyttä minnekään.</string>
+    <string name="settings_privacy_network">Echoes Gallery voi mennä verkkoon vain yhtä asiaa varten: kuviesi valinnaista varmuuskopiointia itse ylläpitämällesi palvelimelle. Se on pois päältä, kunnes sallit sen (Asetukset, Varmuuskopiointi) ja määrität palvelimen. Ei käytön analytiikkaa, ei mainoksia, ei tilejä, ei Googlen palveluita eikä omaa pilveämme: sellaista ei ole.</string>
 
     <!-- First-run screens -->
     <string name="onboarding_intro_title">Kuvasi, puhelimellasi</string>
-    <string name="onboarding_intro_body">eikon on kuva- ja videogalleria Androidille. Se näyttää kuvat, joita puhelimesi jo säilyttää, löytää ne päivämäärän, paikan, henkilöiden tai sisällön mukaan ja muokkaa niitä koskematta koskaan alkuperäisiin.</string>
+    <string name="onboarding_intro_body">Echoes Gallery on kuva- ja videogalleria Androidille. Se näyttää kuvat, joita puhelimesi jo säilyttää, löytää ne päivämäärän, paikan, henkilöiden tai sisällön mukaan ja muokkaa niitä koskematta koskaan alkuperäisiin.</string>
     <string name="onboarding_point_local">Kaikki pysyy tällä laitteella. Ei tiliä, ei käytön analytiikkaa, ei mainoksia.</string>
     <string name="onboarding_point_independent">Se ei nojaa mihinkään puhelimesi ulkopuoliseen: ei Googlen palveluita, ei pilveä, ei kolmansien osapuolten palvelimia.</string>
     <string name="onboarding_point_yours">Jos haluat varmuuskopion, se menee vain itse ylläpitämällesi palvelimelle, ja vain jos otat sen käyttöön.</string>
     <string name="onboarding_next">Seuraava</string>
     <string name="onboarding_start">Aloita</string>
     <string name="onboarding_page">Sivu %1$d / %2$d</string>
-    <string name="onboarding_permissions_title">Mitä eikon pyytää ja miksi</string>
+    <string name="onboarding_permissions_title">Mitä Echoes Gallery pyytää ja miksi</string>
     <string name="onboarding_permissions_intro">Vain ensimmäinen on välttämätön. Voit muuttaa mitä tahansa niistä myöhemmin Asetuksissa tai puhelimen asetuksissa.</string>
     <string name="onboarding_perm_media_title">Kuvat ja videot</string>
-    <string name="onboarding_perm_media_body">Jotta eikon voi näyttää kirjastosi. Se lukee tiedostot siellä, missä Android jo säilyttää niitä, eikä kopioi niitä minnekään. Halutessasi voit sallia vain joitakin kuvia.</string>
+    <string name="onboarding_perm_media_body">Jotta Echoes Gallery voi näyttää kirjastosi. Se lukee tiedostot siellä, missä Android jo säilyttää niitä, eikä kopioi niitä minnekään. Halutessasi voit sallia vain joitakin kuvia.</string>
     <string name="onboarding_perm_location_title">Kuvien sijainnit (valinnainen)</string>
-    <string name="onboarding_perm_location_body">Android piilottaa sovelluksilta, missä kuva on otettu, ellet salli sitä. eikon käyttää sitä näyttääkseen kuvan paikan offline-kartalla ja hakua varten paikan mukaan. Paikat lasketaan puhelimessa: mitään sijaintia ei koskaan lähetetä minnekään.</string>
+    <string name="onboarding_perm_location_body">Android piilottaa sovelluksilta, missä kuva on otettu, ellet salli sitä. Echoes Gallery käyttää sitä näyttääkseen kuvan paikan offline-kartalla ja hakua varten paikan mukaan. Paikat lasketaan puhelimessa: mitään sijaintia ei koskaan lähetetä minnekään.</string>
     <string name="onboarding_perm_network_title">Internet (valinnainen)</string>
-    <string name="onboarding_perm_network_body">Käytetään vain yhteen asiaan: kuviesi kopioimiseen itse ylläpitämällesi palvelimelle (Immich, Nextcloud), jos joskus otat sen käyttöön. Muuten eikon ei koskaan yhdistä mihinkään. Se on pois päältä, kunnes otat sen käyttöön tässä, ja voit sammuttaa sen milloin tahansa Asetuksissa.</string>
+    <string name="onboarding_perm_network_body">Käytetään vain yhteen asiaan: kuviesi kopioimiseen itse ylläpitämällesi palvelimelle (Immich, Nextcloud), jos joskus otat sen käyttöön. Muuten Echoes Gallery ei koskaan yhdistä mihinkään. Se on pois päältä, kunnes otat sen käyttöön tässä, ja voit sammuttaa sen milloin tahansa Asetuksissa.</string>
     <string name="onboarding_allow">Salli</string>
     <string name="onboarding_allowed">Sallittu</string>
     <string name="onboarding_promise">Mikään täällä ei riipu mistään puhelimesi ulkopuolisesta: ei Googlen palveluita, ei tilejä, ei käytön analytiikkaa. Kuvasi pysyvät tällä laitteella tai, jos niin valitset, menevät omalle palvelimellesi.</string>
 
     <!-- Support -->
     <string name="support_title">Tuki</string>
-    <string name="support_body">eikon on ilmainen, siinä ei ole mainoksia eikä se seuraa sinua. Jos pidät siitä, voit lähettää muutaman satoshin Lightning-verkon kautta.</string>
+    <string name="support_body">Echoes Gallery on ilmainen, siinä ei ole mainoksia eikä se seuraa sinua. Jos pidät siitä, voit lähettää muutaman satoshin Lightning-verkon kautta.</string>
     <string name="support_button">Lahjoita Lightningilla</string>
     <string name="support_copied">Lightning-lompakkoa ei löytynyt — osoite kopioitu: %1$s</string>
 

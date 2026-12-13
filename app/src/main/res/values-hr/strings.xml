@@ -14,7 +14,7 @@
 
     <!-- Permissions -->
     <string name="permission_title">Vaše fotografije ostaju na vašem uređaju</string>
-    <string name="permission_body">eikon treba pristup vašim fotografijama i videozapisima da bi ih prikazao. Ostaju na vašem uređaju: ništa se ne prenosi, osim ako postavite sigurnosnu kopiju na vlastiti poslužitelj.</string>
+    <string name="permission_body">Echoes Gallery treba pristup vašim fotografijama i videozapisima da bi ih prikazao. Ostaju na vašem uređaju: ništa se ne prenosi, osim ako postavite sigurnosnu kopiju na vlastiti poslužitelj.</string>
     <string name="permission_grant">Dopusti pristup</string>
     <string name="permission_denied">Pristup je odbijen. Možete ga dopustiti u postavkama sustava.</string>
     <string name="permission_open_settings">Otvori postavke</string>
@@ -125,11 +125,11 @@
     <string name="theme_light">Svijetla</string>
     <string name="theme_dark">Tamna</string>
     <string name="settings_privacy">Privatnost</string>
-    <string name="settings_privacy_body">eikon radi na vašem uređaju. Nema račun ni analitiku, a njegovi su podaci isključeni iz Androidovih sigurnosnih kopija.\n\nVaše se fotografije nikada ne kopiraju: eikon vodi lokalni indeks s podacima o datotekama (naziv, datum, veličina, mapa) kako bi se biblioteka otvorila trenutačno. Brisanjem aplikacije briše se i indeks.</string>
+    <string name="settings_privacy_body">Echoes Gallery radi na vašem uređaju. Nema račun ni analitiku, a njegovi su podaci isključeni iz Androidovih sigurnosnih kopija.\n\nVaše se fotografije nikada ne kopiraju: Echoes Gallery vodi lokalni indeks s podacima o datotekama (naziv, datum, veličina, mapa) kako bi se biblioteka otvorila trenutačno. Brisanjem aplikacije briše se i indeks.</string>
     <string name="settings_storage_encrypted">Baza podataka biblioteke (indeks, albumi, uređivanja, opisi i ono što je analiza pronašla) šifrirana je na ovom telefonu algoritmom AES-256. Njezin ključ čuva Android Keystore.</string>
-    <string name="settings_storage_not_encrypted">Bazu podataka biblioteke nije bilo moguće šifrirati (%1$s), pa je i dalje pohranjena nešifrirana. eikon pokušava ponovno pri svakom pokretanju.</string>
+    <string name="settings_storage_not_encrypted">Bazu podataka biblioteke nije bilo moguće šifrirati (%1$s), pa je i dalje pohranjena nešifrirana. Echoes Gallery pokušava ponovno pri svakom pokretanju.</string>
     <string name="settings_storage_reset_title">Baza podataka biblioteke započeta je iznova</string>
-    <string name="settings_storage_reset">Ključ koji je štitio bazu podataka biblioteke izgubljen je, pa je eikon morao započeti novu. Albumi, uređivanja, opisi i imena koje ste dodali nestali su. Vaše su fotografije netaknute, a analiza će se ponovno izvršiti.</string>
+    <string name="settings_storage_reset">Ključ koji je štitio bazu podataka biblioteke izgubljen je, pa je Echoes Gallery morao započeti novu. Albumi, uređivanja, opisi i imena koje ste dodali nestali su. Vaše su fotografije netaknute, a analiza će se ponovno izvršiti.</string>
     <string name="settings_storage_reset_ok">Razumijem</string>
     <string name="settings_about">O aplikaciji</string>
     <string name="settings_licenses">Licencije otvorenog koda</string>
@@ -246,7 +246,7 @@
     <string name="setting_lock_hidden">Zahtijevaj autentifikaciju za „Skriveno”</string>
     <string name="setting_lock_trash">Zahtijevaj autentifikaciju za „Nedavno izbrisano”</string>
     <string name="setting_show_hidden">Prikaži „Skriveno” u Zbirkama</string>
-    <string name="setting_secure_screens">Sakrij eikon u nedavnim aplikacijama i blokiraj snimke zaslona</string>
+    <string name="setting_secure_screens">Sakrij Echoes Gallery u nedavnim aplikacijama i blokiraj snimke zaslona</string>
     <string name="settings_security_body">Skrivene stavke izostavljene su iz biblioteke, zbirki i pretraživanja, a za otvaranje „Skriveno” traži se otisak prsta, lice ili zaključavanje zaslona. Same datoteke nisu šifrirane i ostaju u uobičajenoj pohrani telefona, gdje ih druge aplikacije s pristupom fotografijama i dalje mogu vidjeti.</string>
 
     <!-- Search -->
@@ -276,7 +276,7 @@
     <string name="setting_analyze_places">Pronađi fotografije po mjestu</string>
     <string name="setting_analyze_semantic">Pronađi fotografije po onome što prikazuju</string>
     <string name="setting_analyze_people">Pronađi osobe na fotografijama</string>
-    <string name="setting_analyze_people_note">Lica se pronalaze i uspoređuju samo na ovom telefonu. Ništa o licu nikada ga ne napušta, a eikon nikada ne pokušava nikoga prepoznati: samo grupira lica koja izgledaju slično, a skupine imenujete vi.</string>
+    <string name="setting_analyze_people_note">Lica se pronalaze i uspoređuju samo na ovom telefonu. Ništa o licu nikada ga ne napušta, a Echoes Gallery nikada ne pokušava nikoga prepoznati: samo grupira lica koja izgledaju slično, a skupine imenujete vi.</string>
     <string name="setting_analyze_duplicates">Pronađi duplicirane fotografije</string>
     <string name="setting_analyze_text">Pronađi tekst na fotografijama</string>
     <string name="analysis_location_permission">Android skriva od aplikacija gdje su fotografije snimljene dok to ne dopustite.</string>
@@ -308,7 +308,7 @@
     <string name="person_remove_from_people">Nije lice</string>
     <string name="people_show_hidden">Prikaži skrivene osobe (%1$d)</string>
     <string name="people_hide_hidden">Sakrij skrivene osobe</string>
-    <string name="people_empty_off">Osobe su isključene. Uključite „Pronađi osobe na fotografijama” u Postavke, Analiza, i eikon će grupirati lica koja pronađe. Sve ostaje na ovom telefonu.</string>
+    <string name="people_empty_off">Osobe su isključene. Uključite „Pronađi osobe na fotografijama” u Postavke, Analiza, i Echoes Gallery će grupirati lica koja pronađe. Sve ostaje na ovom telefonu.</string>
     <string name="people_empty_working">Još nema pronađenih lica (analizirano %1$d %% vaših fotografija). Analiza radi u pozadini tijekom punjenja.</string>
     <string name="people_empty_done">Na vašim fotografijama nisu pronađena lica.</string>
     <string name="people_go_settings">Otvori postavke</string>
@@ -347,9 +347,9 @@
     <string name="collection_places">Mjesta</string>
     <string name="places_map_note">Samo obrisi zemalja i nazivi većih gradova: ne preuzimaju se slike karata i nijedna pozicija nikada ne napušta telefon. Za zumiranje raširite prste ili dvaput dodirnite, dodirnite oznaku da vidite njezine fotografije.</string>
     <string name="places_map_description">Karta mjesta gdje su snimljene vaše fotografije, s oznakama za skupine fotografija</string>
-    <string name="places_empty_off">Mjesta su isključena. Uključite „Pronađi fotografije po mjestu” u Postavke, Analiza, i eikon će izvan mreže odrediti gdje su vaše fotografije snimljene iz njihovih GPS podataka.</string>
+    <string name="places_empty_off">Mjesta su isključena. Uključite „Pronađi fotografije po mjestu” u Postavke, Analiza, i Echoes Gallery će izvan mreže odrediti gdje su vaše fotografije snimljene iz njihovih GPS podataka.</string>
     <string name="places_empty_working">Još nema pronađenih mjesta (analizirano %1$d %% vaših fotografija). Analiza radi u pozadini tijekom punjenja.</string>
-    <string name="places_empty_done">Nijedna vaša fotografija nema poziciju ili eikon možda nema dopuštenje za čitanje lokacija fotografija (Postavke, Analiza).</string>
+    <string name="places_empty_done">Nijedna vaša fotografija nema poziciju ili Echoes Gallery možda nema dopuštenje za čitanje lokacija fotografija (Postavke, Analiza).</string>
     <string name="section_places">Mjesta i putovanja</string>
 
     <!-- Trips -->
@@ -363,7 +363,7 @@
         <item quantity="few">%d dana</item>
         <item quantity="other">%d dana</item>
     </plurals>
-    <string name="trips_empty">Nisu pronađena putovanja. Putovanje je niz dana, s najmanje 10 fotografija, provedenih najmanje 100 km od mjesta gdje snimate većinu fotografija. Za to eikonu trebaju pozicije fotografija: uključite „Pronađi fotografije po mjestu” u Postavke, Analiza.</string>
+    <string name="trips_empty">Nisu pronađena putovanja. Putovanje je niz dana, s najmanje 10 fotografija, provedenih najmanje 100 km od mjesta gdje snimate većinu fotografija. Za to aplikaciji Echoes Gallery trebaju pozicije fotografija: uključite „Pronađi fotografije po mjestu” u Postavke, Analiza.</string>
 
     <!-- Duplicates and similar shots -->
     <string name="section_cleanup">Čišćenje</string>
@@ -371,7 +371,7 @@
     <string name="collection_similar">Slični snimci</string>
     <string name="duplicates_title">Duplikati</string>
     <string name="similar_title">Slični snimci</string>
-    <string name="duplicates_note">eikon ih samo pronalazi. Ništa se ne uklanja dok ne potvrdite u dijaloškom okviru samog Androida, a uklonjene fotografije idu u „Nedavno izbrisano”, gdje ih možete vratiti. Kod kopija fotografije koju ste dodali u albume: kopija koju zadržite pridružuje se tim albumima.</string>
+    <string name="duplicates_note">Echoes Gallery ih samo pronalazi. Ništa se ne uklanja dok ne potvrdite u dijaloškom okviru samog Androida, a uklonjene fotografije idu u „Nedavno izbrisano”, gdje ih možete vratiti. Kod kopija fotografije koju ste dodali u albume: kopija koju zadržite pridružuje se tim albumima.</string>
     <plurals name="duplicate_exact">
         <item quantity="one">%d identična datoteka</item>
         <item quantity="few">%d identične datoteke</item>
@@ -402,7 +402,7 @@
     <string name="duplicate_marked">Za premještanje</string>
     <string name="duplicate_dismiss">Ovo nisu duplikati</string>
     <string name="similar_dismiss">Ovo nisu slični snimci</string>
-    <string name="duplicates_empty_off">Duplikati su isključeni. Uključite „Pronađi duplicirane fotografije” u Postavke, Analiza. eikon izrađuje otiske vaših fotografija samo na ovom telefonu, bez ikakvog modela.</string>
+    <string name="duplicates_empty_off">Duplikati su isključeni. Uključite „Pronađi duplicirane fotografije” u Postavke, Analiza. Echoes Gallery izrađuje otiske vaših fotografija samo na ovom telefonu, bez ikakvog modela.</string>
     <string name="similar_empty_off">Slični snimci trebaju „Pronađi fotografije po onome što prikazuju” u Postavke, Analiza: uspoređuje što prikazuje svaka fotografija, za fotografije snimljene unutar dvije minute jedna od druge.</string>
     <string name="duplicates_empty_working">Još ništa nije pronađeno (analizirano %1$d %%). Analiza radi u pozadini tijekom punjenja.</string>
     <string name="duplicates_empty_done">Nisu pronađeni duplikati.</string>
@@ -431,7 +431,7 @@
     <string name="memory_replay">Reproduciraj ponovno</string>
     <string name="memory_reset">Poništi moje odabire</string>
     <string name="memory_done">Gotovo. Svoje odabire možete poništiti u izborniku Uspomena.</string>
-    <string name="memories_empty">Još nema uspomena. eikon ih izrađuje iz datuma, putovanja, godišnjih doba i osoba koje ste imenovali: „Na današnji dan”, „Prije godinu dana”, putovanja i vikendi izvan kuće, godišnje doba, netko u određenoj godini. Putovanja i vikendi trebaju Mjesta, osobe trebaju Osobe (Postavke, Analiza). Ništa ne napušta telefon.</string>
+    <string name="memories_empty">Još nema uspomena. Echoes Gallery ih izrađuje iz datuma, putovanja, godišnjih doba i osoba koje ste imenovali: „Na današnji dan”, „Prije godinu dana”, putovanja i vikendi izvan kuće, godišnje doba, netko u određenoj godini. Putovanja i vikendi trebaju Mjesta, osobe trebaju Osobe (Postavke, Analiza). Ništa ne napušta telefon.</string>
     <string name="memories_note">Izrađeno iz datuma, mjesta i imenovanih osoba jednostavnim pravilima; nema glazbe, a fotografije se biraju prema omiljenima, veličini i licima, a ne prema tome koliko dobro izgledaju.</string>
     <string name="memory_no_photos">Ova uspomena više nema fotografija za prikaz.</string>
 
@@ -533,7 +533,7 @@
     <string name="caption_edit">Uredi opis</string>
     <string name="caption_title">Opis</string>
     <string name="caption_hint">Nekoliko riječi o ovoj fotografiji</string>
-    <string name="caption_note">Čuva se samo u eikonu; datoteka fotografije ne mijenja se. Pretraživanje ga pronalazi.</string>
+    <string name="caption_note">Čuva se samo u aplikaciji Echoes Gallery; datoteka fotografije ne mijenja se. Pretraživanje ga pronalazi.</string>
     <string name="date_change">Promijeni datum i vrijeme</string>
     <string name="date_revert">Vrati izvorni datum</string>
     <string name="date_time_title">Doba dana</string>
@@ -549,7 +549,7 @@
     <string name="info_map_description">Mala karta koja prikazuje gdje je fotografija snimljena</string>
     <string name="metadata_done">Gotovo. Fotografija sada navodi ovo; original je sačuvan kako biste ga mogli vratiti.</string>
     <string name="metadata_not_writable">Ova se vrsta datoteke ne može mijenjati.</string>
-    <string name="metadata_needs_permission">Da bi promijenio datum ili lokaciju fotografije, eikon mora moći čitati gdje su fotografije snimljene: bez toga mu Android prikazuje kopiju bez lokacije, a spremanje bi je izbrisalo.</string>
+    <string name="metadata_needs_permission">Da bi promijenio datum ili lokaciju fotografije, Echoes Gallery mora moći čitati gdje su fotografije snimljene: bez toga mu Android prikazuje kopiju bez lokacije, a spremanje bi je izbrisalo.</string>
     <string name="metadata_nothing_to_revert">Nema što vratiti.</string>
     <string name="metadata_interrupted">Prethodna promjena ove fotografije nije dovršena. Njezin je original sačuvan: vratite ga prije nego što promijenite bilo što drugo.</string>
     <string name="metadata_failed">Promjena nije uspjela. Fotografija je vraćena točno onakva kakva je bila.</string>
@@ -591,7 +591,7 @@
 
     <!-- Backup to your own server -->
     <string name="backup_title">Sigurnosna kopija na vlastiti poslužitelj</string>
-    <string name="backup_intro">Kopira vaše fotografije i videozapise na poslužitelj kojim upravljate sami, putem šifrirane veze. Ništa ne napušta ovaj telefon dok ne uključite sigurnosnu kopiju, sve ide samo na poslužitelj naveden u nastavku, a eikon na njemu nikada ništa ne briše niti mijenja. Zaporka ili ključ pohranjuje se šifrirano u Android Keystoreu.</string>
+    <string name="backup_intro">Kopira vaše fotografije i videozapise na poslužitelj kojim upravljate sami, putem šifrirane veze. Ništa ne napušta ovaj telefon dok ne uključite sigurnosnu kopiju, sve ide samo na poslužitelj naveden u nastavku, a Echoes Gallery na njemu nikada ništa ne briše niti mijenja. Zaporka ili ključ pohranjuje se šifrirano u Android Keystoreu.</string>
     <string name="backup_kind_immich">Immich (i ono što instalira Umbrel)</string>
     <string name="backup_kind_nextcloud">Nextcloud ili bilo koji WebDAV poslužitelj</string>
     <string name="backup_address">Adresa poslužitelja (https://…)</string>
@@ -648,34 +648,34 @@
     <string name="backup_retry_refused">Pokušaj ponovno odbijene</string>
 
     <!-- Network consent -->
-    <string name="network_allow">Dopusti eikonu upotrebu interneta</string>
-    <string name="network_allow_note">Isključeno dok to ne uključite. eikon koristi mrežu samo za kopiranje vaših fotografija na poslužitelj u nastavku, i to tek nakon što postavite poslužitelj i uključite sigurnosnu kopiju. Kad je ovo isključeno, ništa se ne može nigdje povezati.</string>
-    <string name="settings_privacy_network">eikon može ići na internet samo zbog jedne stvari: neobvezne sigurnosne kopije vaših fotografija na poslužitelj kojim upravljate sami. Ona je isključena dok je ne dopustite (Postavke, Sigurnosna kopija) i ne postavite poslužitelj. Bez analitike, bez oglasa, bez računa, bez Googleovih usluga i bez našeg oblaka: nema ga.</string>
+    <string name="network_allow">Dopusti aplikaciji Echoes Gallery upotrebu interneta</string>
+    <string name="network_allow_note">Isključeno dok to ne uključite. Echoes Gallery koristi mrežu samo za kopiranje vaših fotografija na poslužitelj u nastavku, i to tek nakon što postavite poslužitelj i uključite sigurnosnu kopiju. Kad je ovo isključeno, ništa se ne može nigdje povezati.</string>
+    <string name="settings_privacy_network">Echoes Gallery može ići na internet samo zbog jedne stvari: neobvezne sigurnosne kopije vaših fotografija na poslužitelj kojim upravljate sami. Ona je isključena dok je ne dopustite (Postavke, Sigurnosna kopija) i ne postavite poslužitelj. Bez analitike, bez oglasa, bez računa, bez Googleovih usluga i bez našeg oblaka: nema ga.</string>
 
     <!-- First-run screens -->
     <string name="onboarding_intro_title">Vaše fotografije, na vašem telefonu</string>
-    <string name="onboarding_intro_body">eikon je galerija fotografija i videozapisa za Android. Prikazuje slike koje vaš telefon već čuva, pronalazi ih po datumu, mjestu, osobama ili onome što prikazuju te ih uređuje bez dodirivanja originala.</string>
+    <string name="onboarding_intro_body">Echoes Gallery je galerija fotografija i videozapisa za Android. Prikazuje slike koje vaš telefon već čuva, pronalazi ih po datumu, mjestu, osobama ili onome što prikazuju te ih uređuje bez dodirivanja originala.</string>
     <string name="onboarding_point_local">Sve ostaje na ovom uređaju. Bez računa, bez analitike, bez oglasa.</string>
     <string name="onboarding_point_independent">Ne oslanja se ni na što izvan vašeg telefona: bez Googleovih usluga, bez oblaka, bez poslužitelja trećih strana.</string>
     <string name="onboarding_point_yours">Ako želite sigurnosnu kopiju, ona ide samo na poslužitelj kojim upravljate sami, i samo ako je postavite.</string>
     <string name="onboarding_next">Dalje</string>
     <string name="onboarding_start">Započni</string>
     <string name="onboarding_page">Stranica %1$d od %2$d</string>
-    <string name="onboarding_permissions_title">Što eikon traži i zašto</string>
+    <string name="onboarding_permissions_title">Što Echoes Gallery traži i zašto</string>
     <string name="onboarding_permissions_intro">Potrebno je samo prvo. Bilo koje od njih možete kasnije promijeniti u Postavkama ili u postavkama telefona.</string>
     <string name="onboarding_perm_media_title">Fotografije i videozapisi</string>
-    <string name="onboarding_perm_media_body">Da bi eikon mogao prikazati vašu biblioteku. Čita datoteke ondje gdje ih Android već čuva i ne kopira ih nikamo. Ako želite, možete dopustiti samo neke fotografije.</string>
+    <string name="onboarding_perm_media_body">Da bi Echoes Gallery mogao prikazati vašu biblioteku. Čita datoteke ondje gdje ih Android već čuva i ne kopira ih nikamo. Ako želite, možete dopustiti samo neke fotografije.</string>
     <string name="onboarding_perm_location_title">Lokacije fotografija (neobvezno)</string>
-    <string name="onboarding_perm_location_body">Android skriva od aplikacija gdje je fotografija snimljena, osim ako to dopustite. eikon to koristi za prikaz mjesta fotografije na karti izvan mreže i za pretraživanje po mjestu. Mjesta se određuju na telefonu: nijedna se pozicija nikada nikamo ne šalje.</string>
+    <string name="onboarding_perm_location_body">Android skriva od aplikacija gdje je fotografija snimljena, osim ako to dopustite. Echoes Gallery to koristi za prikaz mjesta fotografije na karti izvan mreže i za pretraživanje po mjestu. Mjesta se određuju na telefonu: nijedna se pozicija nikada nikamo ne šalje.</string>
     <string name="onboarding_perm_network_title">Internet (neobvezno)</string>
-    <string name="onboarding_perm_network_body">Koristi se samo za jednu stvar: kopiranje vaših fotografija na poslužitelj kojim upravljate sami (Immich, Nextcloud), ako ga ikada postavite. Inače se eikon ni s čim ne povezuje. Isključeno je dok ovdje ne uključite, a možete ga bilo kada ponovno isključiti u Postavkama.</string>
+    <string name="onboarding_perm_network_body">Koristi se samo za jednu stvar: kopiranje vaših fotografija na poslužitelj kojim upravljate sami (Immich, Nextcloud), ako ga ikada postavite. Inače se Echoes Gallery ni s čim ne povezuje. Isključeno je dok ovdje ne uključite, a možete ga bilo kada ponovno isključiti u Postavkama.</string>
     <string name="onboarding_allow">Dopusti</string>
     <string name="onboarding_allowed">Dopušteno</string>
     <string name="onboarding_promise">Ovdje ništa ne ovisi o ničemu izvan vašeg telefona: bez Googleovih usluga, bez računa, bez analitike. Vaše fotografije ostaju na ovom uređaju ili, ako tako odaberete, idu na vaš vlastiti poslužitelj.</string>
 
     <!-- Support -->
     <string name="support_title">Podrška</string>
-    <string name="support_body">eikon je besplatan, nema oglasa i ne prati vas. Ako vam se sviđa, možete poslati nekoliko satoshija putem mreže Lightning.</string>
+    <string name="support_body">Echoes Gallery je besplatan, nema oglasa i ne prati vas. Ako vam se sviđa, možete poslati nekoliko satoshija putem mreže Lightning.</string>
     <string name="support_button">Doniraj putem Lightninga</string>
     <string name="support_copied">Nije pronađen nijedan Lightning novčanik — adresa je kopirana: %1$s</string>
 

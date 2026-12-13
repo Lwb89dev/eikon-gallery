@@ -14,7 +14,7 @@
 
     <!-- Permissions -->
     <string name="permission_title">Dina bilder stannar på din enhet</string>
-    <string name="permission_body">eikon behöver tillgång till dina bilder och videor för att visa dem. De stannar på din enhet: ingenting laddas upp om du inte ställer in säkerhetskopiering till en egen server.</string>
+    <string name="permission_body">Echoes Gallery behöver tillgång till dina bilder och videor för att visa dem. De stannar på din enhet: ingenting laddas upp om du inte ställer in säkerhetskopiering till en egen server.</string>
     <string name="permission_grant">Tillåt åtkomst</string>
     <string name="permission_denied">Åtkomsten nekades. Du kan tillåta den i systeminställningarna.</string>
     <string name="permission_open_settings">Öppna inställningar</string>
@@ -123,11 +123,11 @@
     <string name="theme_light">Ljust</string>
     <string name="theme_dark">Mörkt</string>
     <string name="settings_privacy">Integritet</string>
-    <string name="settings_privacy_body">eikon fungerar på din enhet. Det har inget konto och ingen analys av användningen, och dess data är undantagna från Androids säkerhetskopior.\n\nDina bilder kopieras aldrig: eikon för ett lokalt index med filuppgifter (namn, datum, storlek, mapp) så att biblioteket öppnas direkt. Om du tar bort appen tas indexet bort.</string>
+    <string name="settings_privacy_body">Echoes Gallery fungerar på din enhet. Det har inget konto och ingen analys av användningen, och dess data är undantagna från Androids säkerhetskopior.\n\nDina bilder kopieras aldrig: Echoes Gallery för ett lokalt index med filuppgifter (namn, datum, storlek, mapp) så att biblioteket öppnas direkt. Om du tar bort appen tas indexet bort.</string>
     <string name="settings_storage_encrypted">Bibliotekets databas (indexet, album, redigeringar, bildtexter och det analysen hittat) är krypterad på den här telefonen med AES-256. Nyckeln förvaras av Android Keystore.</string>
-    <string name="settings_storage_not_encrypted">Det gick inte att kryptera bibliotekets databas (%1$s), så den är fortfarande lagrad okrypterad. eikon försöker igen vid varje start.</string>
+    <string name="settings_storage_not_encrypted">Det gick inte att kryptera bibliotekets databas (%1$s), så den är fortfarande lagrad okrypterad. Echoes Gallery försöker igen vid varje start.</string>
     <string name="settings_storage_reset_title">Bibliotekets databas har startats om</string>
-    <string name="settings_storage_reset">Nyckeln som skyddade bibliotekets databas gick förlorad, så eikon fick skapa en ny. Album, redigeringar, bildtexter och namn som du lagt till är borta. Dina bilder är orörda och analysen körs igen.</string>
+    <string name="settings_storage_reset">Nyckeln som skyddade bibliotekets databas gick förlorad, så Echoes Gallery fick skapa en ny. Album, redigeringar, bildtexter och namn som du lagt till är borta. Dina bilder är orörda och analysen körs igen.</string>
     <string name="settings_storage_reset_ok">Uppfattat</string>
     <string name="settings_about">Om</string>
     <string name="settings_licenses">Öppen källkod-licenser</string>
@@ -236,7 +236,7 @@
     <string name="setting_lock_hidden">Kräv autentisering för Dolda</string>
     <string name="setting_lock_trash">Kräv autentisering för Nyligen borttagna</string>
     <string name="setting_show_hidden">Visa Dolda i Samlingar</string>
-    <string name="setting_secure_screens">Dölj eikon bland senaste appar och blockera skärmdumpar</string>
+    <string name="setting_secure_screens">Dölj Echoes Gallery bland senaste appar och blockera skärmdumpar</string>
     <string name="settings_security_body">Dolda objekt lämnas utanför biblioteket, samlingarna och sökningen, och för att öppna Dolda krävs fingeravtryck, ansikte eller skärmlås. Själva filerna är inte krypterade och ligger kvar i telefonens vanliga lagring, där andra appar med tillgång till bilder fortfarande kan se dem.</string>
 
     <!-- Search -->
@@ -266,7 +266,7 @@
     <string name="setting_analyze_places">Hitta bilder efter plats</string>
     <string name="setting_analyze_semantic">Hitta bilder efter vad de visar</string>
     <string name="setting_analyze_people">Hitta personer i bilder</string>
-    <string name="setting_analyze_people_note">Ansikten hittas och jämförs bara på den här telefonen. Ingenting om ett ansikte lämnar den någonsin, och eikon försöker aldrig identifiera någon: det grupperar bara ansikten som liknar varandra, och du namnger grupperna.</string>
+    <string name="setting_analyze_people_note">Ansikten hittas och jämförs bara på den här telefonen. Ingenting om ett ansikte lämnar den någonsin, och Echoes Gallery försöker aldrig identifiera någon: det grupperar bara ansikten som liknar varandra, och du namnger grupperna.</string>
     <string name="setting_analyze_duplicates">Hitta dubbletter av bilder</string>
     <string name="setting_analyze_text">Hitta text i bilder</string>
     <string name="analysis_location_permission">Android döljer var bilderna togs för appar tills du tillåter det.</string>
@@ -298,7 +298,7 @@
     <string name="person_remove_from_people">Inte ett ansikte</string>
     <string name="people_show_hidden">Visa dolda personer (%1$d)</string>
     <string name="people_hide_hidden">Dölj dolda personer</string>
-    <string name="people_empty_off">Personer är avstängt. Slå på ”Hitta personer i bilder” under Inställningar, Analys, så grupperar eikon de ansikten det hittar. Allt stannar på den här telefonen.</string>
+    <string name="people_empty_off">Personer är avstängt. Slå på ”Hitta personer i bilder” under Inställningar, Analys, så grupperar Echoes Gallery de ansikten det hittar. Allt stannar på den här telefonen.</string>
     <string name="people_empty_working">Inga ansikten har hittats ännu (%1$d %% av dina bilder analyserade). Analysen körs i bakgrunden under laddning.</string>
     <string name="people_empty_done">Inga ansikten hittades i dina bilder.</string>
     <string name="people_go_settings">Öppna inställningar</string>
@@ -334,9 +334,9 @@
     <string name="collection_places">Platser</string>
     <string name="places_map_note">Bara konturer av länder och namnen på större städer: inga kartbilder laddas ned och ingen position lämnar någonsin telefonen. Zooma genom att nypa eller dubbeltrycka, tryck på en markör för att se dess bilder.</string>
     <string name="places_map_description">Karta över var dina bilder togs, med markörer för grupper av bilder</string>
-    <string name="places_empty_off">Platser är avstängt. Slå på ”Hitta bilder efter plats” under Inställningar, Analys, så räknar eikon ut offline var dina bilder togs utifrån deras GPS-data.</string>
+    <string name="places_empty_off">Platser är avstängt. Slå på ”Hitta bilder efter plats” under Inställningar, Analys, så räknar Echoes Gallery ut offline var dina bilder togs utifrån deras GPS-data.</string>
     <string name="places_empty_working">Inga platser har hittats ännu (%1$d %% av dina bilder analyserade). Analysen körs i bakgrunden under laddning.</string>
-    <string name="places_empty_done">Ingen av dina bilder har en position, eller så får eikon kanske inte läsa bildernas platser (Inställningar, Analys).</string>
+    <string name="places_empty_done">Ingen av dina bilder har en position, eller så får Echoes Gallery kanske inte läsa bildernas platser (Inställningar, Analys).</string>
     <string name="section_places">Platser och resor</string>
 
     <!-- Trips -->
@@ -349,7 +349,7 @@
         <item quantity="one">%d dag</item>
         <item quantity="other">%d dagar</item>
     </plurals>
-    <string name="trips_empty">Inga resor hittades. En resa är en följd av dagar, med minst 10 bilder, tillbringade minst 100 km från där de flesta av dina bilder tas. För det behöver eikon bildernas positioner: slå på ”Hitta bilder efter plats” under Inställningar, Analys.</string>
+    <string name="trips_empty">Inga resor hittades. En resa är en följd av dagar, med minst 10 bilder, tillbringade minst 100 km från där de flesta av dina bilder tas. För det behöver Echoes Gallery bildernas positioner: slå på ”Hitta bilder efter plats” under Inställningar, Analys.</string>
 
     <!-- Duplicates and similar shots -->
     <string name="section_cleanup">Rensa upp</string>
@@ -357,7 +357,7 @@
     <string name="collection_similar">Liknande bilder</string>
     <string name="duplicates_title">Dubbletter</string>
     <string name="similar_title">Liknande bilder</string>
-    <string name="duplicates_note">eikon hittar dem bara. Ingenting tas bort förrän du bekräftar i Androids egen dialogruta, och borttagna bilder hamnar i Nyligen borttagna, där du kan återställa dem. För kopior av en bild som du lagt till i album: kopian du behåller hamnar i de albumen.</string>
+    <string name="duplicates_note">Echoes Gallery hittar dem bara. Ingenting tas bort förrän du bekräftar i Androids egen dialogruta, och borttagna bilder hamnar i Nyligen borttagna, där du kan återställa dem. För kopior av en bild som du lagt till i album: kopian du behåller hamnar i de albumen.</string>
     <plurals name="duplicate_exact">
         <item quantity="one">%d identisk fil</item>
         <item quantity="other">%d identiska filer</item>
@@ -383,7 +383,7 @@
     <string name="duplicate_marked">Ska flyttas</string>
     <string name="duplicate_dismiss">Det här är inte dubbletter</string>
     <string name="similar_dismiss">Dessa liknar inte varandra</string>
-    <string name="duplicates_empty_off">Dubbletter är avstängt. Slå på ”Hitta dubbletter av bilder” under Inställningar, Analys. eikon tar fram fingeravtryck av dina bilder bara på den här telefonen, utan någon modell.</string>
+    <string name="duplicates_empty_off">Dubbletter är avstängt. Slå på ”Hitta dubbletter av bilder” under Inställningar, Analys. Echoes Gallery tar fram fingeravtryck av dina bilder bara på den här telefonen, utan någon modell.</string>
     <string name="similar_empty_off">Liknande bilder kräver ”Hitta bilder efter vad de visar” under Inställningar, Analys: det jämför vad varje bild visar, för bilder som tagits inom två minuter från varandra.</string>
     <string name="duplicates_empty_working">Inget har hittats ännu (%1$d %% analyserat). Analysen körs i bakgrunden under laddning.</string>
     <string name="duplicates_empty_done">Inga dubbletter hittades.</string>
@@ -412,7 +412,7 @@
     <string name="memory_replay">Spela igen</string>
     <string name="memory_reset">Ångra mina val</string>
     <string name="memory_done">Klart. Du kan ångra dina val från menyn i Minnen.</string>
-    <string name="memories_empty">Inga minnen ännu. eikon skapar dem utifrån datum, resor, årstider och personer du har namngett: ”Den här dagen”, ”För ett år sedan”, resor och helger borta, en årstid, någon under ett år. Resor och helger kräver Platser, personer kräver Personer (Inställningar, Analys). Ingenting lämnar telefonen.</string>
+    <string name="memories_empty">Inga minnen ännu. Echoes Gallery skapar dem utifrån datum, resor, årstider och personer du har namngett: ”Den här dagen”, ”För ett år sedan”, resor och helger borta, en årstid, någon under ett år. Resor och helger kräver Platser, personer kräver Personer (Inställningar, Analys). Ingenting lämnar telefonen.</string>
     <string name="memories_note">Skapade utifrån datum, platser och namngivna personer med enkla regler; det finns ingen musik, och bilderna väljs efter favoriter, storlek och ansikten, inte efter hur bra de ser ut.</string>
     <string name="memory_no_photos">Det här minnet har inga bilder kvar att visa.</string>
 
@@ -512,7 +512,7 @@
     <string name="caption_edit">Redigera bildtexten</string>
     <string name="caption_title">Bildtext</string>
     <string name="caption_hint">Några ord om den här bilden</string>
-    <string name="caption_note">Sparas bara i eikon; bildens fil ändras inte. Sök hittar den.</string>
+    <string name="caption_note">Sparas bara i Echoes Gallery; bildens fil ändras inte. Sök hittar den.</string>
     <string name="date_change">Ändra datum och tid</string>
     <string name="date_revert">Återställ det ursprungliga datumet</string>
     <string name="date_time_title">Tid på dagen</string>
@@ -528,7 +528,7 @@
     <string name="info_map_description">En liten karta som visar var bilden togs</string>
     <string name="metadata_done">Klart. Bilden säger nu detta; originalet finns kvar så att du kan återställa det.</string>
     <string name="metadata_not_writable">Den här sortens fil kan inte ändras.</string>
-    <string name="metadata_needs_permission">För att ändra en bilds datum eller plats måste eikon kunna läsa var bilderna togs: annars visar Android en kopia utan platsen för det, och att spara skulle radera den.</string>
+    <string name="metadata_needs_permission">För att ändra en bilds datum eller plats måste Echoes Gallery kunna läsa var bilderna togs: annars visar Android en kopia utan platsen för det, och att spara skulle radera den.</string>
     <string name="metadata_nothing_to_revert">Det finns inget att återställa.</string>
     <string name="metadata_interrupted">En tidigare ändring av den här bilden slutfördes inte. Dess original finns kvar: återställ det innan du ändrar något annat.</string>
     <string name="metadata_failed">Ändringen fungerade inte. Bilden sattes tillbaka precis som den var.</string>
@@ -570,7 +570,7 @@
 
     <!-- Backup to your own server -->
     <string name="backup_title">Säkerhetskopiering till din egen server</string>
-    <string name="backup_intro">Kopierar dina bilder och videor till en server som du driver själv, över en krypterad anslutning. Ingenting lämnar den här telefonen förrän du slår på säkerhetskopieringen, allt går bara till servern nedan, och eikon tar aldrig bort eller ändrar något på den. Lösenordet eller nyckeln förvaras krypterad i Android Keystore.</string>
+    <string name="backup_intro">Kopierar dina bilder och videor till en server som du driver själv, över en krypterad anslutning. Ingenting lämnar den här telefonen förrän du slår på säkerhetskopieringen, allt går bara till servern nedan, och Echoes Gallery tar aldrig bort eller ändrar något på den. Lösenordet eller nyckeln förvaras krypterad i Android Keystore.</string>
     <string name="backup_kind_immich">Immich (också det Umbrel installerar)</string>
     <string name="backup_kind_nextcloud">Nextcloud eller valfri WebDAV-server</string>
     <string name="backup_address">Serveradress (https://…)</string>
@@ -625,34 +625,34 @@
     <string name="backup_retry_refused">Försök igen med de nekade</string>
 
     <!-- Network consent -->
-    <string name="network_allow">Låt eikon använda internet</string>
-    <string name="network_allow_note">Av tills du slår på det. eikon använder nätverket bara för att kopiera dina bilder till servern nedan, och bara efter att du ställt in en och slagit på säkerhetskopieringen. När det här är av kan ingenting ansluta någonstans.</string>
-    <string name="settings_privacy_network">eikon kan gå online för en enda sak: den valfria säkerhetskopieringen av dina bilder till en server som du driver själv. Den är av tills du tillåter den (Inställningar, Säkerhetskopiering) och ställer in servern. Ingen analys av användningen, inga annonser, inga konton, inga Google-tjänster och inget eget moln: det finns inget.</string>
+    <string name="network_allow">Låt Echoes Gallery använda internet</string>
+    <string name="network_allow_note">Av tills du slår på det. Echoes Gallery använder nätverket bara för att kopiera dina bilder till servern nedan, och bara efter att du ställt in en och slagit på säkerhetskopieringen. När det här är av kan ingenting ansluta någonstans.</string>
+    <string name="settings_privacy_network">Echoes Gallery kan gå online för en enda sak: den valfria säkerhetskopieringen av dina bilder till en server som du driver själv. Den är av tills du tillåter den (Inställningar, Säkerhetskopiering) och ställer in servern. Ingen analys av användningen, inga annonser, inga konton, inga Google-tjänster och inget eget moln: det finns inget.</string>
 
     <!-- First-run screens -->
     <string name="onboarding_intro_title">Dina bilder, på din telefon</string>
-    <string name="onboarding_intro_body">eikon är ett bild- och videogalleri för Android. Det visar de bilder som din telefon redan har, hittar dem efter datum, plats, personer eller vad de visar, och redigerar dem utan att någonsin röra originalen.</string>
+    <string name="onboarding_intro_body">Echoes Gallery är ett bild- och videogalleri för Android. Det visar de bilder som din telefon redan har, hittar dem efter datum, plats, personer eller vad de visar, och redigerar dem utan att någonsin röra originalen.</string>
     <string name="onboarding_point_local">Allt stannar på den här enheten. Inget konto, ingen analys av användningen, inga annonser.</string>
     <string name="onboarding_point_independent">Det förlitar sig inte på något utanför din telefon: inga Google-tjänster, inget moln, inga tredjepartsservrar.</string>
     <string name="onboarding_point_yours">Om du vill ha en säkerhetskopia går den bara till en server som du driver själv, och bara om du ställer in den.</string>
     <string name="onboarding_next">Nästa</string>
     <string name="onboarding_start">Kom igång</string>
     <string name="onboarding_page">Sida %1$d av %2$d</string>
-    <string name="onboarding_permissions_title">Vad eikon ber om, och varför</string>
+    <string name="onboarding_permissions_title">Vad Echoes Gallery ber om, och varför</string>
     <string name="onboarding_permissions_intro">Bara den första behövs. Du kan ändra vilken som helst av dem senare, i Inställningar eller i telefonens inställningar.</string>
     <string name="onboarding_perm_media_title">Bilder och videor</string>
-    <string name="onboarding_perm_media_body">Så att eikon kan visa ditt bibliotek. Det läser filerna där Android redan har dem och kopierar dem ingenstans. Om du föredrar det kan du tillåta bara vissa bilder.</string>
+    <string name="onboarding_perm_media_body">Så att Echoes Gallery kan visa ditt bibliotek. Det läser filerna där Android redan har dem och kopierar dem ingenstans. Om du föredrar det kan du tillåta bara vissa bilder.</string>
     <string name="onboarding_perm_location_title">Bildernas platser (valfritt)</string>
-    <string name="onboarding_perm_location_body">Android döljer var en bild togs för appar om du inte tillåter det. eikon använder det för att visa en bilds plats på en offlinekarta och för att söka efter plats. Platser räknas ut på telefonen: ingen position skickas någonsin någonstans.</string>
+    <string name="onboarding_perm_location_body">Android döljer var en bild togs för appar om du inte tillåter det. Echoes Gallery använder det för att visa en bilds plats på en offlinekarta och för att söka efter plats. Platser räknas ut på telefonen: ingen position skickas någonsin någonstans.</string>
     <string name="onboarding_perm_network_title">Internet (valfritt)</string>
-    <string name="onboarding_perm_network_body">Används för en enda sak: att kopiera dina bilder till en server som du driver själv (Immich, Nextcloud), om du någon gång ställer in det. Annars ansluter eikon aldrig till något. Det är av tills du slår på det här, och du kan stänga av det igen när som helst i Inställningar.</string>
+    <string name="onboarding_perm_network_body">Används för en enda sak: att kopiera dina bilder till en server som du driver själv (Immich, Nextcloud), om du någon gång ställer in det. Annars ansluter Echoes Gallery aldrig till något. Det är av tills du slår på det här, och du kan stänga av det igen när som helst i Inställningar.</string>
     <string name="onboarding_allow">Tillåt</string>
     <string name="onboarding_allowed">Tillåtet</string>
     <string name="onboarding_promise">Ingenting här är beroende av något utanför din telefon: inga Google-tjänster, inga konton, ingen analys av användningen. Dina bilder stannar på den här enheten eller, om du väljer det, går till din egen server.</string>
 
     <!-- Support -->
     <string name="support_title">Stöd</string>
-    <string name="support_body">eikon är gratis, har inga annonser och spårar dig inte. Om du gillar det kan du skicka några sats över Lightning-nätverket.</string>
+    <string name="support_body">Echoes Gallery är gratis, har inga annonser och spårar dig inte. Om du gillar det kan du skicka några sats över Lightning-nätverket.</string>
     <string name="support_button">Donera med Lightning</string>
     <string name="support_copied">Ingen Lightning-plånbok hittades — adressen kopierades: %1$s</string>
 

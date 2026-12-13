@@ -105,8 +105,8 @@ sealed class BackupException(message: String, cause: Throwable? = null) : Except
     /** The server refused this one file (too large, a type it does not take). */
     class Rejected(message: String) : BackupException(message)
 
-    /** The user has not allowed eikon to use the network (or took the permission back), so nothing was opened. */
-    class NetworkOff : BackupException("The network is off for eikon: allow it in Settings before connecting to a server.")
+    /** The user has not allowed Echoes Gallery to use the network (or took the permission back), so nothing was opened. */
+    class NetworkOff : BackupException("The network is off for Echoes Gallery: allow it in Settings before connecting to a server.")
 }
 
 /** Where a backup goes. One implementation per [ServerKind]; the same runner drives both. */

@@ -19,7 +19,7 @@ Known gaps inside Phase 1, in priority order:
 
 1. Run on a device and fix what it reveals.
 2. Grid to viewer transition: a flight of the thumbnail since Phase 7 (not seen on a device yet).
-3. "Selfies" filter: no reliable signal in MediaStore. It would need eikon to know who the phone's owner is (it never asks). The "Edited" filter exists since Phase 7.
+3. "Selfies" filter: no reliable signal in MediaStore. It would need Echoes Gallery to know who the phone's owner is (it never asks). The "Edited" filter exists since Phase 7.
 4. No thumbnail scrubber for video; date, location and caption can be edited since Phase 9; "add to album" and "hide"
    in multi-select arrive with Phase 2.
 5. Media3 adds `ACCESS_NETWORK_STATE` to the manifest; remove it after checking playback on a device.
@@ -85,7 +85,7 @@ recognized text; only English and Italian text; region names are English except 
       `SemanticOnDeviceTest` and `FacesOnDeviceTest` are written to measure them.
 
 Known gaps: videos are not analyzed; on-screen photos are analysed first since Phase 9; people cannot be told apart from pets or
-between two dogs; no age handling; no "selfies" collection (would need to know who the phone's owner is, which eikon
+between two dogs; no age handling; no "selfies" collection (would need to know who the phone's owner is, which Echoes Gallery
 never asks); captions exist since Phase 9; the release APK is about 310 MB, mostly models (see [ML.md](ML.md)).
 
 ## Phase 5 — Smart collections
@@ -117,13 +117,13 @@ larger cities only (no roads, no imagery); trips need Places analysis and its pe
       format, copy/paste rules and database are covered by JVM tests on synthetic pictures; `EditOnDeviceTest` is written but not run.
 
 Known gaps: videos cannot be edited; no undo stack inside a session; no local adjustments, curves, per-colour tools, noise
-reduction or retouching; perspective is two sliders, not four corners; no Ultra HDR or wide-gamut output (copies are sRGB JPEG); if another app changes the file afterwards, eikon still draws its recipe over it;
+reduction or retouching; perspective is two sliders, not four corners; no Ultra HDR or wide-gamut output (copies are sRGB JPEG); if another app changes the file afterwards, Echoes Gallery still draws its recipe over it;
 the "selfies" filter still has no signal. (Sharing an edited photo shares the edit, and the "Edited" filter exists: both added in Phase 7.)
 
 ## Phase 7 — Polish
 
 - [x] Grid to viewer transition: the thumbnail flies from its cell to the viewer and back (`HeroFlight`), with tested geometry; falls back to a fade when it cannot be made ([PERFORMANCE.md](PERFORMANCE.md))
-- [x] Baseline profile for eikon's own code (hand-written, all of `app.eikon.gallery`), checked to be in the release APK
+- [x] Baseline profile for Echoes Gallery's own code (hand-written, all of `app.eikon.gallery`), checked to be in the release APK
 - [x] Large-library tuning found by looking at the query plans: a device folder had no index; database version 7 adds two, with a tested migration and a test that fails if a main query starts to sort or scan a whole table
 - [x] Battery: a background analysis run waits in Battery Saver ("Analyze now" does not); thermal handling reviewed
 - [x] Accessibility review with fixes: labelled sliders with reset, actions for zoom and for moving or resizing the crop, a tap alternative to press-and-hold, roles and selected state, a scrollable tool row ([ACCESSIBILITY.md](ACCESSIBILITY.md))
@@ -149,7 +149,7 @@ Known gaps: no restore; a file that cannot be sent within one 8-minute run is ne
 ## Phase 9 — What the specification still asked for, and a hardening pass
 
 - [x] **The on-screen photos are analysed first** (`AnalysisPriority`; database v9 adds the index it needs for duplicates)
-- [x] **Captions** (searchable, kept only in eikon's database) and **changing a photo's date or location** from the info panel, with a safety copy, a read-back check and undo ([EDITING.md](EDITING.md), database v9)
+- [x] **Captions** (searchable, kept only in Echoes Gallery's database) and **changing a photo's date or location** from the info panel, with a safety copy, a read-back check and undo ([EDITING.md](EDITING.md), database v9)
 - [x] **What a photo shows**, in words, in the info panel (a short vocabulary matched against the stored image vector; no new analysis) and **pets** in it; a small offline **map** of where a photo was taken
 - [x] **The library's database is encrypted** (SQLCipher, AES-256, key sealed under the Android Keystore); an old readable database is converted with checks at every step and never deleted before the copy is verified ([PRIVACY.md](PRIVACY.md), [ARCHITECTURE.md](ARCHITECTURE.md))
 - [x] The backup's server address, login, pinned certificate and last message are sealed too; Hidden and Recently deleted mark the window secure (no screenshots, blank recent-apps card) and a setting does the same everywhere; shared pictures live an hour; logs carry no content; in-app open-source licenses screen (from `NOTICE.md`)
@@ -163,7 +163,7 @@ Not done, and why: a video thumbnail scrubber; a "selfies" filter (no signal); m
 ## Phase 10 — 1.2.0: one APK, first-run screens, more languages
 
 - [x] **One APK**: the `standard` and `backup` flavors are merged. The network is behind a consent switch that is off by default and checked at every place that could connect; the build checks the merged manifest against a reviewed list of permissions ([BACKUP.md](BACKUP.md), [PRIVACY.md](PRIVACY.md))
-- [x] **First-run screens**: what eikon is, what each permission is for (photos, optional locations, optional network) with Allow buttons, and the promise that nothing depends on anything outside the phone; no Google services, Firebase or ML Kit anywhere (checked in the dependency tree and the APK), and the emoji font initializer that could ask Google removed
+- [x] **First-run screens**: what Echoes Gallery is, what each permission is for (photos, optional locations, optional network) with Allow buttons, and the promise that nothing depends on anything outside the phone; no Google services, Firebase or ML Kit anywhere (checked in the dependency tree and the APK), and the emoji font initializer that could ask Google removed
 - [x] **Grid pinch zoom** follows the fingers continuously and settles on the nearest column count; thumbnails are asked for at a few fixed sizes so pinching does not decode a new picture at every step
 - [x] **"Analyze now"** is a clear button with an icon and progress; **the "Original" chip** in the editor is a visible, labelled toggle
 - [x] **27 languages**: English plus 26 translations: the other 23 official languages of the EU (Irish and Maltese included), Chinese (Simplified), Russian and Japanese; `locales_config.xml` and `localeFilters` list them, and `TranslationsTest` checks that every string, plural form and placeholder is present and well-formed in each ([TRANSLATING.md](TRANSLATING.md))

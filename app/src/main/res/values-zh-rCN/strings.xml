@@ -14,7 +14,7 @@
 
     <!-- Permissions -->
     <string name="permission_title">你的照片只保存在你的设备上</string>
-    <string name="permission_body">eikon 需要访问你的照片和视频才能显示它们。它们会保留在你的设备上：除非你设置备份到自己的服务器，否则不会上传任何内容。</string>
+    <string name="permission_body">Echoes Gallery 需要访问你的照片和视频才能显示它们。它们会保留在你的设备上：除非你设置备份到自己的服务器，否则不会上传任何内容。</string>
     <string name="permission_grant">允许访问</string>
     <string name="permission_denied">访问被拒绝。你可以在系统设置中允许。</string>
     <string name="permission_open_settings">打开设置</string>
@@ -121,11 +121,11 @@
     <string name="theme_light">浅色</string>
     <string name="theme_dark">深色</string>
     <string name="settings_privacy">隐私</string>
-    <string name="settings_privacy_body">eikon 在你的设备上运行。它没有账号，也没有使用情况分析，其数据不包含在 Android 备份中。\n\n你的照片永远不会被复制：eikon 只保存一份包含文件信息（名称、日期、大小、文件夹）的本地索引，让图库瞬间打开。删除应用时，索引也会一并删除。</string>
+    <string name="settings_privacy_body">Echoes Gallery 在你的设备上运行。它没有账号，也没有使用情况分析，其数据不包含在 Android 备份中。\n\n你的照片永远不会被复制：Echoes Gallery 只保存一份包含文件信息（名称、日期、大小、文件夹）的本地索引，让图库瞬间打开。删除应用时，索引也会一并删除。</string>
     <string name="settings_storage_encrypted">图库数据库（索引、相册、编辑、说明文字和分析结果）在这部手机上使用 AES-256 加密，密钥由 Android Keystore 保管。</string>
-    <string name="settings_storage_not_encrypted">无法加密图库数据库（%1$s），因此它仍以未加密的形式存储。eikon 每次启动时都会重试。</string>
+    <string name="settings_storage_not_encrypted">无法加密图库数据库（%1$s），因此它仍以未加密的形式存储。Echoes Gallery 每次启动时都会重试。</string>
     <string name="settings_storage_reset_title">图库数据库已重新创建</string>
-    <string name="settings_storage_reset">保护图库数据库的密钥已丢失，eikon 只能创建新的数据库。你添加过的相册、编辑、说明文字和名称都已丢失。你的照片没有受到影响，分析将重新运行。</string>
+    <string name="settings_storage_reset">保护图库数据库的密钥已丢失，Echoes Gallery 只能创建新的数据库。你添加过的相册、编辑、说明文字和名称都已丢失。你的照片没有受到影响，分析将重新运行。</string>
     <string name="settings_storage_reset_ok">知道了</string>
     <string name="settings_about">关于</string>
     <string name="settings_licenses">开源许可</string>
@@ -226,7 +226,7 @@
     <string name="setting_lock_hidden">打开“已隐藏”时需要验证身份</string>
     <string name="setting_lock_trash">打开“最近删除”时需要验证身份</string>
     <string name="setting_show_hidden">在“合集”中显示“已隐藏”</string>
-    <string name="setting_secure_screens">在最近任务中隐藏 eikon 并禁止截屏</string>
+    <string name="setting_secure_screens">在最近任务中隐藏 Echoes Gallery 并禁止截屏</string>
     <string name="settings_security_body">隐藏的项目不会出现在图库、合集和搜索中，打开“已隐藏”需要指纹、面部或屏幕锁定。文件本身并未加密，仍保存在手机的常规存储中，其他有照片访问权限的应用仍然可以看到它们。</string>
 
     <!-- Search -->
@@ -256,7 +256,7 @@
     <string name="setting_analyze_places">按地点查找照片</string>
     <string name="setting_analyze_semantic">按内容查找照片</string>
     <string name="setting_analyze_people">在照片中查找人物</string>
-    <string name="setting_analyze_people_note">面部仅在这部手机上查找和比较。关于面部的任何信息都不会离开手机，eikon 也从不尝试识别任何人：它只会把相似的面部归为一组，由你为各组命名。</string>
+    <string name="setting_analyze_people_note">面部仅在这部手机上查找和比较。关于面部的任何信息都不会离开手机，Echoes Gallery 也从不尝试识别任何人：它只会把相似的面部归为一组，由你为各组命名。</string>
     <string name="setting_analyze_duplicates">查找重复照片</string>
     <string name="setting_analyze_text">查找照片中的文字</string>
     <string name="analysis_location_permission">在你允许之前，Android 会对应用隐藏照片的拍摄地点。</string>
@@ -288,7 +288,7 @@
     <string name="person_remove_from_people">不是面部</string>
     <string name="people_show_hidden">显示已隐藏的人物（%1$d）</string>
     <string name="people_hide_hidden">隐藏已隐藏的人物</string>
-    <string name="people_empty_off">“人物”已关闭。请在“设置，分析”中开启“在照片中查找人物”，eikon 会把找到的面部分组。一切都留在这部手机上。</string>
+    <string name="people_empty_off">“人物”已关闭。请在“设置，分析”中开启“在照片中查找人物”，Echoes Gallery 会把找到的面部分组。一切都留在这部手机上。</string>
     <string name="people_empty_working">尚未找到面部（已分析你 %1$d%% 的照片）。分析会在充电时于后台运行。</string>
     <string name="people_empty_done">在你的照片中没有找到面部。</string>
     <string name="people_go_settings">打开设置</string>
@@ -321,9 +321,9 @@
     <string name="collection_places">地点</string>
     <string name="places_map_note">仅包含国家轮廓和较大城市的名称：不会下载任何地图图像，任何位置信息也不会离开手机。双指捏合或双击可缩放，点按标记可查看其照片。</string>
     <string name="places_map_description">你的照片拍摄地点地图，带有照片分组标记</string>
-    <string name="places_empty_off">“地点”已关闭。请在“设置，分析”中开启“按地点查找照片”，eikon 会根据照片的 GPS 数据离线推算拍摄地点。</string>
+    <string name="places_empty_off">“地点”已关闭。请在“设置，分析”中开启“按地点查找照片”，Echoes Gallery 会根据照片的 GPS 数据离线推算拍摄地点。</string>
     <string name="places_empty_working">尚未找到地点（已分析你 %1$d%% 的照片）。分析会在充电时于后台运行。</string>
-    <string name="places_empty_done">你的照片都没有位置信息，或者 eikon 可能没有读取照片位置的权限（设置，分析）。</string>
+    <string name="places_empty_done">你的照片都没有位置信息，或者 Echoes Gallery 可能没有读取照片位置的权限（设置，分析）。</string>
     <string name="section_places">地点与旅行</string>
 
     <!-- Trips -->
@@ -335,7 +335,7 @@
     <plurals name="trip_summary_days">
         <item quantity="other">%d 天</item>
     </plurals>
-    <string name="trips_empty">没有找到旅行。旅行是指连续几天、至少有 10 张照片、且在距离你拍摄大部分照片的地点至少 100 公里之外度过的时间。为此 eikon 需要照片的位置信息：请在“设置，分析”中开启“按地点查找照片”。</string>
+    <string name="trips_empty">没有找到旅行。旅行是指连续几天、至少有 10 张照片、且在距离你拍摄大部分照片的地点至少 100 公里之外度过的时间。为此 Echoes Gallery 需要照片的位置信息：请在“设置，分析”中开启“按地点查找照片”。</string>
 
     <!-- Duplicates and similar shots -->
     <string name="section_cleanup">清理</string>
@@ -343,7 +343,7 @@
     <string name="collection_similar">相似照片</string>
     <string name="duplicates_title">重复项</string>
     <string name="similar_title">相似照片</string>
-    <string name="duplicates_note">eikon 只负责找出它们。在你于 Android 自己的对话框中确认之前，不会移除任何内容，被移除的照片会进入“最近删除”，你可以在那里恢复。对于已加入相册的照片的副本：你保留的那份会加入这些相册。</string>
+    <string name="duplicates_note">Echoes Gallery 只负责找出它们。在你于 Android 自己的对话框中确认之前，不会移除任何内容，被移除的照片会进入“最近删除”，你可以在那里恢复。对于已加入相册的照片的副本：你保留的那份会加入这些相册。</string>
     <plurals name="duplicate_exact">
         <item quantity="other">%d 个相同的文件</item>
     </plurals>
@@ -364,7 +364,7 @@
     <string name="duplicate_marked">将被移动</string>
     <string name="duplicate_dismiss">这些不是重复项</string>
     <string name="similar_dismiss">这些并不相似</string>
-    <string name="duplicates_empty_off">“重复项”已关闭。请在“设置，分析”中开启“查找重复照片”。eikon 只在这部手机上为你的照片生成指纹，不使用任何模型。</string>
+    <string name="duplicates_empty_off">“重复项”已关闭。请在“设置，分析”中开启“查找重复照片”。Echoes Gallery 只在这部手机上为你的照片生成指纹，不使用任何模型。</string>
     <string name="similar_empty_off">“相似照片”需要在“设置，分析”中开启“按内容查找照片”：它会对相隔两分钟以内拍摄的照片，比较每张照片所显示的内容。</string>
     <string name="duplicates_empty_working">尚未找到任何内容（已分析 %1$d%%）。分析会在充电时于后台运行。</string>
     <string name="duplicates_empty_done">没有找到重复项。</string>
@@ -393,7 +393,7 @@
     <string name="memory_replay">重新播放</string>
     <string name="memory_reset">撤销我的选择</string>
     <string name="memory_done">完成。你可以在“回忆”的菜单中撤销你的选择。</string>
-    <string name="memories_empty">还没有回忆。eikon 会根据日期、旅行、季节以及你命名的人物来生成回忆：“往年今日”“一年前”、旅行和外出周末、某个季节、某年中的某个人。旅行和周末需要“地点”，人物需要“人物”（设置，分析）。任何内容都不会离开手机。</string>
+    <string name="memories_empty">还没有回忆。Echoes Gallery 会根据日期、旅行、季节以及你命名的人物来生成回忆：“往年今日”“一年前”、旅行和外出周末、某个季节、某年中的某个人。旅行和周末需要“地点”，人物需要“人物”（设置，分析）。任何内容都不会离开手机。</string>
     <string name="memories_note">根据日期、地点和已命名的人物，用简单的规则生成；没有音乐，照片是根据收藏、大小和面部挑选的，而不是根据好不好看。</string>
     <string name="memory_no_photos">这条回忆已没有可显示的照片。</string>
 
@@ -491,7 +491,7 @@
     <string name="caption_edit">编辑说明文字</string>
     <string name="caption_title">说明文字</string>
     <string name="caption_hint">简单描述一下这张照片</string>
-    <string name="caption_note">仅保存在 eikon 中；照片文件不会被更改。搜索可以找到它。</string>
+    <string name="caption_note">仅保存在 Echoes Gallery 中；照片文件不会被更改。搜索可以找到它。</string>
     <string name="date_change">更改日期和时间</string>
     <string name="date_revert">恢复原始日期</string>
     <string name="date_time_title">时间</string>
@@ -507,7 +507,7 @@
     <string name="info_map_description">显示照片拍摄地点的小地图</string>
     <string name="metadata_done">完成。照片现在显示的是这些信息；原始文件已保留，你可以随时恢复。</string>
     <string name="metadata_not_writable">无法更改这种类型的文件。</string>
-    <string name="metadata_needs_permission">要更改照片的日期或位置，eikon 必须能读取照片的拍摄地点：否则 Android 只会给它一份去掉位置信息的副本，保存会把位置信息抹掉。</string>
+    <string name="metadata_needs_permission">要更改照片的日期或位置，Echoes Gallery 必须能读取照片的拍摄地点：否则 Android 只会给它一份去掉位置信息的副本，保存会把位置信息抹掉。</string>
     <string name="metadata_nothing_to_revert">没有可恢复的内容。</string>
     <string name="metadata_interrupted">这张照片之前的一次更改没有完成。它的原始文件已保留：请先恢复它，再进行其他更改。</string>
     <string name="metadata_failed">更改未成功。照片已完全恢复原样。</string>
@@ -549,7 +549,7 @@
 
     <!-- Backup to your own server -->
     <string name="backup_title">备份到你自己的服务器</string>
-    <string name="backup_intro">通过加密连接把你的照片和视频复制到你自己运行的服务器。在你开启备份之前，任何内容都不会离开这部手机；数据只会发送到下面的服务器，eikon 也绝不会删除或更改服务器上的任何内容。密码或密钥以加密方式保存在 Android Keystore 中。</string>
+    <string name="backup_intro">通过加密连接把你的照片和视频复制到你自己运行的服务器。在你开启备份之前，任何内容都不会离开这部手机；数据只会发送到下面的服务器，Echoes Gallery 也绝不会删除或更改服务器上的任何内容。密码或密钥以加密方式保存在 Android Keystore 中。</string>
     <string name="backup_kind_immich">Immich（Umbrel 也会安装它）</string>
     <string name="backup_kind_nextcloud">Nextcloud 或任何 WebDAV 服务器</string>
     <string name="backup_address">服务器地址（https://…）</string>
@@ -602,34 +602,34 @@
     <string name="backup_retry_refused">重试被拒绝的项目</string>
 
     <!-- Network consent -->
-    <string name="network_allow">允许 eikon 使用互联网</string>
-    <string name="network_allow_note">在你开启之前保持关闭。eikon 只会用网络把你的照片复制到下面的服务器，并且只在你设置好服务器并开启备份之后。此项关闭时，任何内容都无法连接到任何地方。</string>
-    <string name="settings_privacy_network">eikon 只会为一件事联网：可选的、把你的照片备份到你自己运行的服务器。在你允许（设置，备份）并设置好服务器之前，它一直处于关闭状态。没有使用情况分析，没有广告，没有账号，没有 Google 服务，也没有我们自己的云：根本不存在。</string>
+    <string name="network_allow">允许 Echoes Gallery 使用互联网</string>
+    <string name="network_allow_note">在你开启之前保持关闭。Echoes Gallery 只会用网络把你的照片复制到下面的服务器，并且只在你设置好服务器并开启备份之后。此项关闭时，任何内容都无法连接到任何地方。</string>
+    <string name="settings_privacy_network">Echoes Gallery 只会为一件事联网：可选的、把你的照片备份到你自己运行的服务器。在你允许（设置，备份）并设置好服务器之前，它一直处于关闭状态。没有使用情况分析，没有广告，没有账号，没有 Google 服务，也没有我们自己的云：根本不存在。</string>
 
     <!-- First-run screens -->
     <string name="onboarding_intro_title">你的照片，在你的手机上</string>
-    <string name="onboarding_intro_body">eikon 是一款适用于 Android 的照片和视频图库。它会显示你的手机已经保存的图像，按日期、地点、人物或内容查找它们，并在从不触碰原图的前提下进行编辑。</string>
+    <string name="onboarding_intro_body">Echoes Gallery 是一款适用于 Android 的照片和视频图库。它会显示你的手机已经保存的图像，按日期、地点、人物或内容查找它们，并在从不触碰原图的前提下进行编辑。</string>
     <string name="onboarding_point_local">一切都留在这台设备上。没有账号，没有使用情况分析，没有广告。</string>
     <string name="onboarding_point_independent">它不依赖手机以外的任何东西：没有 Google 服务，没有云，没有第三方服务器。</string>
     <string name="onboarding_point_yours">如果你想要备份，它只会发送到你自己运行的服务器，而且仅在你设置之后才会进行。</string>
     <string name="onboarding_next">下一步</string>
     <string name="onboarding_start">开始使用</string>
     <string name="onboarding_page">第 %1$d 页，共 %2$d 页</string>
-    <string name="onboarding_permissions_title">eikon 需要什么权限，为什么</string>
+    <string name="onboarding_permissions_title">Echoes Gallery 需要什么权限，为什么</string>
     <string name="onboarding_permissions_intro">只有第一项是必需的。你可以稍后在设置或手机的系统设置中更改其中任何一项。</string>
     <string name="onboarding_perm_media_title">照片和视频</string>
-    <string name="onboarding_perm_media_body">这样 eikon 才能显示你的图库。它直接读取 Android 已经保存的文件，不会把它们复制到任何地方。如果你愿意，也可以只允许部分照片。</string>
+    <string name="onboarding_perm_media_body">这样 Echoes Gallery 才能显示你的图库。它直接读取 Android 已经保存的文件，不会把它们复制到任何地方。如果你愿意，也可以只允许部分照片。</string>
     <string name="onboarding_perm_location_title">照片位置（可选）</string>
-    <string name="onboarding_perm_location_body">除非你允许，否则 Android 会对应用隐藏照片的拍摄地点。eikon 用它在离线地图上显示照片的地点，并支持按地点搜索。地点在手机上计算：任何位置信息都不会被发送到任何地方。</string>
+    <string name="onboarding_perm_location_body">除非你允许，否则 Android 会对应用隐藏照片的拍摄地点。Echoes Gallery 用它在离线地图上显示照片的地点，并支持按地点搜索。地点在手机上计算：任何位置信息都不会被发送到任何地方。</string>
     <string name="onboarding_perm_network_title">互联网（可选）</string>
-    <string name="onboarding_perm_network_body">只用于一件事：如果你将来设置了，可把你的照片复制到你自己运行的服务器（Immich、Nextcloud）。除此之外，eikon 从不连接任何东西。在你于此处开启之前它是关闭的，你也可以随时在设置中再次关闭。</string>
+    <string name="onboarding_perm_network_body">只用于一件事：如果你将来设置了，可把你的照片复制到你自己运行的服务器（Immich、Nextcloud）。除此之外，Echoes Gallery 从不连接任何东西。在你于此处开启之前它是关闭的，你也可以随时在设置中再次关闭。</string>
     <string name="onboarding_allow">允许</string>
     <string name="onboarding_allowed">已允许</string>
     <string name="onboarding_promise">这里的一切都不依赖手机以外的任何东西：没有 Google 服务，没有账号，没有使用情况分析。你的照片留在这台设备上，或者，如果你选择，发送到你自己的服务器。</string>
 
     <!-- Support -->
     <string name="support_title">支持</string>
-    <string name="support_body">eikon 免费、没有广告，也不会追踪你。如果你喜欢它，可以通过 Lightning 网络发送一点聪。</string>
+    <string name="support_body">Echoes Gallery 免费、没有广告，也不会追踪你。如果你喜欢它，可以通过 Lightning 网络发送一点聪。</string>
     <string name="support_button">通过 Lightning 捐赠</string>
     <string name="support_copied">未找到 Lightning 钱包 — 地址已复制：%1$s</string>
 

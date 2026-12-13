@@ -14,7 +14,7 @@
 
     <!-- Permissions -->
     <string name="permission_title">Ir-ritratti tiegħek jibqgħu fuq l-apparat tiegħek</string>
-    <string name="permission_body">eikon jeħtieġ aċċess għar-ritratti u l-vidjows tiegħek biex juri. Jibqgħu fuq l-apparat tiegħek: xejn ma jittella’, sakemm ma tissettjax backup fuq server tiegħek.</string>
+    <string name="permission_body">Echoes Gallery jeħtieġ aċċess għar-ritratti u l-vidjows tiegħek biex juri. Jibqgħu fuq l-apparat tiegħek: xejn ma jittella’, sakemm ma tissettjax backup fuq server tiegħek.</string>
     <string name="permission_grant">Ippermetti l-aċċess</string>
     <string name="permission_denied">L-aċċess ġie rrifjutat. Tista’ tippermettih fis-settings tas-sistema.</string>
     <string name="permission_open_settings">Iftaħ is-settings</string>
@@ -129,11 +129,11 @@
     <string name="theme_light">Ċar</string>
     <string name="theme_dark">Skur</string>
     <string name="settings_privacy">Privatezza</string>
-    <string name="settings_privacy_body">eikon jaħdem fuq l-apparat tiegħek. M’għandux kont u l-ebda analitika tal-użu, u d-data tiegħu hija esklużà mill-backups ta’ Android.\n\nIr-ritratti tiegħek qatt ma jiġu kkupjati: eikon iżomm indiċi lokali bid-dettalji tal-fajls (isem, data, daqs, folder) biex il-librerija tinfetaħ immedjatament. Meta tħassar l-applikazzjoni, jitħassar ukoll l-indiċi.</string>
+    <string name="settings_privacy_body">Echoes Gallery jaħdem fuq l-apparat tiegħek. M’għandux kont u l-ebda analitika tal-użu, u d-data tiegħu hija esklużà mill-backups ta’ Android.\n\nIr-ritratti tiegħek qatt ma jiġu kkupjati: Echoes Gallery iżomm indiċi lokali bid-dettalji tal-fajls (isem, data, daqs, folder) biex il-librerija tinfetaħ immedjatament. Meta tħassar l-applikazzjoni, jitħassar ukoll l-indiċi.</string>
     <string name="settings_storage_encrypted">Id-database tal-librerija (l-indiċi, l-albums, l-editjar, id-deskrizzjonijiet u dak li sabet l-analiżi) hija kriptata fuq dan it-telefon b’AES-256. Iċ-ċavetta tagħha tinżamm minn Android Keystore.</string>
-    <string name="settings_storage_not_encrypted">Id-database tal-librerija ma setgħetx tiġi kriptata (%1$s), għalhekk għadha maħżuna mhux kriptata. eikon jerġa’ jipprova kull darba li jibda.</string>
+    <string name="settings_storage_not_encrypted">Id-database tal-librerija ma setgħetx tiġi kriptata (%1$s), għalhekk għadha maħżuna mhux kriptata. Echoes Gallery jerġa’ jipprova kull darba li jibda.</string>
     <string name="settings_storage_reset_title">Id-database tal-librerija nbdiet mill-ġdid</string>
-    <string name="settings_storage_reset">Iċ-ċavetta li kienet tipproteġi d-database tal-librerija ntilfet, għalhekk eikon kellu joħloq waħda ġdida. L-albums, l-editjar, id-deskrizzjonijiet u l-ismijiet li kont żidt intilfu. Ir-ritratti tiegħek mhumiex mittiefsa u l-analiżi terġa’ tibda.</string>
+    <string name="settings_storage_reset">Iċ-ċavetta li kienet tipproteġi d-database tal-librerija ntilfet, għalhekk Echoes Gallery kellu joħloq waħda ġdida. L-albums, l-editjar, id-deskrizzjonijiet u l-ismijiet li kont żidt intilfu. Ir-ritratti tiegħek mhumiex mittiefsa u l-analiżi terġa’ tibda.</string>
     <string name="settings_storage_reset_ok">Fhimt</string>
     <string name="settings_about">Dwar</string>
     <string name="settings_licenses">Liċenzji open-source</string>
@@ -266,7 +266,7 @@
     <string name="setting_lock_hidden">Itlob awtentikazzjoni għal “Moħbija”</string>
     <string name="setting_lock_trash">Itlob awtentikazzjoni għal “Imħassra reċentement”</string>
     <string name="setting_show_hidden">Uri “Moħbija” fil-Kollezzjonijiet</string>
-    <string name="setting_secure_screens">Aħbi eikon fl-applikazzjonijiet reċenti u imblokka s-screenshots</string>
+    <string name="setting_secure_screens">Aħbi Echoes Gallery fl-applikazzjonijiet reċenti u imblokka s-screenshots</string>
     <string name="settings_security_body">L-elementi moħbija jitħallew barra mil-librerija, mill-kollezzjonijiet u mill-fittxa, u biex tiftaħ “Moħbija” jintalbu d-marka tas-swaba’, wiċċek jew is-sakra tal-iskrin. Il-fajls infushom mhumiex kriptati u jibqgħu fl-ħażna normali tat-telefon tiegħek, fejn applikazzjonijiet oħra b’aċċess għar-ritratti xorta jistgħu jarawhom.</string>
 
     <!-- Search -->
@@ -296,7 +296,7 @@
     <string name="setting_analyze_places">Sib ritratti skont il-post</string>
     <string name="setting_analyze_semantic">Sib ritratti skont dak li juru</string>
     <string name="setting_analyze_people">Sib nies fir-ritratti</string>
-    <string name="setting_analyze_people_note">Il-wċuħ jinstabu u jitqabblu fuq dan it-telefon biss. Xejn dwar wiċċ qatt ma jħalli t-telefon, u eikon qatt ma jipprova jagħraf lil ħadd: jiġbor biss wċuħ li jixbhu lil xulxin, u int tagħti l-ismijiet lill-gruppi.</string>
+    <string name="setting_analyze_people_note">Il-wċuħ jinstabu u jitqabblu fuq dan it-telefon biss. Xejn dwar wiċċ qatt ma jħalli t-telefon, u Echoes Gallery qatt ma jipprova jagħraf lil ħadd: jiġbor biss wċuħ li jixbhu lil xulxin, u int tagħti l-ismijiet lill-gruppi.</string>
     <string name="setting_analyze_duplicates">Sib ritratti duplikati</string>
     <string name="setting_analyze_text">Sib test fir-ritratti</string>
     <string name="analysis_location_permission">Android jaħbi mill-applikazzjonijiet fejn ittieħdu r-ritratti sakemm ma tippermettix.</string>
@@ -328,7 +328,7 @@
     <string name="person_remove_from_people">Mhuwiex wiċċ</string>
     <string name="people_show_hidden">Uri n-nies moħbija (%1$d)</string>
     <string name="people_hide_hidden">Aħbi n-nies moħbija</string>
-    <string name="people_empty_off">In-Nies huma mitfija. Dawwal “Sib nies fir-ritratti” f’Settings, Analiżi, u eikon jiġbor il-wċuħ li jsib. Kollox jibqa’ fuq dan it-telefon.</string>
+    <string name="people_empty_off">In-Nies huma mitfija. Dawwal “Sib nies fir-ritratti” f’Settings, Analiżi, u Echoes Gallery jiġbor il-wċuħ li jsib. Kollox jibqa’ fuq dan it-telefon.</string>
     <string name="people_empty_working">Għad ma nstabu l-ebda wċuħ (%1$d %% mir-ritratti tiegħek analizzati). L-analiżi taħdem fl-isfond waqt it-tagħbija.</string>
     <string name="people_empty_done">Ma nstabu l-ebda wċuħ fir-ritratti tiegħek.</string>
     <string name="people_go_settings">Iftaħ is-settings</string>
@@ -373,9 +373,9 @@
     <string name="collection_places">Postijiet</string>
     <string name="places_map_note">Kontorni tal-pajjiżi biss u ismijiet tal-bliet akbar: ma titniżżel l-ebda immaġni tal-mappa u l-ebda pożizzjoni ma tħalli qatt it-telefon. Agħfas b’żewġ swaba’ jew tafa darbtejn biex tiżżoomja, tafa marker biex tara r-ritratti tiegħu.</string>
     <string name="places_map_description">Mappa ta’ fejn ittieħdu r-ritratti tiegħek, b’markers għal gruppi ta’ ritratti</string>
-    <string name="places_empty_off">Il-Postijiet huma mitfija. Dawwal “Sib ritratti skont il-post” f’Settings, Analiżi, u eikon jistabbilixxi mingħajr konnessjoni fejn ittieħdu r-ritratti tiegħek mid-data tal-GPS tagħhom.</string>
+    <string name="places_empty_off">Il-Postijiet huma mitfija. Dawwal “Sib ritratti skont il-post” f’Settings, Analiżi, u Echoes Gallery jistabbilixxi mingħajr konnessjoni fejn ittieħdu r-ritratti tiegħek mid-data tal-GPS tagħhom.</string>
     <string name="places_empty_working">Għad ma nstabu l-ebda postijiet (%1$d %% mir-ritratti tiegħek analizzati). L-analiżi taħdem fl-isfond waqt it-tagħbija.</string>
-    <string name="places_empty_done">L-ebda wieħed mir-ritratti tiegħek m’għandu pożizzjoni, jew eikon jista’ ma jkollux permess jaqra l-postijiet tar-ritratti (Settings, Analiżi).</string>
+    <string name="places_empty_done">L-ebda wieħed mir-ritratti tiegħek m’għandu pożizzjoni, jew Echoes Gallery jista’ ma jkollux permess jaqra l-postijiet tar-ritratti (Settings, Analiżi).</string>
     <string name="section_places">Postijiet u vjaġġi</string>
 
     <!-- Trips -->
@@ -391,7 +391,7 @@
         <item quantity="many">%d jum</item>
         <item quantity="other">%d jum</item>
     </plurals>
-    <string name="trips_empty">Ma nstab l-ebda vjaġġ. Vjaġġ huwa sensiela ta’ jiem, b’mill-inqas 10 ritratti, li tqattgħu mill-inqas 100 km ’il bogħod minn fejn jittieħdu l-biċċa l-kbira tar-ritratti tiegħek. Għal dan, eikon jeħtieġ il-pożizzjonijiet tar-ritratti: dawwal “Sib ritratti skont il-post” f’Settings, Analiżi.</string>
+    <string name="trips_empty">Ma nstab l-ebda vjaġġ. Vjaġġ huwa sensiela ta’ jiem, b’mill-inqas 10 ritratti, li tqattgħu mill-inqas 100 km ’il bogħod minn fejn jittieħdu l-biċċa l-kbira tar-ritratti tiegħek. Għal dan, Echoes Gallery jeħtieġ il-pożizzjonijiet tar-ritratti: dawwal “Sib ritratti skont il-post” f’Settings, Analiżi.</string>
 
     <!-- Duplicates and similar shots -->
     <string name="section_cleanup">Tindif</string>
@@ -399,7 +399,7 @@
     <string name="collection_similar">Ritratti simili</string>
     <string name="duplicates_title">Duplikati</string>
     <string name="similar_title">Ritratti simili</string>
-    <string name="duplicates_note">eikon isibhom biss. Xejn ma jitneħħa sakemm ma tikkonfermax fid-dijalogu ta’ Android stess, u r-ritratti mneħħija jmorru f’“Imħassra reċentement”, fejn tista’ tirkuprahom. Għal kopji ta’ ritratt li żidt ma’ albums: il-kopja li żżomm tingħaqad ma’ dawk l-albums.</string>
+    <string name="duplicates_note">Echoes Gallery isibhom biss. Xejn ma jitneħħa sakemm ma tikkonfermax fid-dijalogu ta’ Android stess, u r-ritratti mneħħija jmorru f’“Imħassra reċentement”, fejn tista’ tirkuprahom. Għal kopji ta’ ritratt li żidt ma’ albums: il-kopja li żżomm tingħaqad ma’ dawk l-albums.</string>
     <plurals name="duplicate_exact">
         <item quantity="one">%d fajl identiku</item>
         <item quantity="two">%d fajls identiċi</item>
@@ -440,7 +440,7 @@
     <string name="duplicate_marked">Se jitmexxa</string>
     <string name="duplicate_dismiss">Dawn mhumiex duplikati</string>
     <string name="similar_dismiss">Dawn mhumiex simili</string>
-    <string name="duplicates_empty_off">Id-Duplikati huma mitfija. Dawwal “Sib ritratti duplikati” f’Settings, Analiżi. eikon joħloq marki tar-ritratti tiegħek fuq dan it-telefon biss, mingħajr l-ebda mudell.</string>
+    <string name="duplicates_empty_off">Id-Duplikati huma mitfija. Dawwal “Sib ritratti duplikati” f’Settings, Analiżi. Echoes Gallery joħloq marki tar-ritratti tiegħek fuq dan it-telefon biss, mingħajr l-ebda mudell.</string>
     <string name="similar_empty_off">Ir-Ritratti simili jeħtieġu “Sib ritratti skont dak li juru” f’Settings, Analiżi: jqabbel dak li juri kull ritratt, għal ritratti li ttieħdu fi żmien ġewwa żewġ minuti minn xulxin.</string>
     <string name="duplicates_empty_working">Għad ma nstab xejn (%1$d %% analizzat). L-analiżi taħdem fl-isfond waqt it-tagħbija.</string>
     <string name="duplicates_empty_done">Ma nstab l-ebda duplikat.</string>
@@ -469,7 +469,7 @@
     <string name="memory_replay">Erġa’ ħaddem</string>
     <string name="memory_reset">Ikkanċella l-għażliet tiegħi</string>
     <string name="memory_done">Lest. Tista’ tikkanċella l-għażliet tiegħek mill-menu tat-Tifkiriet.</string>
-    <string name="memories_empty">Għad m’hemm l-ebda tifkiriet. eikon joħloqhom minn dati, vjaġġi, staġuni u n-nies li tajt isem: “F’dan il-jum”, “Sena ilu”, vjaġġi u tmiem il-ġimgħa barra, staġun, xi ħadd f’sena. Il-vjaġġi u t-tmiem il-ġimgħa jeħtieġu Postijiet, in-nies jeħtieġu Nies (Settings, Analiżi). Xejn ma jħalli t-telefon.</string>
+    <string name="memories_empty">Għad m’hemm l-ebda tifkiriet. Echoes Gallery joħloqhom minn dati, vjaġġi, staġuni u n-nies li tajt isem: “F’dan il-jum”, “Sena ilu”, vjaġġi u tmiem il-ġimgħa barra, staġun, xi ħadd f’sena. Il-vjaġġi u t-tmiem il-ġimgħa jeħtieġu Postijiet, in-nies jeħtieġu Nies (Settings, Analiżi). Xejn ma jħalli t-telefon.</string>
     <string name="memories_note">Maħluqa minn dati, postijiet u nies bl-isem b’regoli sempliċi; m’hemmx mużika, u r-ritratti jintgħażlu skont il-favoriti, id-daqs u l-wċuħ, mhux skont kemm jidhru sbieħ.</string>
     <string name="memory_no_photos">Din it-tifkira m’għadha għandha l-ebda ritratt x’turi.</string>
 
@@ -575,7 +575,7 @@
     <string name="caption_edit">Editja d-deskrizzjoni</string>
     <string name="caption_title">Deskrizzjoni</string>
     <string name="caption_hint">Ftit kliem dwar dan ir-ritratt</string>
-    <string name="caption_note">Miżmuma f’eikon biss; il-fajl tar-ritratt ma jinbidilx. Il-Fittxa ssibha.</string>
+    <string name="caption_note">Miżmuma f’Echoes Gallery biss; il-fajl tar-ritratt ma jinbidilx. Il-Fittxa ssibha.</string>
     <string name="date_change">Biddel id-data u l-ħin</string>
     <string name="date_revert">Irkupra d-data oriġinali</string>
     <string name="date_time_title">Ħin tal-jum</string>
@@ -591,7 +591,7 @@
     <string name="info_map_description">Mappa żgħira li turi fejn ittieħed ir-ritratt</string>
     <string name="metadata_done">Lest. Ir-ritratt issa jgħid dan; l-oriġinal inżamm biex tkun tista’ tirkuprah.</string>
     <string name="metadata_not_writable">Dan it-tip ta’ fajl ma jistax jinbidel.</string>
-    <string name="metadata_needs_permission">Biex tibdel id-data jew il-post ta’ ritratt, eikon irid ikun jista’ jaqra fejn ittieħdu r-ritratti: mod ieħor Android juri kopja mingħajr il-post, u s-salvatur iħassarha.</string>
+    <string name="metadata_needs_permission">Biex tibdel id-data jew il-post ta’ ritratt, Echoes Gallery irid ikun jista’ jaqra fejn ittieħdu r-ritratti: mod ieħor Android juri kopja mingħajr il-post, u s-salvatur iħassarha.</string>
     <string name="metadata_nothing_to_revert">M’hemm xejn x’tirkupra.</string>
     <string name="metadata_interrupted">Bidla preċedenti f’dan ir-ritratt ma tlestitx. L-oriġinal tiegħu inżamm: irkuprah qabel ma tibdel xi ħaġa oħra.</string>
     <string name="metadata_failed">Il-bidla ma ħadmitx. Ir-ritratt ġie rritornat eżattament kif kien.</string>
@@ -633,7 +633,7 @@
 
     <!-- Backup to your own server -->
     <string name="backup_title">Backup fuq is-server tiegħek</string>
-    <string name="backup_intro">Jikkopja r-ritratti u l-vidjows tiegħek fuq server li tmexxi int, permezz ta’ konnessjoni kriptata. Xejn ma jħalli dan it-telefon sakemm ma ddawwalx il-backup, kollox imur biss fuq is-server t’hawn taħt, u eikon qatt ma jħassar jew ibiddel xejn fuqu. Il-password jew iċ-ċavetta tinżamm kriptata f’Android Keystore.</string>
+    <string name="backup_intro">Jikkopja r-ritratti u l-vidjows tiegħek fuq server li tmexxi int, permezz ta’ konnessjoni kriptata. Xejn ma jħalli dan it-telefon sakemm ma ddawwalx il-backup, kollox imur biss fuq is-server t’hawn taħt, u Echoes Gallery qatt ma jħassar jew ibiddel xejn fuqu. Il-password jew iċ-ċavetta tinżamm kriptata f’Android Keystore.</string>
     <string name="backup_kind_immich">Immich (ukoll dak li jinstalla Umbrel)</string>
     <string name="backup_kind_nextcloud">Nextcloud, jew kwalunkwe server WebDAV</string>
     <string name="backup_address">Indirizz tas-server (https://…)</string>
@@ -694,34 +694,34 @@
     <string name="backup_retry_refused">Erġa’ pprova dawk irrifjutati</string>
 
     <!-- Network consent -->
-    <string name="network_allow">Ippermetti lil eikon juża l-internet</string>
-    <string name="network_allow_note">Mitfi sakemm ma ddawwalx. eikon juża n-netwerk biss biex jikkopja r-ritratti tiegħek fuq is-server t’hawn taħt, u biss wara li tkun issettjajt wieħed u dawwalt il-backup. Meta dan ikun mitfi, xejn ma jista’ jikkonnettja mkien.</string>
-    <string name="settings_privacy_network">eikon jista’ jmur online għal ħaġa waħda biss: il-backup fakultattiv tar-ritratti tiegħek fuq server li tmexxi int. Dan huwa mitfi sakemm ma tippermettihx (Settings, Backup) u ma tissettjax is-server. L-ebda analitika tal-użu, l-ebda reklami, l-ebda kontijiet, l-ebda servizzi ta’ Google u l-ebda cloud tagħna: m’hemm l-ebda waħda.</string>
+    <string name="network_allow">Ippermetti lil Echoes Gallery juża l-internet</string>
+    <string name="network_allow_note">Mitfi sakemm ma ddawwalx. Echoes Gallery juża n-netwerk biss biex jikkopja r-ritratti tiegħek fuq is-server t’hawn taħt, u biss wara li tkun issettjajt wieħed u dawwalt il-backup. Meta dan ikun mitfi, xejn ma jista’ jikkonnettja mkien.</string>
+    <string name="settings_privacy_network">Echoes Gallery jista’ jmur online għal ħaġa waħda biss: il-backup fakultattiv tar-ritratti tiegħek fuq server li tmexxi int. Dan huwa mitfi sakemm ma tippermettihx (Settings, Backup) u ma tissettjax is-server. L-ebda analitika tal-użu, l-ebda reklami, l-ebda kontijiet, l-ebda servizzi ta’ Google u l-ebda cloud tagħna: m’hemm l-ebda waħda.</string>
 
     <!-- First-run screens -->
     <string name="onboarding_intro_title">Ir-ritratti tiegħek, fuq it-telefon tiegħek</string>
-    <string name="onboarding_intro_body">eikon huwa gallerija tar-ritratti u tal-vidjows għal Android. Juri l-immaġini li t-telefon tiegħek diġà jżomm, isibhom skont id-data, il-post, in-nies jew dak li juru, u jeditjahom mingħajr ma jmiss qatt l-oriġinali.</string>
+    <string name="onboarding_intro_body">Echoes Gallery huwa gallerija tar-ritratti u tal-vidjows għal Android. Juri l-immaġini li t-telefon tiegħek diġà jżomm, isibhom skont id-data, il-post, in-nies jew dak li juru, u jeditjahom mingħajr ma jmiss qatt l-oriġinali.</string>
     <string name="onboarding_point_local">Kollox jibqa’ fuq dan l-apparat. L-ebda kont, l-ebda analitika tal-użu, l-ebda reklami.</string>
     <string name="onboarding_point_independent">Ma jiddependix fuq xejn barra mit-telefon tiegħek: l-ebda servizzi ta’ Google, l-ebda cloud, l-ebda servers ta’ terzi.</string>
     <string name="onboarding_point_yours">Jekk trid backup, imur biss fuq server li tmexxi int, u biss jekk tissettjah.</string>
     <string name="onboarding_next">Li jmiss</string>
     <string name="onboarding_start">Ibda</string>
     <string name="onboarding_page">Paġna %1$d minn %2$d</string>
-    <string name="onboarding_permissions_title">X’jitlob eikon, u għaliex</string>
+    <string name="onboarding_permissions_title">X’jitlob Echoes Gallery, u għaliex</string>
     <string name="onboarding_permissions_intro">L-ewwel wieħed biss huwa meħtieġ. Tista’ tibdel kwalunkwe minnhom aktar tard, fis-Settings jew fis-settings tat-telefon tiegħek.</string>
     <string name="onboarding_perm_media_title">Ritratti u vidjows</string>
-    <string name="onboarding_perm_media_body">Biex eikon ikun jista’ juri l-librerija tiegħek. Jaqra l-fajls fejn Android diġà jżommhom u ma jikkupjahomx imkien. Jekk tippreferi, tista’ tippermetti xi ritratti biss.</string>
+    <string name="onboarding_perm_media_body">Biex Echoes Gallery ikun jista’ juri l-librerija tiegħek. Jaqra l-fajls fejn Android diġà jżommhom u ma jikkupjahomx imkien. Jekk tippreferi, tista’ tippermetti xi ritratti biss.</string>
     <string name="onboarding_perm_location_title">Postijiet tar-ritratti (fakultattiv)</string>
-    <string name="onboarding_perm_location_body">Android jaħbi mill-applikazzjonijiet fejn ittieħed ritratt, sakemm ma tippermettix. eikon juża dan biex juri l-post ta’ ritratt fuq mappa mingħajr konnessjoni u biex jittfittex skont il-post. Il-postijiet jiġu kkalkulati fuq it-telefon: l-ebda pożizzjoni qatt ma tintbagħat imkien.</string>
+    <string name="onboarding_perm_location_body">Android jaħbi mill-applikazzjonijiet fejn ittieħed ritratt, sakemm ma tippermettix. Echoes Gallery juża dan biex juri l-post ta’ ritratt fuq mappa mingħajr konnessjoni u biex jittfittex skont il-post. Il-postijiet jiġu kkalkulati fuq it-telefon: l-ebda pożizzjoni qatt ma tintbagħat imkien.</string>
     <string name="onboarding_perm_network_title">Internet (fakultattiv)</string>
-    <string name="onboarding_perm_network_body">Jintuża għal ħaġa waħda biss: biex jikkopja r-ritratti tiegħek fuq server li tmexxi int (Immich, Nextcloud), jekk qatt tissettjah. Inkella eikon qatt ma jikkonnettja ma’ xejn. Huwa mitfi sakemm ma ddawwalx hawn, u tista’ terġa’ titfih fi kwalunkwe ħin fis-Settings.</string>
+    <string name="onboarding_perm_network_body">Jintuża għal ħaġa waħda biss: biex jikkopja r-ritratti tiegħek fuq server li tmexxi int (Immich, Nextcloud), jekk qatt tissettjah. Inkella Echoes Gallery qatt ma jikkonnettja ma’ xejn. Huwa mitfi sakemm ma ddawwalx hawn, u tista’ terġa’ titfih fi kwalunkwe ħin fis-Settings.</string>
     <string name="onboarding_allow">Ippermetti</string>
     <string name="onboarding_allowed">Permess</string>
     <string name="onboarding_promise">Xejn hawn ma jiddependi minn xi ħaġa barra mit-telefon tiegħek: l-ebda servizzi ta’ Google, l-ebda kontijiet, l-ebda analitika tal-użu. Ir-ritratti tiegħek jibqgħu fuq dan l-apparat jew, jekk tagħżel hekk, imorru fuq is-server tiegħek stess.</string>
 
     <!-- Support -->
     <string name="support_title">Appoġġ</string>
-    <string name="support_body">eikon huwa b’xejn, m’għandux reklami u ma jsegwix. Jekk togħġbok, tista’ tibgħat ftit sats permezz tan-netwerk Lightning.</string>
+    <string name="support_body">Echoes Gallery huwa b’xejn, m’għandux reklami u ma jsegwix. Jekk togħġbok, tista’ tibgħat ftit sats permezz tan-netwerk Lightning.</string>
     <string name="support_button">Agħmel donazzjoni b’Lightning</string>
     <string name="support_copied">Ma nstab l-ebda portafoll Lightning — l-indirizz ġie kkupjat: %1$s</string>
 

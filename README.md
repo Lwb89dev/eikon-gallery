@@ -1,11 +1,20 @@
-# eikon
+# Echoes Gallery
+
+> **Part of the Echoes Suite** *(formerly eikon)* — appears as **Gallery** in your Android app drawer.
+
+| App | App Drawer | Focus | Repository |
+| --- | --- | --- | --- |
+| **Echoes Notes** | **Notes** | Encrypted notes, diary & voice memos (Nostr sync) | [Lwb89dev/echoes](https://github.com/Lwb89dev/echoes) |
+| **Echoes Calendar** | **Calendar** | Encrypted calendar (Nostr & Formstr Calendar sync) | [Lwb89dev/astraea](https://github.com/Lwb89dev/astraea) |
+| **Echoes Tasks** | **Tasks** | Encrypted task manager (Nostr sync) | [Lwb89dev/kairos](https://github.com/Lwb89dev/kairos) |
+| **Echoes Gallery** | **Gallery** | Local-first photo & video gallery for Android | [Lwb89dev/eikon-gallery](https://github.com/Lwb89dev/eikon-gallery) |
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 A local-first, privacy-first photo and video gallery for Android, built natively with Kotlin and
 Jetpack Compose and inspired by the interaction model of Apple Photos.
 
-eikon reads your photos and videos where Android already keeps them (MediaStore). It never copies
+Echoes Gallery reads your photos and videos where Android already keeps them (MediaStore). It never copies
 them (unless you set up the optional backup to a server of your own), has no account, no analytics, and does not talk to the network unless you allow it, for that one backup, in its first-run screens or in Settings.
 
 Repository: <https://github.com/Lwb89dev/eikon-gallery>
@@ -38,7 +47,7 @@ Features that are not built yet are not shown in the app.
 - If text was found in a photo, it can be selected and copied where it is actually written, zoomed in on the photo itself, with the system's own copy menu — not only read as one block in the info panel.
 - Info panel with the real metadata of the file: resolution, size, dates, camera, lens, exposure,
   color profile, location (on request, with a small offline map), and for videos duration, frame rate, codecs and bitrate. If the photo has been analysed it also says, in a few words, what it shows (and any pet in it).
-- **Captions** you write for a photo (searchable, kept only in eikon's database) and **changing the date or the location** written in a JPEG, PNG or WebP file, with the system's own confirmation, a safety copy, a byte-for-byte check
+- **Captions** you write for a photo (searchable, kept only in Echoes Gallery's database) and **changing the date or the location** written in a JPEG, PNG or WebP file, with the system's own confirmation, a safety copy, a byte-for-byte check
   and undo ([docs/EDITING.md](docs/EDITING.md)).
 
 **Collections**
@@ -69,11 +78,11 @@ Features that are not built yet are not shown in the app.
   photos), each showing why it counts.
 - **Memories**: "On this day", "A year ago", trips and weekends away, a season, a named person in a year, as a slideshow. You can hide a memory, ask for fewer like it or
   for less of a person, or leave out a date. No music; photos are picked by favorites, size and faces, not by how good they look.
-- **Duplicates and similar shots**: identical files and copies of the same picture, and shots of one moment that look alike. eikon only finds them; you choose, and photos
+- **Duplicates and similar shots**: identical files and copies of the same picture, and shots of one moment that look alike. Echoes Gallery only finds them; you choose, and photos
   go to Recently deleted through Android's own confirmation.
 
 **Editing**
-- **Non-destructive**: an edit is a small recipe kept in eikon's database and drawn over the photo; the file is never changed and there is no "replace the original". Revert removes the recipe.
+- **Non-destructive**: an edit is a small recipe kept in Echoes Gallery's database and drawn over the photo; the file is never changed and there is no "replace the original". Revert removes the recipe.
 - Auto enhance, exposure, brightness, contrast, highlights, shadows, black point, saturation, vibrance, temperature, tint, sharpness, vignette, crop (free, 1:1, 4:3, 3:2, 16:9), rotate, flip,
   straighten, perspective, and eight filters with a strength. Edited photos look edited in the grid and the viewer, where a chip shows the original.
 - **Videos, too**: trim, the same adjustments and filters (drawn live by Media3's GPU effects, not the photo's CPU renderer), rotate, flip, crop and straighten. Perspective, sharpening and the vignette are photo-only for now.
@@ -82,10 +91,10 @@ Features that are not built yet are not shown in the app.
 
 **Backup to a server of your own**
 - Copies photos and videos to **Immich** (what Umbrel installs for Android) or to **Nextcloud / any WebDAV server**, over TLS, only on the network you allow, and only after you turn it on and confirm. It **never deletes or overwrites** anything, on the server or the phone; files the server already has are recognised, not sent again.
-- eikon has the `INTERNET` permission (Android grants it at install, there is no runtime prompt), so **eikon itself keeps the promise**: nothing connects until you switch on "Allow eikon to use the network", which the first-run screens and Settings both offer, and every connecting path checks that switch. A certificate that is not from an authority your phone knows can be pinned after you compare its fingerprint. The key or password is encrypted under an Android Keystore key. See [docs/BACKUP.md](docs/BACKUP.md).
+- Echoes Gallery has the `INTERNET` permission (Android grants it at install, there is no runtime prompt), so **Echoes Gallery itself keeps the promise**: nothing connects until you switch on "Allow Echoes Gallery to use the internet", which the first-run screens and Settings both offer, and every connecting path checks that switch. A certificate that is not from an authority your phone knows can be pinned after you compare its fingerprint. The key or password is encrypted under an Android Keystore key. See [docs/BACKUP.md](docs/BACKUP.md).
 
 **People and pets**
-- **People**: eikon finds faces on the phone and *groups* the ones that look alike. It does not identify anyone and
+- **People**: Echoes Gallery finds faces on the phone and *groups* the ones that look alike. It does not identify anyone and
   never compares faces with anything outside your library; a group has a name only when you type it. You can name,
   rename, favorite, hide, merge two groups and split photos out of a group; **two groups given the same name become one**. Names work in Search ("foto di Giulia").
   Face data is biometric data: see [docs/PRIVACY.md](docs/PRIVACY.md).
@@ -94,17 +103,17 @@ Features that are not built yet are not shown in the app.
 **Platform**
 - Works with Android 11 and newer, including Android 14+ "selected photos" access. Sharing, deleting
   and favoriting go through the platform's own confirmation dialogs.
-- **First-run screens** say what eikon is, what each permission is for and that nothing depends on anything outside your phone, and ask (Allow / not now) for photo locations and for the network.
+- **First-run screens** say what Echoes Gallery is, what each permission is for and that nothing depends on anything outside your phone, and ask (Allow / not now) for photo locations and for the network.
 - Light, dark or system theme; **27 languages**: English, the other 23 official languages of the European Union (Italian included), Chinese (Simplified), Russian and Japanese, chosen by the phone or per app in the system settings. Search understands English and Italian ([docs/TRANSLATING.md](docs/TRANSLATING.md)); TalkBack labels.
-- **Open from the camera**: a photo you have just taken opens in eikon's viewer, inside your library ("open with", and the camera's review action); one that is not in the library yet is shown on its own with a button to open it there.
-- A small **Support** section at the bottom of Settings: eikon is free and has no ads; a Lightning address is there if you want to send a few sats. Nothing is contacted by the app.
+- **Open from the camera**: a photo you have just taken opens in Echoes Gallery's viewer, inside your library ("open with", and the camera's review action); one that is not in the library yet is shown on its own with a button to open it there.
+- A small **Support** section at the bottom of Settings: Echoes Gallery is free and has no ads; a Lightning address is there if you want to send a few sats. Nothing is contacted by the app.
 
 Not implemented: restoring from the backup, and backup of edits, albums and the hidden list. The "selfie" filter is missing because Android exposes
 nothing reliable to detect it; there is no thumbnail scrubber for video, no music in memories, and animated GIFs show their first frame.
 
 ## Privacy
 
-- eikon has the `INTERNET` permission for one feature only, the backup to a server you run, and **does not use it until you allow it**: the network switch is off by default, and it is checked at every place that could connect (scheduling, the worker, the runner, creating a connection). TLS only, your server only. There is no Google Play services, Firebase or ML Kit dependency; the build fails if the manifest allows unencrypted traffic or has any permission that is not on a reviewed list.
+- Echoes Gallery has the `INTERNET` permission for one feature only, the backup to a server you run, and **does not use it until you allow it**: the network switch is off by default, and it is checked at every place that could connect (scheduling, the worker, the runner, creating a connection). TLS only, your server only. There is no Google Play services, Firebase or ML Kit dependency; the build fails if the manifest allows unencrypted traffic or has any permission that is not on a reviewed list.
 - Earlier, 1.0.0 shipped a second APK with no network permission at all. 1.2.0 is a single APK: the operating system no longer stops a connection by itself, so the guarantee is now the app's own switch plus a build-checked permission list; if you want the stronger guarantee back, do not allow the network or use the [1.0.0](CHANGELOG.md) release.
 - No account, no analytics, no crash reporting.
 - Android backups of the app's data are disabled.
@@ -190,5 +199,5 @@ docs/          architecture, indexing, editing, performance, accessibility, priv
 
 ## License
 
-eikon is released under the [MIT License](LICENSE). Third-party libraries and bundled data keep their
+Echoes Gallery is released under the [MIT License](LICENSE). Third-party libraries and bundled data keep their
 own licenses; see [NOTICE.md](NOTICE.md).

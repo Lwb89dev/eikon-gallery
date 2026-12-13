@@ -14,7 +14,7 @@
 
     <!-- Permissions -->
     <string name="permission_title">Tavo nuotraukos lieka tavo įrenginyje</string>
-    <string name="permission_body">eikon reikia prieigos prie tavo nuotraukų ir vaizdo įrašų, kad galėtų juos rodyti. Jie lieka tavo įrenginyje: nieko neįkeliama, nebent nustatysi atsarginį kopijavimą į savo serverį.</string>
+    <string name="permission_body">Echoes Gallery reikia prieigos prie tavo nuotraukų ir vaizdo įrašų, kad galėtų juos rodyti. Jie lieka tavo įrenginyje: nieko neįkeliama, nebent nustatysi atsarginį kopijavimą į savo serverį.</string>
     <string name="permission_grant">Leisti prieigą</string>
     <string name="permission_denied">Prieiga buvo atmesta. Gali ją leisti sistemos nustatymuose.</string>
     <string name="permission_open_settings">Atverti nustatymus</string>
@@ -127,11 +127,11 @@
     <string name="theme_light">Šviesi</string>
     <string name="theme_dark">Tamsi</string>
     <string name="settings_privacy">Privatumas</string>
-    <string name="settings_privacy_body">eikon veikia tavo įrenginyje. Jis neturi paskyros ir naudojimo analitikos, o jo duomenys neįtraukiami į „Android“ atsargines kopijas.\n\nTavo nuotraukos niekada nekopijuojamos: eikon saugo vietinį indeksą su failų duomenimis (pavadinimas, data, dydis, aplankas), kad biblioteka atsidarytų iš karto. Ištrynus programą, ištrinamas ir indeksas.</string>
+    <string name="settings_privacy_body">Echoes Gallery veikia tavo įrenginyje. Jis neturi paskyros ir naudojimo analitikos, o jo duomenys neįtraukiami į „Android“ atsargines kopijas.\n\nTavo nuotraukos niekada nekopijuojamos: Echoes Gallery saugo vietinį indeksą su failų duomenimis (pavadinimas, data, dydis, aplankas), kad biblioteka atsidarytų iš karto. Ištrynus programą, ištrinamas ir indeksas.</string>
     <string name="settings_storage_encrypted">Bibliotekos duomenų bazė (indeksas, albumai, redagavimai, parašai ir tai, ką rado analizė) šiame telefone užšifruota AES-256. Jos raktą saugo „Android Keystore“.</string>
-    <string name="settings_storage_not_encrypted">Bibliotekos duomenų bazės nepavyko užšifruoti (%1$s), todėl ji vis dar saugoma neužšifruota. eikon bando dar kartą kiekvieną kartą paleidžiant.</string>
+    <string name="settings_storage_not_encrypted">Bibliotekos duomenų bazės nepavyko užšifruoti (%1$s), todėl ji vis dar saugoma neužšifruota. Echoes Gallery bando dar kartą kiekvieną kartą paleidžiant.</string>
     <string name="settings_storage_reset_title">Bibliotekos duomenų bazė pradėta iš naujo</string>
-    <string name="settings_storage_reset">Raktas, saugojęs bibliotekos duomenų bazę, buvo prarastas, todėl eikon turėjo sukurti naują. Tavo pridėti albumai, redagavimai, parašai ir vardai dingo. Tavo nuotraukos nepaliestos, o analizė bus paleista iš naujo.</string>
+    <string name="settings_storage_reset">Raktas, saugojęs bibliotekos duomenų bazę, buvo prarastas, todėl Echoes Gallery turėjo sukurti naują. Tavo pridėti albumai, redagavimai, parašai ir vardai dingo. Tavo nuotraukos nepaliestos, o analizė bus paleista iš naujo.</string>
     <string name="settings_storage_reset_ok">Supratau</string>
     <string name="settings_about">Apie</string>
     <string name="settings_licenses">Atvirojo kodo licencijos</string>
@@ -256,7 +256,7 @@
     <string name="setting_lock_hidden">Reikalauti autentifikavimo „Paslėpti“</string>
     <string name="setting_lock_trash">Reikalauti autentifikavimo „Neseniai ištrinti“</string>
     <string name="setting_show_hidden">Rodyti „Paslėpti“ kolekcijose</string>
-    <string name="setting_secure_screens">Slėpti eikon naujausių programų sąraše ir blokuoti ekrano nuotraukas</string>
+    <string name="setting_secure_screens">Slėpti Echoes Gallery naujausių programų sąraše ir blokuoti ekrano nuotraukas</string>
     <string name="settings_security_body">Paslėpti elementai neįtraukiami į biblioteką, kolekcijas ir paiešką, o norint atverti „Paslėpti“ reikalingas piršto atspaudas, veidas arba ekrano užraktas. Patys failai neužšifruoti ir lieka įprastoje telefono saugykloje, kur kitos programos su prieiga prie nuotraukų vis dar gali juos matyti.</string>
 
     <!-- Search -->
@@ -286,7 +286,7 @@
     <string name="setting_analyze_places">Rasti nuotraukas pagal vietą</string>
     <string name="setting_analyze_semantic">Rasti nuotraukas pagal tai, ką jos rodo</string>
     <string name="setting_analyze_people">Rasti žmones nuotraukose</string>
-    <string name="setting_analyze_people_note">Veidai randami ir lyginami tik šiame telefone. Niekas apie veidą jo niekada nepalieka, o eikon niekada nebando nieko atpažinti: jis tik grupuoja vienas kitą primenančius veidus, o grupėms vardus suteiki tu.</string>
+    <string name="setting_analyze_people_note">Veidai randami ir lyginami tik šiame telefone. Niekas apie veidą jo niekada nepalieka, o Echoes Gallery niekada nebando nieko atpažinti: jis tik grupuoja vienas kitą primenančius veidus, o grupėms vardus suteiki tu.</string>
     <string name="setting_analyze_duplicates">Rasti pasikartojančias nuotraukas</string>
     <string name="setting_analyze_text">Rasti tekstą nuotraukose</string>
     <string name="analysis_location_permission">„Android“ slepia nuo programų, kur nuotraukos padarytos, kol to neleisi.</string>
@@ -318,7 +318,7 @@
     <string name="person_remove_from_people">Ne veidas</string>
     <string name="people_show_hidden">Rodyti paslėptus žmones (%1$d)</string>
     <string name="people_hide_hidden">Slėpti paslėptus žmones</string>
-    <string name="people_empty_off">Žmonės išjungti. Įjunk „Rasti žmones nuotraukose“ skiltyje Nustatymai, Analizė, ir eikon sugrupuos rastus veidus. Viskas lieka šiame telefone.</string>
+    <string name="people_empty_off">Žmonės išjungti. Įjunk „Rasti žmones nuotraukose“ skiltyje Nustatymai, Analizė, ir Echoes Gallery sugrupuos rastus veidus. Viskas lieka šiame telefone.</string>
     <string name="people_empty_working">Veidų dar nerasta (išanalizuota %1$d %% tavo nuotraukų). Analizė vykdoma fone kraunant.</string>
     <string name="people_empty_done">Tavo nuotraukose veidų nerasta.</string>
     <string name="people_go_settings">Atverti nustatymus</string>
@@ -360,9 +360,9 @@
     <string name="collection_places">Vietos</string>
     <string name="places_map_note">Tik šalių kontūrai ir didesnių miestų pavadinimai: neatsisiunčiami jokie žemėlapio vaizdai ir jokia pozicija niekada nepalieka telefono. Norėdamas priartinti, suspausk pirštais arba dukart bakstelėk, bakstelėk žymeklį, kad pamatytum jo nuotraukas.</string>
     <string name="places_map_description">Žemėlapis, kur padarytos tavo nuotraukos, su nuotraukų grupių žymekliais</string>
-    <string name="places_empty_off">Vietos išjungtos. Įjunk „Rasti nuotraukas pagal vietą“ skiltyje Nustatymai, Analizė, ir eikon neprisijungęs nustatys, kur padarytos tavo nuotraukos, pagal jų GPS duomenis.</string>
+    <string name="places_empty_off">Vietos išjungtos. Įjunk „Rasti nuotraukas pagal vietą“ skiltyje Nustatymai, Analizė, ir Echoes Gallery neprisijungęs nustatys, kur padarytos tavo nuotraukos, pagal jų GPS duomenis.</string>
     <string name="places_empty_working">Vietų dar nerasta (išanalizuota %1$d %% tavo nuotraukų). Analizė vykdoma fone kraunant.</string>
-    <string name="places_empty_done">Nė viena tavo nuotrauka neturi pozicijos arba eikon gali neturėti leidimo skaityti nuotraukų vietų (Nustatymai, Analizė).</string>
+    <string name="places_empty_done">Nė viena tavo nuotrauka neturi pozicijos arba Echoes Gallery gali neturėti leidimo skaityti nuotraukų vietų (Nustatymai, Analizė).</string>
     <string name="section_places">Vietos ir kelionės</string>
 
     <!-- Trips -->
@@ -377,7 +377,7 @@
         <item quantity="many">%d dienos</item>
         <item quantity="other">%d dienų</item>
     </plurals>
-    <string name="trips_empty">Kelionių nerasta. Kelionė yra dienų seka su bent 10 nuotraukų, praleista bent 100 km nuo vietos, kur daroma dauguma tavo nuotraukų. Tam eikon reikia nuotraukų pozicijų: įjunk „Rasti nuotraukas pagal vietą“ skiltyje Nustatymai, Analizė.</string>
+    <string name="trips_empty">Kelionių nerasta. Kelionė yra dienų seka su bent 10 nuotraukų, praleista bent 100 km nuo vietos, kur daroma dauguma tavo nuotraukų. Tam Echoes Gallery reikia nuotraukų pozicijų: įjunk „Rasti nuotraukas pagal vietą“ skiltyje Nustatymai, Analizė.</string>
 
     <!-- Duplicates and similar shots -->
     <string name="section_cleanup">Tvarkymas</string>
@@ -385,7 +385,7 @@
     <string name="collection_similar">Panašios nuotraukos</string>
     <string name="duplicates_title">Dublikatai</string>
     <string name="similar_title">Panašios nuotraukos</string>
-    <string name="duplicates_note">eikon tik jas suranda. Niekas nepašalinama, kol nepatvirtini paties „Android“ dialogo lange, o pašalintos nuotraukos patenka į „Neseniai ištrinti“, kur gali jas atkurti. Jei nuotrauka pridėta prie albumų ir turi kopijų: kopija, kurią pasiliksi, prisijungs prie tų albumų.</string>
+    <string name="duplicates_note">Echoes Gallery tik jas suranda. Niekas nepašalinama, kol nepatvirtini paties „Android“ dialogo lange, o pašalintos nuotraukos patenka į „Neseniai ištrinti“, kur gali jas atkurti. Jei nuotrauka pridėta prie albumų ir turi kopijų: kopija, kurią pasiliksi, prisijungs prie tų albumų.</string>
     <plurals name="duplicate_exact">
         <item quantity="one">%d identiškas failas</item>
         <item quantity="few">%d identiški failai</item>
@@ -421,7 +421,7 @@
     <string name="duplicate_marked">Bus perkelta</string>
     <string name="duplicate_dismiss">Tai ne dublikatai</string>
     <string name="similar_dismiss">Tai ne panašūs</string>
-    <string name="duplicates_empty_off">Dublikatai išjungti. Įjunk „Rasti pasikartojančias nuotraukas“ skiltyje Nustatymai, Analizė. eikon kuria tavo nuotraukų atspaudus tik šiame telefone, be jokio modelio.</string>
+    <string name="duplicates_empty_off">Dublikatai išjungti. Įjunk „Rasti pasikartojančias nuotraukas“ skiltyje Nustatymai, Analizė. Echoes Gallery kuria tavo nuotraukų atspaudus tik šiame telefone, be jokio modelio.</string>
     <string name="similar_empty_off">Panašioms nuotraukoms reikia „Rasti nuotraukas pagal tai, ką jos rodo“ skiltyje Nustatymai, Analizė: jis lygina, ką rodo kiekviena nuotrauka, nuotraukoms, padarytoms per dvi minutes viena nuo kitos.</string>
     <string name="duplicates_empty_working">Dar nieko nerasta (išanalizuota %1$d %%). Analizė vykdoma fone kraunant.</string>
     <string name="duplicates_empty_done">Dublikatų nerasta.</string>
@@ -450,7 +450,7 @@
     <string name="memory_replay">Paleisti dar kartą</string>
     <string name="memory_reset">Atšaukti mano pasirinkimus</string>
     <string name="memory_done">Atlikta. Savo pasirinkimus gali atšaukti Prisiminimų meniu.</string>
-    <string name="memories_empty">Prisiminimų dar nėra. eikon juos kuria iš datų, kelionių, metų laikų ir tavo pavadintų žmonių: „Šią dieną“, „Prieš metus“, kelionės ir savaitgaliai toli nuo namų, metų laikas, kažkas per metus. Kelionėms ir savaitgaliams reikia Vietų, žmonėms reikia Žmonių (Nustatymai, Analizė). Niekas nepalieka telefono.</string>
+    <string name="memories_empty">Prisiminimų dar nėra. Echoes Gallery juos kuria iš datų, kelionių, metų laikų ir tavo pavadintų žmonių: „Šią dieną“, „Prieš metus“, kelionės ir savaitgaliai toli nuo namų, metų laikas, kažkas per metus. Kelionėms ir savaitgaliams reikia Vietų, žmonėms reikia Žmonių (Nustatymai, Analizė). Niekas nepalieka telefono.</string>
     <string name="memories_note">Sukurta iš datų, vietų ir pavadintų žmonių pagal paprastas taisykles; muzikos nėra, o nuotraukos parenkamos pagal mėgstamiausias, dydį ir veidus, o ne pagal tai, kaip gerai jos atrodo.</string>
     <string name="memory_no_photos">Šis prisiminimas nebeturi nuotraukų, kurias būtų galima parodyti.</string>
 
@@ -554,7 +554,7 @@
     <string name="caption_edit">Redaguoti parašą</string>
     <string name="caption_title">Parašas</string>
     <string name="caption_hint">Keli žodžiai apie šią nuotrauką</string>
-    <string name="caption_note">Saugoma tik eikon; nuotraukos failas nekeičiamas. Paieška jį randa.</string>
+    <string name="caption_note">Saugoma tik Echoes Gallery; nuotraukos failas nekeičiamas. Paieška jį randa.</string>
     <string name="date_change">Keisti datą ir laiką</string>
     <string name="date_revert">Atkurti pirminę datą</string>
     <string name="date_time_title">Paros laikas</string>
@@ -570,7 +570,7 @@
     <string name="info_map_description">Mažas žemėlapis, rodantis, kur nuotrauka padaryta</string>
     <string name="metadata_done">Atlikta. Nuotrauka dabar rodo tai; originalas išsaugotas, kad galėtum jį atkurti.</string>
     <string name="metadata_not_writable">Šio tipo failo pakeisti negalima.</string>
-    <string name="metadata_needs_permission">Norint pakeisti nuotraukos datą ar vietą, eikon turi galėti skaityti, kur nuotraukos padarytos: kitaip „Android“ rodo jam kopiją be vietos, o išsaugojimas ją ištrintų.</string>
+    <string name="metadata_needs_permission">Norint pakeisti nuotraukos datą ar vietą, Echoes Gallery turi galėti skaityti, kur nuotraukos padarytos: kitaip „Android“ rodo jam kopiją be vietos, o išsaugojimas ją ištrintų.</string>
     <string name="metadata_nothing_to_revert">Nėra ką atkurti.</string>
     <string name="metadata_interrupted">Ankstesnis šios nuotraukos pakeitimas nebuvo baigtas. Jos originalas išsaugotas: atkurk jį prieš keisdamas ką nors kita.</string>
     <string name="metadata_failed">Pakeitimas nepavyko. Nuotrauka grąžinta tiksliai tokia, kokia buvo.</string>
@@ -612,7 +612,7 @@
 
     <!-- Backup to your own server -->
     <string name="backup_title">Atsarginė kopija į savo serverį</string>
-    <string name="backup_intro">Kopijuoja tavo nuotraukas ir vaizdo įrašus į serverį, kurį valdai pats, per užšifruotą ryšį. Niekas nepalieka šio telefono, kol neįjungsi atsarginio kopijavimo, viskas eina tik į žemiau nurodytą serverį, o eikon niekada jame nieko neištrina ir nekeičia. Slaptažodis ar raktas saugomas užšifruotas „Android Keystore“.</string>
+    <string name="backup_intro">Kopijuoja tavo nuotraukas ir vaizdo įrašus į serverį, kurį valdai pats, per užšifruotą ryšį. Niekas nepalieka šio telefono, kol neįjungsi atsarginio kopijavimo, viskas eina tik į žemiau nurodytą serverį, o Echoes Gallery niekada jame nieko neištrina ir nekeičia. Slaptažodis ar raktas saugomas užšifruotas „Android Keystore“.</string>
     <string name="backup_kind_immich">Immich (taip pat tai, ką įdiegia Umbrel)</string>
     <string name="backup_kind_nextcloud">Nextcloud arba bet koks WebDAV serveris</string>
     <string name="backup_address">Serverio adresas (https://…)</string>
@@ -671,34 +671,34 @@
     <string name="backup_retry_refused">Bandyti dar kartą atmestas</string>
 
     <!-- Network consent -->
-    <string name="network_allow">Leisti eikon naudoti internetą</string>
-    <string name="network_allow_note">Išjungta, kol neįjungsi. eikon naudoja tinklą tik tavo nuotraukoms nukopijuoti į žemiau esantį serverį, ir tik po to, kai nustatysi serverį ir įjungsi atsarginį kopijavimą. Kai tai išjungta, niekas negali niekur prisijungti.</string>
-    <string name="settings_privacy_network">eikon gali prisijungti prie interneto tik vienam dalykui: pasirenkamam tavo nuotraukų atsarginiam kopijavimui į serverį, kurį valdai pats. Jis išjungtas, kol jo neleisi (Nustatymai, Atsarginis kopijavimas) ir nenustatysi serverio. Jokios naudojimo analitikos, jokių reklamų, jokių paskyrų, jokių „Google“ paslaugų ir jokio mūsų debesies: jo nėra.</string>
+    <string name="network_allow">Leisti Echoes Gallery naudoti internetą</string>
+    <string name="network_allow_note">Išjungta, kol neįjungsi. Echoes Gallery naudoja tinklą tik tavo nuotraukoms nukopijuoti į žemiau esantį serverį, ir tik po to, kai nustatysi serverį ir įjungsi atsarginį kopijavimą. Kai tai išjungta, niekas negali niekur prisijungti.</string>
+    <string name="settings_privacy_network">Echoes Gallery gali prisijungti prie interneto tik vienam dalykui: pasirenkamam tavo nuotraukų atsarginiam kopijavimui į serverį, kurį valdai pats. Jis išjungtas, kol jo neleisi (Nustatymai, Atsarginis kopijavimas) ir nenustatysi serverio. Jokios naudojimo analitikos, jokių reklamų, jokių paskyrų, jokių „Google“ paslaugų ir jokio mūsų debesies: jo nėra.</string>
 
     <!-- First-run screens -->
     <string name="onboarding_intro_title">Tavo nuotraukos, tavo telefone</string>
-    <string name="onboarding_intro_body">eikon yra nuotraukų ir vaizdo įrašų galerija, skirta „Android“. Ji rodo vaizdus, kuriuos telefonas jau saugo, randa juos pagal datą, vietą, žmones ar tai, ką jie rodo, ir redaguoja juos niekada nelies originalų.</string>
+    <string name="onboarding_intro_body">Echoes Gallery yra nuotraukų ir vaizdo įrašų galerija, skirta „Android“. Ji rodo vaizdus, kuriuos telefonas jau saugo, randa juos pagal datą, vietą, žmones ar tai, ką jie rodo, ir redaguoja juos niekada nelies originalų.</string>
     <string name="onboarding_point_local">Viskas lieka šiame įrenginyje. Jokios paskyros, jokios naudojimo analitikos, jokių reklamų.</string>
     <string name="onboarding_point_independent">Ji nesiremia niekuo už tavo telefono ribų: jokių „Google“ paslaugų, jokio debesies, jokių trečiųjų šalių serverių.</string>
     <string name="onboarding_point_yours">Jei nori atsarginės kopijos, ji eina tik į serverį, kurį valdai pats, ir tik jei ją nustatysi.</string>
     <string name="onboarding_next">Toliau</string>
     <string name="onboarding_start">Pradėti</string>
     <string name="onboarding_page">%1$d puslapis iš %2$d</string>
-    <string name="onboarding_permissions_title">Ko eikon prašo ir kodėl</string>
+    <string name="onboarding_permissions_title">Ko Echoes Gallery prašo ir kodėl</string>
     <string name="onboarding_permissions_intro">Reikalingas tik pirmasis. Bet kurį iš jų gali pakeisti vėliau Nustatymuose arba telefono nustatymuose.</string>
     <string name="onboarding_perm_media_title">Nuotraukos ir vaizdo įrašai</string>
-    <string name="onboarding_perm_media_body">Kad eikon galėtų rodyti tavo biblioteką. Jis skaito failus ten, kur „Android“ juos jau saugo, ir niekur jų nekopijuoja. Jei nori, gali leisti tik kai kurias nuotraukas.</string>
+    <string name="onboarding_perm_media_body">Kad Echoes Gallery galėtų rodyti tavo biblioteką. Jis skaito failus ten, kur „Android“ juos jau saugo, ir niekur jų nekopijuoja. Jei nori, gali leisti tik kai kurias nuotraukas.</string>
     <string name="onboarding_perm_location_title">Nuotraukų vietos (neprivaloma)</string>
-    <string name="onboarding_perm_location_body">„Android“ slepia nuo programų, kur nuotrauka padaryta, nebent tai leisi. eikon tai naudoja, kad parodytų nuotraukos vietą neprisijungus veikiančiame žemėlapyje ir kad galėtų ieškoti pagal vietą. Vietos apskaičiuojamos telefone: jokia pozicija niekada niekur nesiunčiama.</string>
+    <string name="onboarding_perm_location_body">„Android“ slepia nuo programų, kur nuotrauka padaryta, nebent tai leisi. Echoes Gallery tai naudoja, kad parodytų nuotraukos vietą neprisijungus veikiančiame žemėlapyje ir kad galėtų ieškoti pagal vietą. Vietos apskaičiuojamos telefone: jokia pozicija niekada niekur nesiunčiama.</string>
     <string name="onboarding_perm_network_title">Internetas (neprivaloma)</string>
-    <string name="onboarding_perm_network_body">Naudojamas tik vienam dalykui: tavo nuotraukoms nukopijuoti į serverį, kurį valdai pats („Immich“, „Nextcloud“), jei kada tai nustatysi. Kitu atveju eikon niekada niekur neprisijungia. Jis išjungtas, kol jo čia neįjungsi, ir bet kada gali vėl išjungti Nustatymuose.</string>
+    <string name="onboarding_perm_network_body">Naudojamas tik vienam dalykui: tavo nuotraukoms nukopijuoti į serverį, kurį valdai pats („Immich“, „Nextcloud“), jei kada tai nustatysi. Kitu atveju Echoes Gallery niekada niekur neprisijungia. Jis išjungtas, kol jo čia neįjungsi, ir bet kada gali vėl išjungti Nustatymuose.</string>
     <string name="onboarding_allow">Leisti</string>
     <string name="onboarding_allowed">Leidžiama</string>
     <string name="onboarding_promise">Niekas čia nepriklauso nuo nieko už tavo telefono ribų: jokių „Google“ paslaugų, jokių paskyrų, jokios naudojimo analitikos. Tavo nuotraukos lieka šiame įrenginyje arba, jei taip pasirinksi, eina į tavo paties serverį.</string>
 
     <!-- Support -->
     <string name="support_title">Parama</string>
-    <string name="support_body">eikon yra nemokamas, be reklamų ir tavęs neseka. Jei jis tau patinka, gali išsiųsti kelis satus per „Lightning“ tinklą.</string>
+    <string name="support_body">Echoes Gallery yra nemokamas, be reklamų ir tavęs neseka. Jei jis tau patinka, gali išsiųsti kelis satus per „Lightning“ tinklą.</string>
     <string name="support_button">Paaukoti per „Lightning“</string>
     <string name="support_copied">„Lightning“ piniginė nerasta — adresas nukopijuotas: %1$s</string>
 

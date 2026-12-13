@@ -14,7 +14,7 @@
 
     <!-- Permissions -->
     <string name="permission_title">A fotóid az eszközödön maradnak</string>
-    <string name="permission_body">Az eikonnak hozzáférésre van szüksége a fotóidhoz és videóidhoz, hogy megjeleníthesse őket. Az eszközödön maradnak: semmi sem töltődik fel, kivéve ha biztonsági mentést állítasz be a saját szervereden.</string>
+    <string name="permission_body">Az Echoes Gallerynek hozzáférésre van szüksége a fotóidhoz és videóidhoz, hogy megjeleníthesse őket. Az eszközödön maradnak: semmi sem töltődik fel, kivéve ha biztonsági mentést állítasz be a saját szervereden.</string>
     <string name="permission_grant">Hozzáférés engedélyezése</string>
     <string name="permission_denied">A hozzáférést megtagadtad. A rendszerbeállításokban engedélyezheted.</string>
     <string name="permission_open_settings">Beállítások megnyitása</string>
@@ -123,11 +123,11 @@
     <string name="theme_light">Világos</string>
     <string name="theme_dark">Sötét</string>
     <string name="settings_privacy">Adatvédelem</string>
-    <string name="settings_privacy_body">Az eikon az eszközödön működik. Nincs fiók és nincs használati elemzés, az adatai pedig ki vannak zárva az Android biztonsági mentéseiből.\n\nA fotóidat soha nem másolja: az eikon helyi indexet vezet a fájlok adataival (név, dátum, méret, mappa), hogy a könyvtár azonnal megnyíljon. Az alkalmazás törlésével az index is törlődik.</string>
+    <string name="settings_privacy_body">Az Echoes Gallery az eszközödön működik. Nincs fiók és nincs használati elemzés, az adatai pedig ki vannak zárva az Android biztonsági mentéseiből.\n\nA fotóidat soha nem másolja: az Echoes Gallery helyi indexet vezet a fájlok adataival (név, dátum, méret, mappa), hogy a könyvtár azonnal megnyíljon. Az alkalmazás törlésével az index is törlődik.</string>
     <string name="settings_storage_encrypted">A könyvtár adatbázisa (az index, az albumok, a szerkesztések, a feliratok és az elemzés eredményei) ezen a telefonon AES-256-tal titkosítva van. A kulcsát az Android Keystore őrzi.</string>
-    <string name="settings_storage_not_encrypted">A könyvtár adatbázisát nem sikerült titkosítani (%1$s), ezért továbbra is titkosítatlanul van tárolva. Az eikon minden indításkor újra megpróbálja.</string>
+    <string name="settings_storage_not_encrypted">A könyvtár adatbázisát nem sikerült titkosítani (%1$s), ezért továbbra is titkosítatlanul van tárolva. Az Echoes Gallery minden indításkor újra megpróbálja.</string>
     <string name="settings_storage_reset_title">A könyvtár adatbázisa újrakezdődött</string>
-    <string name="settings_storage_reset">A könyvtár adatbázisát védő kulcs elveszett, ezért az eikonnak újat kellett kezdenie. Az általad hozzáadott albumok, szerkesztések, feliratok és nevek eltűntek. A fotóid érintetlenek, az elemzés pedig újra lefut.</string>
+    <string name="settings_storage_reset">A könyvtár adatbázisát védő kulcs elveszett, ezért az Echoes Gallerynek újat kellett kezdenie. Az általad hozzáadott albumok, szerkesztések, feliratok és nevek eltűntek. A fotóid érintetlenek, az elemzés pedig újra lefut.</string>
     <string name="settings_storage_reset_ok">Értem</string>
     <string name="settings_about">Névjegy</string>
     <string name="settings_licenses">Nyílt forráskódú licencek</string>
@@ -236,7 +236,7 @@
     <string name="setting_lock_hidden">Hitelesítés kérése a „Rejtett” megnyitásához</string>
     <string name="setting_lock_trash">Hitelesítés kérése a „Nemrég törölt” megnyitásához</string>
     <string name="setting_show_hidden">A „Rejtett” megjelenítése a Gyűjteményekben</string>
-    <string name="setting_secure_screens">Az eikon elrejtése a legutóbbi alkalmazások között és a képernyőképek letiltása</string>
+    <string name="setting_secure_screens">Az Echoes Gallery elrejtése a legutóbbi alkalmazások között és a képernyőképek letiltása</string>
     <string name="settings_security_body">A rejtett elemek kimaradnak a könyvtárból, a gyűjteményekből és a keresésből, a „Rejtett” megnyitásához pedig ujjlenyomat, arc vagy képernyőzár kell. Maguk a fájlok nincsenek titkosítva, és a telefon szokásos tárhelyén maradnak, ahol a fotókhoz hozzáférő más alkalmazások még láthatják őket.</string>
 
     <!-- Search -->
@@ -266,7 +266,7 @@
     <string name="setting_analyze_places">Fotók keresése hely szerint</string>
     <string name="setting_analyze_semantic">Fotók keresése az ábrázolt tartalom szerint</string>
     <string name="setting_analyze_people">Személyek keresése a fotókon</string>
-    <string name="setting_analyze_people_note">Az arcokat csak ezen a telefonon keresi és hasonlítja össze. Egy arcról semmi sem hagyja el soha, és az eikon soha nem próbál senkit sem felismerni: csak csoportosítja az egymáshoz hasonló arcokat, a csoportokat pedig te nevezed el.</string>
+    <string name="setting_analyze_people_note">Az arcokat csak ezen a telefonon keresi és hasonlítja össze. Egy arcról semmi sem hagyja el soha, és az Echoes Gallery soha nem próbál senkit sem felismerni: csak csoportosítja az egymáshoz hasonló arcokat, a csoportokat pedig te nevezed el.</string>
     <string name="setting_analyze_duplicates">Ismétlődő fotók keresése</string>
     <string name="setting_analyze_text">Szöveg keresése a fotókon</string>
     <string name="analysis_location_permission">Az Android elrejti az alkalmazások elől, hol készültek a fotók, amíg nem engedélyezed.</string>
@@ -298,7 +298,7 @@
     <string name="person_remove_from_people">Nem arc</string>
     <string name="people_show_hidden">Rejtett személyek megjelenítése (%1$d)</string>
     <string name="people_hide_hidden">Rejtett személyek elrejtése</string>
-    <string name="people_empty_off">A Személyek ki van kapcsolva. Kapcsold be a „Személyek keresése a fotókon” lehetőséget a Beállítások, Elemzés alatt, és az eikon csoportosítja a talált arcokat. Minden ezen a telefonon marad.</string>
+    <string name="people_empty_off">A Személyek ki van kapcsolva. Kapcsold be a „Személyek keresése a fotókon” lehetőséget a Beállítások, Elemzés alatt, és az Echoes Gallery csoportosítja a talált arcokat. Minden ezen a telefonon marad.</string>
     <string name="people_empty_working">Még nem találtunk arcokat (a fotóid %1$d %%-a elemezve). Az elemzés a háttérben fut, amíg a telefon tölt.</string>
     <string name="people_empty_done">A fotóidon nem találtunk arcokat.</string>
     <string name="people_go_settings">Beállítások megnyitása</string>
@@ -334,9 +334,9 @@
     <string name="collection_places">Helyek</string>
     <string name="places_map_note">Csak az országok körvonalai és a nagyobb városok nevei: nem töltődnek le térképképek, és semmilyen pozíció nem hagyja el a telefont. Nagyításhoz csippentsd össze az ujjaidat vagy koppints duplán, egy jelölőre koppintva megnézheted a fotóit.</string>
     <string name="places_map_description">Térkép arról, hol készültek a fotóid, fotócsoportokat jelölő pontokkal</string>
-    <string name="places_empty_off">A Helyek ki van kapcsolva. Kapcsold be a „Fotók keresése hely szerint” lehetőséget a Beállítások, Elemzés alatt, és az eikon kapcsolat nélkül meghatározza a GPS-adataik alapján, hol készültek a fotóid.</string>
+    <string name="places_empty_off">A Helyek ki van kapcsolva. Kapcsold be a „Fotók keresése hely szerint” lehetőséget a Beállítások, Elemzés alatt, és az Echoes Gallery kapcsolat nélkül meghatározza a GPS-adataik alapján, hol készültek a fotóid.</string>
     <string name="places_empty_working">Még nem találtunk helyeket (a fotóid %1$d %%-a elemezve). Az elemzés a háttérben fut, amíg a telefon tölt.</string>
-    <string name="places_empty_done">Egyik fotódhoz sem tartozik pozíció, vagy az eikonnak nincs engedélye a fotók helyének olvasására (Beállítások, Elemzés).</string>
+    <string name="places_empty_done">Egyik fotódhoz sem tartozik pozíció, vagy az Echoes Gallerynek nincs engedélye a fotók helyének olvasására (Beállítások, Elemzés).</string>
     <string name="section_places">Helyek és utazások</string>
 
     <!-- Trips -->
@@ -349,7 +349,7 @@
         <item quantity="one">%d nap</item>
         <item quantity="other">%d nap</item>
     </plurals>
-    <string name="trips_empty">Nincs utazás. Az utazás olyan napok sorozata, legalább 10 fotóval, amelyeket legalább 100 km-re töltöttél attól a helytől, ahol a fotóid többsége készül. Ehhez az eikonnak szüksége van a fotók pozíciójára: kapcsold be a „Fotók keresése hely szerint” lehetőséget a Beállítások, Elemzés alatt.</string>
+    <string name="trips_empty">Nincs utazás. Az utazás olyan napok sorozata, legalább 10 fotóval, amelyeket legalább 100 km-re töltöttél attól a helytől, ahol a fotóid többsége készül. Ehhez az Echoes Gallerynek szüksége van a fotók pozíciójára: kapcsold be a „Fotók keresése hely szerint” lehetőséget a Beállítások, Elemzés alatt.</string>
 
     <!-- Duplicates and similar shots -->
     <string name="section_cleanup">Takarítás</string>
@@ -357,7 +357,7 @@
     <string name="collection_similar">Hasonló felvételek</string>
     <string name="duplicates_title">Duplikátumok</string>
     <string name="similar_title">Hasonló felvételek</string>
-    <string name="duplicates_note">Az eikon csak megtalálja őket. Semmi sem törlődik, amíg meg nem erősíted magának az Androidnak a párbeszédpanelén, és a törölt fotók a „Nemrég törölt” mappába kerülnek, ahonnan visszaállíthatod őket. Az albumokhoz hozzáadott fotó másolatainál: a megtartott másolat belekerül ezekbe az albumokba.</string>
+    <string name="duplicates_note">Az Echoes Gallery csak megtalálja őket. Semmi sem törlődik, amíg meg nem erősíted magának az Androidnak a párbeszédpanelén, és a törölt fotók a „Nemrég törölt” mappába kerülnek, ahonnan visszaállíthatod őket. Az albumokhoz hozzáadott fotó másolatainál: a megtartott másolat belekerül ezekbe az albumokba.</string>
     <plurals name="duplicate_exact">
         <item quantity="one">%d azonos fájl</item>
         <item quantity="other">%d azonos fájl</item>
@@ -383,7 +383,7 @@
     <string name="duplicate_marked">Áthelyezésre kijelölve</string>
     <string name="duplicate_dismiss">Ezek nem duplikátumok</string>
     <string name="similar_dismiss">Ezek nem hasonlók</string>
-    <string name="duplicates_empty_off">A Duplikátumok ki van kapcsolva. Kapcsold be az „Ismétlődő fotók keresése” lehetőséget a Beállítások, Elemzés alatt. Az eikon a fotóid ujjlenyomatát csak ezen a telefonon készíti el, modell nélkül.</string>
+    <string name="duplicates_empty_off">A Duplikátumok ki van kapcsolva. Kapcsold be az „Ismétlődő fotók keresése” lehetőséget a Beállítások, Elemzés alatt. Az Echoes Gallery a fotóid ujjlenyomatát csak ezen a telefonon készíti el, modell nélkül.</string>
     <string name="similar_empty_off">A Hasonló felvételekhez a „Fotók keresése az ábrázolt tartalom szerint” szükséges a Beállítások, Elemzés alatt: összehasonlítja, mit ábrázol az egyes fotó, a két percen belül készült fotóknál.</string>
     <string name="duplicates_empty_working">Még nem találtunk semmit (%1$d %% elemezve). Az elemzés a háttérben fut, amíg a telefon tölt.</string>
     <string name="duplicates_empty_done">Nincsenek duplikátumok.</string>
@@ -412,7 +412,7 @@
     <string name="memory_replay">Lejátszás újra</string>
     <string name="memory_reset">A választásaim visszavonása</string>
     <string name="memory_done">Kész. A választásaidat az Emlékek menüjében vonhatod vissza.</string>
-    <string name="memories_empty">Még nincsenek emlékek. Az eikon dátumokból, utazásokból, évszakokból és az általad elnevezett személyekből készíti őket: „Ezen a napon”, „Egy évvel ezelőtt”, utazások és hétvégék otthonról távol, egy évszak, valaki egy évben. Az utazásokhoz és hétvégékhez a Helyek, a személyekhez a Személyek kell (Beállítások, Elemzés). Semmi sem hagyja el a telefont.</string>
+    <string name="memories_empty">Még nincsenek emlékek. Az Echoes Gallery dátumokból, utazásokból, évszakokból és az általad elnevezett személyekből készíti őket: „Ezen a napon”, „Egy évvel ezelőtt”, utazások és hétvégék otthonról távol, egy évszak, valaki egy évben. Az utazásokhoz és hétvégékhez a Helyek, a személyekhez a Személyek kell (Beállítások, Elemzés). Semmi sem hagyja el a telefont.</string>
     <string name="memories_note">Dátumokból, helyekből és elnevezett személyekből készül egyszerű szabályokkal; nincs zene, és a fotókat a kedvencek, a méret és az arcok alapján választja ki, nem aszerint, hogy mennyire jól néznek ki.</string>
     <string name="memory_no_photos">Ennek az emléknek már nincsenek megjeleníthető fotói.</string>
 
@@ -512,7 +512,7 @@
     <string name="caption_edit">Felirat szerkesztése</string>
     <string name="caption_title">Felirat</string>
     <string name="caption_hint">Néhány szó erről a fotóról</string>
-    <string name="caption_note">Csak az eikonban tárolódik; a fotó fájlja nem változik. A Keresés megtalálja.</string>
+    <string name="caption_note">Csak az Echoes Galleryben tárolódik; a fotó fájlja nem változik. A Keresés megtalálja.</string>
     <string name="date_change">Dátum és idő módosítása</string>
     <string name="date_revert">Az eredeti dátum visszaállítása</string>
     <string name="date_time_title">Napszak</string>
@@ -528,7 +528,7 @@
     <string name="info_map_description">Egy kis térkép, amely megmutatja, hol készült a fotó</string>
     <string name="metadata_done">Kész. A fotó mostantól ezt mondja; az eredeti megmarad, hogy visszaállíthasd.</string>
     <string name="metadata_not_writable">Az ilyen típusú fájl nem módosítható.</string>
-    <string name="metadata_needs_permission">Egy fotó dátumának vagy helyének módosításához az eikonnak olvasnia kell tudnia, hol készültek a fotók: enélkül az Android hely nélküli másolatot mutat neki, és a mentés törölné azt.</string>
+    <string name="metadata_needs_permission">Egy fotó dátumának vagy helyének módosításához az Echoes Gallerynek olvasnia kell tudnia, hol készültek a fotók: enélkül az Android hely nélküli másolatot mutat neki, és a mentés törölné azt.</string>
     <string name="metadata_nothing_to_revert">Nincs mit visszaállítani.</string>
     <string name="metadata_interrupted">A fotó egy korábbi módosítása nem fejeződött be. Az eredeti megmarad: állítsd vissza, mielőtt bármi mást módosítanál.</string>
     <string name="metadata_failed">A módosítás nem sikerült. A fotó pontosan úgy lett visszaállítva, ahogy volt.</string>
@@ -570,7 +570,7 @@
 
     <!-- Backup to your own server -->
     <string name="backup_title">Biztonsági mentés a saját szervereden</string>
-    <string name="backup_intro">Titkosított kapcsolaton át másolja a fotóidat és videóidat egy általad üzemeltetett szerverre. Semmi sem hagyja el ezt a telefont, amíg be nem kapcsolod a biztonsági mentést, minden csak az alább megadott szerverre kerül, és az eikon soha nem töröl és nem módosít rajta semmit. A jelszót vagy kulcsot titkosítva őrzi az Android Keystore.</string>
+    <string name="backup_intro">Titkosított kapcsolaton át másolja a fotóidat és videóidat egy általad üzemeltetett szerverre. Semmi sem hagyja el ezt a telefont, amíg be nem kapcsolod a biztonsági mentést, minden csak az alább megadott szerverre kerül, és az Echoes Gallery soha nem töröl és nem módosít rajta semmit. A jelszót vagy kulcsot titkosítva őrzi az Android Keystore.</string>
     <string name="backup_kind_immich">Immich (az is, amit az Umbrel telepít)</string>
     <string name="backup_kind_nextcloud">Nextcloud vagy bármely WebDAV-szerver</string>
     <string name="backup_address">A szerver címe (https://…)</string>
@@ -625,34 +625,34 @@
     <string name="backup_retry_refused">Az elutasítottak újrapróbálása</string>
 
     <!-- Network consent -->
-    <string name="network_allow">Az eikon használhassa az internetet</string>
-    <string name="network_allow_note">Ki van kapcsolva, amíg be nem kapcsolod. Az eikon a hálózatot csak arra használja, hogy a fotóidat az alábbi szerverre másolja, és csak azután, hogy beállítottál egyet és bekapcsoltad a biztonsági mentést. Ha ez ki van kapcsolva, semmi sem tud sehova csatlakozni.</string>
-    <string name="settings_privacy_network">Az eikon csak egy dolog miatt mehet online: a fotóid opcionális biztonsági mentéséhez egy általad üzemeltetett szerverre. Ez ki van kapcsolva, amíg nem engedélyezed (Beállítások, Biztonsági mentés), és nem állítod be a szervert. Nincs használati elemzés, nincs hirdetés, nincs fiók, nincsenek Google-szolgáltatások, és nincs saját felhőnk: nincs ilyen.</string>
+    <string name="network_allow">Az Echoes Gallery használhassa az internetet</string>
+    <string name="network_allow_note">Ki van kapcsolva, amíg be nem kapcsolod. Az Echoes Gallery a hálózatot csak arra használja, hogy a fotóidat az alábbi szerverre másolja, és csak azután, hogy beállítottál egyet és bekapcsoltad a biztonsági mentést. Ha ez ki van kapcsolva, semmi sem tud sehova csatlakozni.</string>
+    <string name="settings_privacy_network">Az Echoes Gallery csak egy dolog miatt mehet online: a fotóid opcionális biztonsági mentéséhez egy általad üzemeltetett szerverre. Ez ki van kapcsolva, amíg nem engedélyezed (Beállítások, Biztonsági mentés), és nem állítod be a szervert. Nincs használati elemzés, nincs hirdetés, nincs fiók, nincsenek Google-szolgáltatások, és nincs saját felhőnk: nincs ilyen.</string>
 
     <!-- First-run screens -->
     <string name="onboarding_intro_title">A fotóid, a telefonodon</string>
-    <string name="onboarding_intro_body">Az eikon egy fotó- és videógaléria Androidra. Megjeleníti azokat a képeket, amelyeket a telefonod már tárol, megtalálja őket dátum, hely, személyek vagy az ábrázolt tartalom szerint, és úgy szerkeszti őket, hogy az eredetihez soha nem nyúl.</string>
+    <string name="onboarding_intro_body">Az Echoes Gallery egy fotó- és videógaléria Androidra. Megjeleníti azokat a képeket, amelyeket a telefonod már tárol, megtalálja őket dátum, hely, személyek vagy az ábrázolt tartalom szerint, és úgy szerkeszti őket, hogy az eredetihez soha nem nyúl.</string>
     <string name="onboarding_point_local">Minden ezen az eszközön marad. Nincs fiók, nincs használati elemzés, nincs hirdetés.</string>
     <string name="onboarding_point_independent">Nem támaszkodik semmire a telefonodon kívül: nincsenek Google-szolgáltatások, nincs felhő, nincsenek harmadik felek szerverei.</string>
     <string name="onboarding_point_yours">Ha biztonsági mentést szeretnél, az csak egy általad üzemeltetett szerverre kerül, és csak akkor, ha beállítod.</string>
     <string name="onboarding_next">Tovább</string>
     <string name="onboarding_start">Kezdés</string>
     <string name="onboarding_page">%1$d. oldal / %2$d</string>
-    <string name="onboarding_permissions_title">Mit kér az eikon, és miért</string>
+    <string name="onboarding_permissions_title">Mit kér az Echoes Gallery, és miért</string>
     <string name="onboarding_permissions_intro">Csak az első szükséges. Bármelyiket megváltoztathatod később a Beállításokban vagy a telefon beállításaiban.</string>
     <string name="onboarding_perm_media_title">Fotók és videók</string>
-    <string name="onboarding_perm_media_body">Hogy az eikon megjeleníthesse a könyvtáradat. Ott olvassa a fájlokat, ahol az Android már tárolja őket, és sehová sem másolja. Ha szeretnéd, csak néhány fotót is engedélyezhetsz.</string>
+    <string name="onboarding_perm_media_body">Hogy az Echoes Gallery megjeleníthesse a könyvtáradat. Ott olvassa a fájlokat, ahol az Android már tárolja őket, és sehová sem másolja. Ha szeretnéd, csak néhány fotót is engedélyezhetsz.</string>
     <string name="onboarding_perm_location_title">A fotók helye (opcionális)</string>
-    <string name="onboarding_perm_location_body">Az Android elrejti az alkalmazások elől, hol készült egy fotó, hacsak nem engedélyezed. Az eikon ezt arra használja, hogy egy fotó helyét megmutassa egy offline térképen, és hogy hely szerint lehessen keresni. A helyeket a telefon számolja ki: semmilyen pozíció nem kerül sehová elküldésre.</string>
+    <string name="onboarding_perm_location_body">Az Android elrejti az alkalmazások elől, hol készült egy fotó, hacsak nem engedélyezed. Az Echoes Gallery ezt arra használja, hogy egy fotó helyét megmutassa egy offline térképen, és hogy hely szerint lehessen keresni. A helyeket a telefon számolja ki: semmilyen pozíció nem kerül sehová elküldésre.</string>
     <string name="onboarding_perm_network_title">Internet (opcionális)</string>
-    <string name="onboarding_perm_network_body">Egyetlen dologra használatos: a fotóid átmásolására egy általad üzemeltetett szerverre (Immich, Nextcloud), ha valaha beállítod. Egyébként az eikon soha nem csatlakozik semmihez. Ki van kapcsolva, amíg itt be nem kapcsolod, és bármikor újra kikapcsolhatod a Beállításokban.</string>
+    <string name="onboarding_perm_network_body">Egyetlen dologra használatos: a fotóid átmásolására egy általad üzemeltetett szerverre (Immich, Nextcloud), ha valaha beállítod. Egyébként az Echoes Gallery soha nem csatlakozik semmihez. Ki van kapcsolva, amíg itt be nem kapcsolod, és bármikor újra kikapcsolhatod a Beállításokban.</string>
     <string name="onboarding_allow">Engedélyezés</string>
     <string name="onboarding_allowed">Engedélyezve</string>
     <string name="onboarding_promise">Itt semmi sem függ semmitől a telefonodon kívül: nincsenek Google-szolgáltatások, nincsenek fiókok, nincs használati elemzés. A fotóid ezen az eszközön maradnak, vagy ha úgy döntesz, a saját szerveredre kerülnek.</string>
 
     <!-- Support -->
     <string name="support_title">Támogatás</string>
-    <string name="support_body">Az eikon ingyenes, nincs benne hirdetés, és nem követ. Ha tetszik, küldhetsz néhány satoshit a Lightning hálózaton.</string>
+    <string name="support_body">Az Echoes Gallery ingyenes, nincs benne hirdetés, és nem követ. Ha tetszik, küldhetsz néhány satoshit a Lightning hálózaton.</string>
     <string name="support_button">Adományozás Lightninggel</string>
     <string name="support_copied">Nem található Lightning-tárca — a cím a vágólapra került: %1$s</string>
 

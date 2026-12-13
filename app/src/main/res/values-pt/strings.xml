@@ -14,7 +14,7 @@
 
     <!-- Permissions -->
     <string name="permission_title">As tuas fotografias ficam no teu dispositivo</string>
-    <string name="permission_body">O eikon precisa de aceder às tuas fotografias e vídeos para os mostrar. Ficam no teu dispositivo: nada é enviado, a menos que configures uma cópia de segurança para um servidor teu.</string>
+    <string name="permission_body">O Echoes Gallery precisa de aceder às tuas fotografias e vídeos para os mostrar. Ficam no teu dispositivo: nada é enviado, a menos que configures uma cópia de segurança para um servidor teu.</string>
     <string name="permission_grant">Permitir o acesso</string>
     <string name="permission_denied">O acesso foi recusado. Podes permiti-lo nas definições do sistema.</string>
     <string name="permission_open_settings">Abrir as definições</string>
@@ -125,11 +125,11 @@
     <string name="theme_light">Claro</string>
     <string name="theme_dark">Escuro</string>
     <string name="settings_privacy">Privacidade</string>
-    <string name="settings_privacy_body">O eikon funciona no teu dispositivo. Não tem conta nem análises de utilização, e os seus dados estão excluídos das cópias de segurança do Android.\n\nAs tuas fotografias nunca são copiadas: o eikon mantém um índice local com os detalhes dos ficheiros (nome, data, tamanho, pasta) para que a biblioteca abra instantaneamente. Eliminar a aplicação elimina o índice.</string>
+    <string name="settings_privacy_body">O Echoes Gallery funciona no teu dispositivo. Não tem conta nem análises de utilização, e os seus dados estão excluídos das cópias de segurança do Android.\n\nAs tuas fotografias nunca são copiadas: o Echoes Gallery mantém um índice local com os detalhes dos ficheiros (nome, data, tamanho, pasta) para que a biblioteca abra instantaneamente. Eliminar a aplicação elimina o índice.</string>
     <string name="settings_storage_encrypted">A base de dados da biblioteca (o índice, os álbuns, as edições, as legendas e o que a análise encontrou) está cifrada neste telemóvel com AES-256. A chave é guardada pelo Keystore do Android.</string>
-    <string name="settings_storage_not_encrypted">Não foi possível cifrar a base de dados da biblioteca (%1$s), por isso continua guardada sem cifra. O eikon tenta novamente sempre que arranca.</string>
+    <string name="settings_storage_not_encrypted">Não foi possível cifrar a base de dados da biblioteca (%1$s), por isso continua guardada sem cifra. O Echoes Gallery tenta novamente sempre que arranca.</string>
     <string name="settings_storage_reset_title">Base de dados da biblioteca recriada</string>
-    <string name="settings_storage_reset">A chave que protegia a base de dados da biblioteca perdeu-se, por isso o eikon teve de criar uma nova. Os álbuns, edições, legendas e nomes que tinhas adicionado desapareceram. As tuas fotografias estão intactas e a análise voltará a ser executada.</string>
+    <string name="settings_storage_reset">A chave que protegia a base de dados da biblioteca perdeu-se, por isso o Echoes Gallery teve de criar uma nova. Os álbuns, edições, legendas e nomes que tinhas adicionado desapareceram. As tuas fotografias estão intactas e a análise voltará a ser executada.</string>
     <string name="settings_storage_reset_ok">Percebi</string>
     <string name="settings_about">Acerca de</string>
     <string name="settings_licenses">Licenças de código aberto</string>
@@ -246,7 +246,7 @@
     <string name="setting_lock_hidden">Exigir autenticação para «Ocultos»</string>
     <string name="setting_lock_trash">Exigir autenticação para «Eliminados recentemente»</string>
     <string name="setting_show_hidden">Mostrar «Ocultos» em Coleções</string>
-    <string name="setting_secure_screens">Ocultar o eikon nas aplicações recentes e bloquear as capturas de ecrã</string>
+    <string name="setting_secure_screens">Ocultar o Echoes Gallery nas aplicações recentes e bloquear as capturas de ecrã</string>
     <string name="settings_security_body">Os itens ocultos ficam fora da biblioteca, das coleções e da pesquisa, e abrir «Ocultos» pede a tua impressão digital, o rosto ou o bloqueio de ecrã. Os próprios ficheiros não estão cifrados e permanecem no armazenamento normal do teu telemóvel, onde outras aplicações com acesso às fotografias ainda os podem ver.</string>
 
     <!-- Search -->
@@ -276,7 +276,7 @@
     <string name="setting_analyze_places">Encontrar fotografias por local</string>
     <string name="setting_analyze_semantic">Encontrar fotografias pelo que mostram</string>
     <string name="setting_analyze_people">Encontrar pessoas nas fotografias</string>
-    <string name="setting_analyze_people_note">Os rostos são encontrados e comparados apenas neste telemóvel. Nada sobre um rosto o abandona alguma vez, e o eikon nunca tenta reconhecer ninguém: apenas agrupa rostos parecidos, e és tu que dás nome aos grupos.</string>
+    <string name="setting_analyze_people_note">Os rostos são encontrados e comparados apenas neste telemóvel. Nada sobre um rosto o abandona alguma vez, e o Echoes Gallery nunca tenta reconhecer ninguém: apenas agrupa rostos parecidos, e és tu que dás nome aos grupos.</string>
     <string name="setting_analyze_duplicates">Encontrar fotografias duplicadas</string>
     <string name="setting_analyze_text">Encontrar texto nas fotografias</string>
     <string name="analysis_location_permission">O Android oculta às aplicações onde as fotografias foram tiradas até o permitires.</string>
@@ -308,7 +308,7 @@
     <string name="person_remove_from_people">Não é um rosto</string>
     <string name="people_show_hidden">Mostrar pessoas ocultas (%1$d)</string>
     <string name="people_hide_hidden">Ocultar pessoas ocultas</string>
-    <string name="people_empty_off">«Pessoas» está desativado. Ativa «Encontrar pessoas nas fotografias» em Definições, Análise, e o eikon agrupará os rostos que encontrar. Tudo fica neste telemóvel.</string>
+    <string name="people_empty_off">«Pessoas» está desativado. Ativa «Encontrar pessoas nas fotografias» em Definições, Análise, e o Echoes Gallery agrupará os rostos que encontrar. Tudo fica neste telemóvel.</string>
     <string name="people_empty_working">Ainda não foram encontrados rostos (%1$d %% das tuas fotografias analisadas). A análise é executada em segundo plano enquanto o telemóvel carrega.</string>
     <string name="people_empty_done">Não foram encontrados rostos nas tuas fotografias.</string>
     <string name="people_go_settings">Abrir as definições</string>
@@ -347,9 +347,9 @@
     <string name="collection_places">Locais</string>
     <string name="places_map_note">Apenas contornos de países e nomes das cidades maiores: não é descarregada nenhuma imagem de mapa e nenhuma posição sai alguma vez do telemóvel. Aproxima os dedos ou toca duas vezes para ampliar; toca num marcador para ver as suas fotografias.</string>
     <string name="places_map_description">Mapa de onde as tuas fotografias foram tiradas, com marcadores para grupos de fotografias</string>
-    <string name="places_empty_off">«Locais» está desativado. Ativa «Encontrar fotografias por local» em Definições, Análise, e o eikon determinará offline onde as tuas fotografias foram tiradas a partir dos dados GPS.</string>
+    <string name="places_empty_off">«Locais» está desativado. Ativa «Encontrar fotografias por local» em Definições, Análise, e o Echoes Gallery determinará offline onde as tuas fotografias foram tiradas a partir dos dados GPS.</string>
     <string name="places_empty_working">Ainda não foram encontrados locais (%1$d %% das tuas fotografias analisadas). A análise é executada em segundo plano enquanto o telemóvel carrega.</string>
-    <string name="places_empty_done">Nenhuma das tuas fotografias tem posição, ou o eikon pode não ter permissão para ler a localização das fotografias (Definições, Análise).</string>
+    <string name="places_empty_done">Nenhuma das tuas fotografias tem posição, ou o Echoes Gallery pode não ter permissão para ler a localização das fotografias (Definições, Análise).</string>
     <string name="section_places">Locais e viagens</string>
 
     <!-- Trips -->
@@ -363,7 +363,7 @@
         <item quantity="many">%d dias</item>
         <item quantity="other">%d dias</item>
     </plurals>
-    <string name="trips_empty">Não foram encontradas viagens. Uma viagem é uma sequência de dias, com pelo menos 10 fotografias, passados a pelo menos 100 km de onde é tirada a maioria das tuas fotografias. Para isso o eikon precisa das posições das fotografias: ativa «Encontrar fotografias por local» em Definições, Análise.</string>
+    <string name="trips_empty">Não foram encontradas viagens. Uma viagem é uma sequência de dias, com pelo menos 10 fotografias, passados a pelo menos 100 km de onde é tirada a maioria das tuas fotografias. Para isso o Echoes Gallery precisa das posições das fotografias: ativa «Encontrar fotografias por local» em Definições, Análise.</string>
 
     <!-- Duplicates and similar shots -->
     <string name="section_cleanup">Limpeza</string>
@@ -371,7 +371,7 @@
     <string name="collection_similar">Fotografias semelhantes</string>
     <string name="duplicates_title">Duplicados</string>
     <string name="similar_title">Fotografias semelhantes</string>
-    <string name="duplicates_note">O eikon apenas as encontra. Nada é removido até confirmares na caixa de diálogo do próprio Android, e as fotografias removidas vão para «Eliminados recentemente», onde as podes restaurar. Nas cópias de uma fotografia que adicionaste a álbuns: a cópia que mantiveres passa a fazer parte desses álbuns.</string>
+    <string name="duplicates_note">O Echoes Gallery apenas as encontra. Nada é removido até confirmares na caixa de diálogo do próprio Android, e as fotografias removidas vão para «Eliminados recentemente», onde as podes restaurar. Nas cópias de uma fotografia que adicionaste a álbuns: a cópia que mantiveres passa a fazer parte desses álbuns.</string>
     <plurals name="duplicate_exact">
         <item quantity="one">%d ficheiro idêntico</item>
         <item quantity="many">%d ficheiros idênticos</item>
@@ -402,7 +402,7 @@
     <string name="duplicate_marked">Será movida</string>
     <string name="duplicate_dismiss">Estas não são duplicados</string>
     <string name="similar_dismiss">Estas não são semelhantes</string>
-    <string name="duplicates_empty_off">«Duplicados» está desativado. Ativa «Encontrar fotografias duplicadas» em Definições, Análise. O eikon calcula a impressão das tuas fotografias apenas neste telemóvel, sem qualquer modelo.</string>
+    <string name="duplicates_empty_off">«Duplicados» está desativado. Ativa «Encontrar fotografias duplicadas» em Definições, Análise. O Echoes Gallery calcula a impressão das tuas fotografias apenas neste telemóvel, sem qualquer modelo.</string>
     <string name="similar_empty_off">«Fotografias semelhantes» precisa de «Encontrar fotografias pelo que mostram» em Definições, Análise: compara o que cada fotografia mostra, para fotografias tiradas com menos de dois minutos de diferença.</string>
     <string name="duplicates_empty_working">Ainda não foi encontrado nada (%1$d %% analisado). A análise é executada em segundo plano enquanto o telemóvel carrega.</string>
     <string name="duplicates_empty_done">Não foram encontrados duplicados.</string>
@@ -431,7 +431,7 @@
     <string name="memory_replay">Reproduzir novamente</string>
     <string name="memory_reset">Anular as minhas escolhas</string>
     <string name="memory_done">Feito. Podes anular as tuas escolhas no menu de «Memórias».</string>
-    <string name="memories_empty">Ainda não há memórias. O eikon cria-as a partir de datas, viagens, estações do ano e das pessoas a quem deste nome: «Neste dia», «Há um ano», viagens e fins de semana fora, uma estação, alguém num ano. As viagens e os fins de semana precisam de «Locais», as pessoas precisam de «Pessoas» (Definições, Análise). Nada sai do telemóvel.</string>
+    <string name="memories_empty">Ainda não há memórias. O Echoes Gallery cria-as a partir de datas, viagens, estações do ano e das pessoas a quem deste nome: «Neste dia», «Há um ano», viagens e fins de semana fora, uma estação, alguém num ano. As viagens e os fins de semana precisam de «Locais», as pessoas precisam de «Pessoas» (Definições, Análise). Nada sai do telemóvel.</string>
     <string name="memories_note">Criadas a partir de datas, locais e pessoas com nome, com regras simples; não há música, e as fotografias são escolhidas por favoritos, tamanho e rostos, não pela sua qualidade.</string>
     <string name="memory_no_photos">Esta memória já não tem fotografias para mostrar.</string>
 
@@ -533,7 +533,7 @@
     <string name="caption_edit">Editar a legenda</string>
     <string name="caption_title">Legenda</string>
     <string name="caption_hint">Umas palavras sobre esta fotografia</string>
-    <string name="caption_note">Guardada apenas no eikon; o ficheiro da fotografia não é alterado. A pesquisa encontra-a.</string>
+    <string name="caption_note">Guardada apenas no Echoes Gallery; o ficheiro da fotografia não é alterado. A pesquisa encontra-a.</string>
     <string name="date_change">Alterar a data e a hora</string>
     <string name="date_revert">Restaurar a data original</string>
     <string name="date_time_title">Hora do dia</string>
@@ -549,7 +549,7 @@
     <string name="info_map_description">Um pequeno mapa que mostra onde a fotografia foi tirada</string>
     <string name="metadata_done">Feito. A fotografia agora diz isto; o original é mantido para que o possas restaurar.</string>
     <string name="metadata_not_writable">Este tipo de ficheiro não pode ser alterado.</string>
-    <string name="metadata_needs_permission">Para alterar a data ou a localização de uma fotografia, o eikon precisa de poder ler onde as fotografias foram tiradas: sem isso, o Android mostra-lhe uma cópia sem a localização, e guardar apagá-la-ia.</string>
+    <string name="metadata_needs_permission">Para alterar a data ou a localização de uma fotografia, o Echoes Gallery precisa de poder ler onde as fotografias foram tiradas: sem isso, o Android mostra-lhe uma cópia sem a localização, e guardar apagá-la-ia.</string>
     <string name="metadata_nothing_to_revert">Não há nada para restaurar.</string>
     <string name="metadata_interrupted">Uma alteração anterior a esta fotografia não chegou ao fim. O original é mantido: restaura-o antes de alterares mais alguma coisa.</string>
     <string name="metadata_failed">A alteração não funcionou. A fotografia foi reposta exatamente como estava.</string>
@@ -591,7 +591,7 @@
 
     <!-- Backup to your own server -->
     <string name="backup_title">Cópia de segurança para o teu próprio servidor</string>
-    <string name="backup_intro">Copia as tuas fotografias e vídeos para um servidor que geres tu, através de uma ligação cifrada. Nada sai deste telemóvel até ativares a cópia de segurança, vai apenas para o servidor indicado abaixo, e o eikon nunca apaga nem altera nada nele. A palavra-passe ou a chave é guardada cifrada, no Keystore do Android.</string>
+    <string name="backup_intro">Copia as tuas fotografias e vídeos para um servidor que geres tu, através de uma ligação cifrada. Nada sai deste telemóvel até ativares a cópia de segurança, vai apenas para o servidor indicado abaixo, e o Echoes Gallery nunca apaga nem altera nada nele. A palavra-passe ou a chave é guardada cifrada, no Keystore do Android.</string>
     <string name="backup_kind_immich">Immich (também o que o Umbrel instala)</string>
     <string name="backup_kind_nextcloud">Nextcloud, ou qualquer servidor WebDAV</string>
     <string name="backup_address">Endereço do servidor (https://…)</string>
@@ -648,34 +648,34 @@
     <string name="backup_retry_refused">Tentar de novo as recusadas</string>
 
     <!-- Network consent -->
-    <string name="network_allow">Permitir que o eikon use a internet</string>
-    <string name="network_allow_note">Desativado até o ativares. O eikon só usa a rede para copiar as tuas fotografias para o servidor abaixo, e só depois de configurares um e ativares a cópia de segurança. Com isto desativado, nada se pode ligar a lado nenhum.</string>
-    <string name="settings_privacy_network">O eikon só pode ligar-se à internet para uma coisa: a cópia de segurança opcional das tuas fotografias para um servidor que geres tu. Está desativada até a permitires (Definições, Cópia de segurança) e configurares o servidor. Sem análises de utilização, sem publicidade, sem contas, sem serviços da Google e sem uma nuvem nossa: não existe nenhuma.</string>
+    <string name="network_allow">Permitir que o Echoes Gallery use a internet</string>
+    <string name="network_allow_note">Desativado até o ativares. O Echoes Gallery só usa a rede para copiar as tuas fotografias para o servidor abaixo, e só depois de configurares um e ativares a cópia de segurança. Com isto desativado, nada se pode ligar a lado nenhum.</string>
+    <string name="settings_privacy_network">O Echoes Gallery só pode ligar-se à internet para uma coisa: a cópia de segurança opcional das tuas fotografias para um servidor que geres tu. Está desativada até a permitires (Definições, Cópia de segurança) e configurares o servidor. Sem análises de utilização, sem publicidade, sem contas, sem serviços da Google e sem uma nuvem nossa: não existe nenhuma.</string>
 
     <!-- First-run screens -->
     <string name="onboarding_intro_title">As tuas fotografias, no teu telemóvel</string>
-    <string name="onboarding_intro_body">O eikon é uma galeria de fotografias e vídeos para Android. Mostra as imagens que o teu telemóvel já guarda, encontra-as por data, local, pessoas ou pelo que mostram, e edita-as sem nunca tocar nos originais.</string>
+    <string name="onboarding_intro_body">O Echoes Gallery é uma galeria de fotografias e vídeos para Android. Mostra as imagens que o teu telemóvel já guarda, encontra-as por data, local, pessoas ou pelo que mostram, e edita-as sem nunca tocar nos originais.</string>
     <string name="onboarding_point_local">Tudo fica neste dispositivo. Sem conta, sem análises de utilização, sem publicidade.</string>
     <string name="onboarding_point_independent">Não depende de nada fora do teu telemóvel: sem serviços da Google, sem nuvem, sem servidores de terceiros.</string>
     <string name="onboarding_point_yours">Se quiseres uma cópia de segurança, vai apenas para um servidor que geres tu, e só se a configurares.</string>
     <string name="onboarding_next">Seguinte</string>
     <string name="onboarding_start">Começar</string>
     <string name="onboarding_page">Página %1$d de %2$d</string>
-    <string name="onboarding_permissions_title">O que o eikon pede, e porquê</string>
+    <string name="onboarding_permissions_title">O que o Echoes Gallery pede, e porquê</string>
     <string name="onboarding_permissions_intro">Só a primeira é necessária. Podes alterar qualquer uma delas mais tarde, nas Definições ou nas definições do teu telemóvel.</string>
     <string name="onboarding_perm_media_title">Fotografias e vídeos</string>
-    <string name="onboarding_perm_media_body">Para que o eikon possa mostrar a tua biblioteca. Lê os ficheiros onde o Android já os guarda e não os copia para lado nenhum. Se preferires, podes permitir apenas algumas fotografias.</string>
+    <string name="onboarding_perm_media_body">Para que o Echoes Gallery possa mostrar a tua biblioteca. Lê os ficheiros onde o Android já os guarda e não os copia para lado nenhum. Se preferires, podes permitir apenas algumas fotografias.</string>
     <string name="onboarding_perm_location_title">Localização das fotografias (opcional)</string>
-    <string name="onboarding_perm_location_body">O Android oculta às aplicações onde uma fotografia foi tirada, a menos que o permitas. O eikon usa-o para mostrar o local de uma fotografia num mapa offline e para pesquisar por local. Os locais são determinados no telemóvel: nenhuma posição é alguma vez enviada para lado nenhum.</string>
+    <string name="onboarding_perm_location_body">O Android oculta às aplicações onde uma fotografia foi tirada, a menos que o permitas. O Echoes Gallery usa-o para mostrar o local de uma fotografia num mapa offline e para pesquisar por local. Os locais são determinados no telemóvel: nenhuma posição é alguma vez enviada para lado nenhum.</string>
     <string name="onboarding_perm_network_title">Internet (opcional)</string>
-    <string name="onboarding_perm_network_body">Usada para uma só coisa: copiar as tuas fotografias para um servidor que geres tu (Immich, Nextcloud), se alguma vez o configurares. Caso contrário, o eikon nunca se liga a nada. Está desativada até a ativares aqui, e podes desativá-la de novo a qualquer momento nas Definições.</string>
+    <string name="onboarding_perm_network_body">Usada para uma só coisa: copiar as tuas fotografias para um servidor que geres tu (Immich, Nextcloud), se alguma vez o configurares. Caso contrário, o Echoes Gallery nunca se liga a nada. Está desativada até a ativares aqui, e podes desativá-la de novo a qualquer momento nas Definições.</string>
     <string name="onboarding_allow">Permitir</string>
     <string name="onboarding_allowed">Permitido</string>
     <string name="onboarding_promise">Nada aqui depende de nada fora do teu telemóvel: sem serviços da Google, sem contas, sem análises de utilização. As tuas fotografias ficam neste dispositivo ou, se assim escolheres, vão para o teu próprio servidor.</string>
 
     <!-- Support -->
     <string name="support_title">Apoio</string>
-    <string name="support_body">O eikon é gratuito, não tem publicidade e não te rastreia. Se gostares, podes enviar alguns sats através da rede Lightning.</string>
+    <string name="support_body">O Echoes Gallery é gratuito, não tem publicidade e não te rastreia. Se gostares, podes enviar alguns sats através da rede Lightning.</string>
     <string name="support_button">Doar com Lightning</string>
     <string name="support_copied">Nenhuma carteira Lightning encontrada — endereço copiado: %1$s</string>
 

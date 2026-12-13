@@ -2,7 +2,7 @@
 
 ## Principles
 
-- **Files stay where Android keeps them.** eikon indexes MediaStore; it never copies or moves media.
+- **Files stay where Android keeps them.** Echoes Gallery indexes MediaStore; it never copies or moves media.
 - **The UI reads from a local index, not from MediaStore directly.** That is what makes cold start
   instant and lets later phases attach search data, hashes and embeddings to each item.
 - **Simple over abstract.** One Gradle module, MVVM with `StateFlow`, repositories, Hilt. Interfaces
@@ -55,7 +55,7 @@ Writes to media (trash, favorite) never go through the index first: they go thro
   gives images and videos a single id space. An item's URI is rebuilt from `(id, isVideo)`, so it is
   not stored.
 - MediaStore hides pending and trashed items by default, and under Android 14+ "selected photos"
-  access shows only the selected ones. The index therefore mirrors exactly what the OS lets eikon see.
+  access shows only the selected ones. The index therefore mirrors exactly what the OS lets Echoes Gallery see.
 - `_id` is treated as unique across the merged external volume. This matches the MediaProvider
   design but has not been verified on a device with an SD card; if it were wrong, items from two
   volumes could collide.
@@ -69,8 +69,8 @@ manifest is checked at build time by `verifyNetworkPermissionsRelease` (INTERNET
 
 ## First run, and opening from other apps
 
-`OnboardingScreen` (three pages: what eikon is, what each permission is for with Allow buttons, and the promise) is shown until `SettingsRepository.onboardingCompleted` is set, and asks nothing the user cannot refuse except access to photos, which the app needs. `MainActivity` also answers `VIEW` and the camera's review
-actions (`com.android.camera.action.REVIEW`, `android.provider.action.REVIEW`): a photo that is in the library opens in the library's own viewer at its place (`LibraryViewModel.positionOf`, the same ordering as the grid), one that is not is shown on its own with a button to open it in the library (`ExternalImage.kt`, `OpenRequests`). An app cannot be made to look like the "official" one to the camera; eikon only answers what any gallery may answer.
+`OnboardingScreen` (three pages: what Echoes Gallery is, what each permission is for with Allow buttons, and the promise) is shown until `SettingsRepository.onboardingCompleted` is set, and asks nothing the user cannot refuse except access to photos, which the app needs. `MainActivity` also answers `VIEW` and the camera's review
+actions (`com.android.camera.action.REVIEW`, `android.provider.action.REVIEW`): a photo that is in the library opens in the library's own viewer at its place (`LibraryViewModel.positionOf`, the same ordering as the grid), one that is not is shown on its own with a button to open it in the library (`ExternalImage.kt`, `OpenRequests`). An app cannot be made to look like the "official" one to the camera; Echoes Gallery only answers what any gallery may answer.
 
 ## The database is encrypted
 
@@ -114,14 +114,14 @@ served straight from the index.
 | `album_item` (`albumId`, `mediaId`, `addedAt`) | membership; cascades on album delete; **no foreign key to `media`** so a re-sync can never destroy an album |
 | `hidden_media` (`mediaId`, `hiddenAt`) | items hidden from everything except the Hidden section |
 | `media_caption` (FTS4, `rowid` = media id; `caption`) | the captions the user wrote, searchable, never written into a file |
-| `metadata_original` (`mediaId`, `field`, `value`, `savedAt`) | what a photo's file said about its date or location before eikon first changed it, so the change can be undone |
+| `metadata_original` (`mediaId`, `field`, `value`, `savedAt`) | what a photo's file said about its date or location before Echoes Gallery first changed it, so the change can be undone |
 
 **Backup** (`backup_item`: `mediaId`, `status`, `attempts`, `modifiedAt`, `sizeBytes`, `checksum`, `updatedAt`): what was sent to the server of the backup, per photo. Cleared when the server changes or photo access is revoked. Used only by the backup.
 
 **Edits** (`edit_recipe`: `mediaId`, `recipe` text, `updatedAt`, `baseModifiedAt`): one recipe per edited photo. User data, kept when the media cache is cleared, because it cannot be rebuilt. The photo's file is never changed;
 see [EDITING.md](EDITING.md).
 
-**What the user told eikon** about collections, kept when the media cache is cleared: `duplicate_dismissed` (`key`, `dismissedAt`: groups the user said are
+**What the user told Echoes Gallery** about collections, kept when the media cache is cleared: `duplicate_dismissed` (`key`, `dismissedAt`: groups the user said are
 not copies) and `memory_preference` (`key`, `value`, `createdAt`: memories hidden, kinds to show fewer of, people to show less of, dates to leave out).
 
 **Derived data** about photos, produced by the background analysis and cleared with the media cache:
@@ -247,7 +247,7 @@ with a `ContentObserver` only while the UI is visible: nothing runs in the backg
 
 `READ_MEDIA_IMAGES`, `READ_MEDIA_VIDEO`, `READ_MEDIA_VISUAL_USER_SELECTED` (Android 13+ / 14+),
 `READ_EXTERNAL_STORAGE` up to Android 12L, and `ACCESS_MEDIA_LOCATION` requested only from the info
-panel. No broad storage permission. Modifying media that eikon does not own always goes through the
+panel. No broad storage permission. Modifying media that Echoes Gallery does not own always goes through the
 system dialog. `MANAGE_MEDIA` (silent edits after a one-time user grant) is a possible later option.
 
 ## Known limitations

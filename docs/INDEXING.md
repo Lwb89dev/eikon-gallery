@@ -1,6 +1,6 @@
 # Indexing
 
-Two things keep eikon's library data current, and they are deliberately separate.
+Two things keep Echoes Gallery's library data current, and they are deliberately separate.
 
 ## 1. Library sync (foreground, cheap)
 

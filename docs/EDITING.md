@@ -1,6 +1,6 @@
 # Editing
 
-eikon edits photos **without changing them**. An edit is a short piece of text, a *recipe*, that says what was changed and by how much. The photo's file is
+Echoes Gallery edits photos **without changing them**. An edit is a short piece of text, a *recipe*, that says what was changed and by how much. The photo's file is
 never opened for writing. The recipe is drawn over the original whenever the photo is shown, and deleting it is the whole of "Revert to original".
 
 ## The guarantee
@@ -17,10 +17,10 @@ never opened for writing. The recipe is drawn over the original whenever the pho
 | --- | --- |
 | Rewrite the file | Destroys the original; on Android 11+ needs a system write request per photo; every re-save recompresses. The opposite of what this app promises. |
 | A sidecar file (XMP) next to the photo | Litters the user's folders, needs write access to them (scoped storage allows it only through a per-file system dialog), and no other gallery would honour it anyway. |
-| A recipe in eikon's own database (**chosen**) | Tiny (a few hundred bytes), instant to change or revert, no write access needed, and the same recipe can be copied to other photos. |
+| A recipe in Echoes Gallery's own database (**chosen**) | Tiny (a few hundred bytes), instant to change or revert, no write access needed, and the same recipe can be copied to other photos. |
 
-The price is honest and stated in the app's documentation, not hidden: **other apps see the original**, because only eikon knows the recipe; and the recipes live in eikon's
-database, which is excluded from Android backups, so clearing the app's data or uninstalling it loses them. **Save a copy** is how an edit leaves eikon.
+The price is honest and stated in the app's documentation, not hidden: **other apps see the original**, because only Echoes Gallery knows the recipe; and the recipes live in Echoes Gallery's
+database, which is excluded from Android backups, so clearing the app's data or uninstalling it loses them. **Save a copy** is how an edit leaves Echoes Gallery.
 
 ## The recipe
 
@@ -70,7 +70,7 @@ The renderer (`EditRenderer`, `ColorPipeline`, `DetailPasses`, `GeometryMap`) is
 | Option | Why not |
 | --- | --- |
 | `ColorMatrix` / `ColorFilter` | A 4x5 matrix cannot express highlights and shadows, vibrance, sharpening, the vignette or perspective, and would work on gamma-encoded values. |
-| `RenderEffect` / AGSL shaders | Need Android 13 (API 33); eikon supports Android 11. |
+| `RenderEffect` / AGSL shaders | Need Android 13 (API 33); Echoes Gallery supports Android 11. |
 | OpenGL / Vulkan | Needs a GL pipeline, driver-dependent behaviour and a device to test anything; results could differ from phone to phone. |
 | **Pure Kotlin (chosen)** | The **same code** draws the editor's preview, the thumbnails, the viewer and the exported file, and it runs in JVM unit tests, so what a recipe *means* is tested (against hand-computed values and properties) instead of hoped for. |
 
@@ -95,19 +95,19 @@ The only way an edit becomes a file. `EditExporter` decodes the photo once (as s
 straight into a bitmap, and writes a **new** JPEG (quality 95) into the original's folder if that is `DCIM/` or `Pictures/` (otherwise `Pictures/eikon/`), named like the
 original with `_edit` added. It is created as *pending* and only becomes visible once complete; if anything fails it is deleted, and no partial file is left.
 
-The copy keeps the original's date, camera, lens and exposure details so it sits at the right place in the timeline. **Location is copied only if eikon holds the "read photo
+The copy keeps the original's date, camera, lens and exposure details so it sits at the right place in the timeline. **Location is copied only if Echoes Gallery holds the "read photo
 locations" permission**, because otherwise Android hides it; the confirmation says if the details could not be copied. Orientation is reset (the pixels are already upright).
 
 ## Sharing an edited photo
 
-**Share** hands over what you see. For a photo with an edit, eikon draws the edit at full size into a temporary JPEG in its own cache folder (`cache/shared/`, one folder per share) and shares that through a `FileProvider`
+**Share** hands over what you see. For a photo with an edit, Echoes Gallery draws the edit at full size into a temporary JPEG in its own cache folder (`cache/shared/`, one folder per share) and shares that through a `FileProvider`
 that is not exported and grants only that file to the app you choose. The picture carries **no metadata** (no location, no camera details). Photos without an edit, and videos, are shared as the files they are. Temporary
 pictures older than a day are removed the next time something edited is shared. A thin bar moves across the top of the screen while the pictures are being drawn; if that fails the share does not happen and says so, and
 it never falls back to sending the unedited file.
 
 ## Copy edits, Paste edits
 
-- **Copy edits** (editor menu) puts the photo's *look* (adjustments and filter) on eikon's clipboard: a few lines of text kept across restarts.
+- **Copy edits** (editor menu) puts the photo's *look* (adjustments and filter) on Echoes Gallery's clipboard: a few lines of text kept across restarts.
 - **Paste edits** (editor menu) gives the open photo that look. **Paste edits** in the grid's selection menu gives it to every selected photo at once, and reports how many. Both keep each photo's
   **own crop, turns and straightening**, which belong to one picture and would cut or tilt another.
 - **Remove edits** in the selection menu reverts the selected photos that have an edit.
@@ -149,7 +149,7 @@ slider (debounced 200 ms) is smooth enough, and how long `Transformer` takes to 
 - **No history**: one recipe per photo. Revert and "discard changes" are all there is; there is no undo stack inside a session.
 - **Perspective** is two sliders (vertical and horizontal), not four draggable corners, and (see "Video editing") only a photo has it.
 - **Not offered**: local adjustments and masks, curves, per-colour adjustments, noise reduction, red-eye or retouching, text and drawing.
-- **The file can change under a recipe.** The file's modification time is stored with the recipe, but nothing uses it yet: if another app edits the file afterwards, eikon still draws its
+- **The file can change under a recipe.** The file's modification time is stored with the recipe, but nothing uses it yet: if another app edits the file afterwards, Echoes Gallery still draws its
   recipe over the result.
 - **Deleted photos**: the recipe of a photo deleted for good stays in the database as a few bytes of text. Media ids are never reused, so it can never apply to another photo.
 - **Memory**: a 24-megapixel copy needs about 100 MB for the decoded photo and as much for the result at once. On a phone short of memory, "Save a copy" can fail; it says so and
@@ -158,21 +158,21 @@ slider (debounced 200 ms) is smooth enough, and how long `Transformer` takes to 
   whose expected values are computed by hand or checked as properties. The screens, the gestures of the crop overlay, the look of every tool on real photos, the speed on a phone and the
   saved copy's metadata have **not** been checked; `EditOnDeviceTest` covers the Android bitmap glue and is written but not run.
 
-## The one place eikon writes to a photo: its date and its location
+## The one place Echoes Gallery writes to a photo: its date and its location
 
-From the info panel a photo's **date taken** and **location** can be changed. This changes what the file says about itself (its EXIF tags), not its picture. It is the only thing in eikon that writes to a file of yours, and it is built so that it cannot cost you the photo:
+From the info panel a photo's **date taken** and **location** can be changed. This changes what the file says about itself (its EXIF tags), not its picture. It is the only thing in Echoes Gallery that writes to a file of yours, and it is built so that it cannot cost you the photo:
 
 1. **Only JPEG, PNG and WebP** (the formats Android's EXIF library can write). HEIC, GIF and videos show their date and location but cannot be changed.
 2. **The system asks first** (`MediaStore.createWriteRequest`), for that one photo. Nothing is written before the answer.
-3. **The location permission is required.** Without `ACCESS_MEDIA_LOCATION` Android shows eikon a copy of the file with the location taken out; writing that back would destroy the location, so eikon refuses to work without it.
-4. eikon copies the **original bytes** (asked for unredacted) to a safety copy in its private storage, makes a working copy, and changes the tags **there**, after writing down in its database what the file said before (only the first time, so the true original is never lost).
+3. **The location permission is required.** Without `ACCESS_MEDIA_LOCATION` Android shows Echoes Gallery a copy of the file with the location taken out; writing that back would destroy the location, so Echoes Gallery refuses to work without it.
+4. Echoes Gallery copies the **original bytes** (asked for unredacted) to a safety copy in its private storage, makes a working copy, and changes the tags **there**, after writing down in its database what the file said before (only the first time, so the true original is never lost).
 5. Only then does it write the working copy over the photo, and **reads the photo back and compares it, byte for byte (SHA-256), with what it wrote**.
 6. If anything fails, or the app is stopped by the system while it works, the safety copy is written back over the photo. If even that cannot be done (the app was killed), the safety copy stays, the info panel says so and offers to restore it, and no new change is accepted for that photo until it is.
 7. "Undo" (revert date, revert location) writes the recorded original tags back the same way.
 
 The photo's date in the library is updated at once (MediaStore is told the new date taken), and the places analysis of that photo is redone from the new file.
 
-A **caption** is different: it is text in eikon's own database (searchable), never written into a file.
+A **caption** is different: it is text in Echoes Gallery's own database (searchable), never written into a file.
 
 What has been checked: the arithmetic (coordinate parsing, tag formatting and snapshot round-trip, the writer's order of steps and every failure path against a stand-in) on the JVM, and `MetadataFileEditorTest` on real EXIF files on a device (written, **not run**). Not checked: the system's write dialog, MediaStore's reaction to a rewritten file, on any real phone.
 

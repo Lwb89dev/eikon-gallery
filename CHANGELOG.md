@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.4.0 — 2026-12-13
+
+- **Rebranded to Echoes Gallery** (formerly **eikon**), joining the **Echoes Suite** alongside **Echoes Notes**, **Echoes Calendar**, and **Echoes Tasks**.
+- **App drawer label**: Appears cleanly as **Gallery** in the Android app drawer while displaying **Echoes Gallery** in-app across all 27 supported languages.
+- **New Echoes Gallery icon**: Updated adaptive launcher icon, splash palette, and onboarding artwork combining the Echoes pearlescent layered squircle style with the photo gallery landscape motif.
+- **Upgrade & data compatibility**: Kept `app.eikon.gallery` application ID, signing key, encrypted Room database, Android Keystore aliases, edit recipe format, and backup folder defaults untouched so existing installations upgrade seamlessly without data loss.
+
 ## 1.3.1 — 2026-11-28
 
 - Fixed a dark outline around the eikon icon in the Android app drawer. The adaptive icon now uses an opaque background that follows the launcher's icon shape.

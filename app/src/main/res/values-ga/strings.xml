@@ -14,7 +14,7 @@
 
     <!-- Permissions -->
     <string name="permission_title">Fanann do ghrianghraif ar do ghléas</string>
-    <string name="permission_body">Teastaíonn rochtain ó eikon ar do ghrianghraif agus ar do fhíseáin chun iad a thaispeáint. Fanann siad ar do ghléas: ní uaslódáiltear tada mura socraíonn tú cúltaca chuig do fhreastalaí féin.</string>
+    <string name="permission_body">Teastaíonn rochtain ó Echoes Gallery ar do ghrianghraif agus ar do fhíseáin chun iad a thaispeáint. Fanann siad ar do ghléas: ní uaslódáiltear tada mura socraíonn tú cúltaca chuig do fhreastalaí féin.</string>
     <string name="permission_grant">Ceadaigh rochtain</string>
     <string name="permission_denied">Diúltaíodh an rochtain. Is féidir leat í a cheadú i socruithe an chórais.</string>
     <string name="permission_open_settings">Oscail na socruithe</string>
@@ -129,11 +129,11 @@
     <string name="theme_light">Éadrom</string>
     <string name="theme_dark">Dorcha</string>
     <string name="settings_privacy">Príobháideacht</string>
-    <string name="settings_privacy_body">Oibríonn eikon ar do ghléas. Níl cuntas ná anailísíocht úsáide ann, agus fágtar a shonraí lasmuigh de chúltacaí Android.\n\nNíl do ghrianghraif cóipeáilte riamh: coinníonn eikon innéacs áitiúil le sonraí na gcomhad (ainm, dáta, méid, fillteán) ionas go n-osclaíonn an leabharlann láithreach. Nuair a scriosann tú an aip, scriostar an t-innéacs freisin.</string>
+    <string name="settings_privacy_body">Oibríonn Echoes Gallery ar do ghléas. Níl cuntas ná anailísíocht úsáide ann, agus fágtar a shonraí lasmuigh de chúltacaí Android.\n\nNíl do ghrianghraif cóipeáilte riamh: coinníonn Echoes Gallery innéacs áitiúil le sonraí na gcomhad (ainm, dáta, méid, fillteán) ionas go n-osclaíonn an leabharlann láithreach. Nuair a scriosann tú an aip, scriostar an t-innéacs freisin.</string>
     <string name="settings_storage_encrypted">Tá bunachar sonraí na leabharlainne (an t-innéacs, albaim, eagarthóireacht, fotheidil agus an méid a fuair an anailís) criptithe ar an bhfón seo le AES-256. Coinníonn Android Keystore a eochair.</string>
-    <string name="settings_storage_not_encrypted">Níorbh fhéidir bunachar sonraí na leabharlainne a chriptiú (%1$s), mar sin tá sé stóráilte gan chriptiú i gcónaí. Déanann eikon iarracht arís gach uair a thosaíonn sé.</string>
+    <string name="settings_storage_not_encrypted">Níorbh fhéidir bunachar sonraí na leabharlainne a chriptiú (%1$s), mar sin tá sé stóráilte gan chriptiú i gcónaí. Déanann Echoes Gallery iarracht arís gach uair a thosaíonn sé.</string>
     <string name="settings_storage_reset_title">Cuireadh tús úr le bunachar sonraí na leabharlainne</string>
-    <string name="settings_storage_reset">Cailleadh an eochair a chosain bunachar sonraí na leabharlainne, agus b’éigean d’eikon ceann nua a chruthú. Tá na halbaim, an eagarthóireacht, na fotheidil agus na hainmneacha a chuir tú leis imithe. Níor baineadh le do ghrianghraif, agus rithfidh an anailís arís.</string>
+    <string name="settings_storage_reset">Cailleadh an eochair a chosain bunachar sonraí na leabharlainne, agus b’éigean d’Echoes Gallery ceann nua a chruthú. Tá na halbaim, an eagarthóireacht, na fotheidil agus na hainmneacha a chuir tú leis imithe. Níor baineadh le do ghrianghraif, agus rithfidh an anailís arís.</string>
     <string name="settings_storage_reset_ok">Tuigim</string>
     <string name="settings_about">Maidir leis</string>
     <string name="settings_licenses">Ceadúnais foinse oscailte</string>
@@ -266,7 +266,7 @@
     <string name="setting_lock_hidden">Iarr fíordheimhniú do “Folaithe”</string>
     <string name="setting_lock_trash">Iarr fíordheimhniú do “Scriosta le déanaí”</string>
     <string name="setting_show_hidden">Taispeáin “Folaithe” sna Bailiúcháin</string>
-    <string name="setting_secure_screens">Folaigh eikon in aipeanna le déanaí agus bac seatanna scáileáin</string>
+    <string name="setting_secure_screens">Folaigh Echoes Gallery in aipeanna le déanaí agus bac seatanna scáileáin</string>
     <string name="settings_security_body">Fágtar míreanna folaithe lasmuigh den leabharlann, de na bailiúcháin agus den chuardach, agus iarrtar do mhéarloirg, d’aghaidh nó glas an scáileáin chun “Folaithe” a oscailt. Níl na comhaid féin criptithe agus fanann siad i ngnáthstóras d’fhóin, áit a bhfuil aipeanna eile a bhfuil rochtain acu ar ghrianghraif in ann iad a fheiceáil fós.</string>
 
     <!-- Search -->
@@ -296,7 +296,7 @@
     <string name="setting_analyze_places">Aimsigh grianghraif de réir áite</string>
     <string name="setting_analyze_semantic">Aimsigh grianghraif de réir an méid a thaispeánann siad</string>
     <string name="setting_analyze_people">Aimsigh daoine i ngrianghraif</string>
-    <string name="setting_analyze_people_note">Aimsítear agus déantar comparáid idir aghaidheanna ar an bhfón seo amháin. Ní fhágann aon rud faoi aghaidh é riamh, agus ní dhéanann eikon iarracht riamh aon duine a aithint: ní dhéanann sé ach aghaidheanna atá cosúil lena chéile a ghrúpáil, agus tusa a ainmníonn na grúpaí.</string>
+    <string name="setting_analyze_people_note">Aimsítear agus déantar comparáid idir aghaidheanna ar an bhfón seo amháin. Ní fhágann aon rud faoi aghaidh é riamh, agus ní dhéanann Echoes Gallery iarracht riamh aon duine a aithint: ní dhéanann sé ach aghaidheanna atá cosúil lena chéile a ghrúpáil, agus tusa a ainmníonn na grúpaí.</string>
     <string name="setting_analyze_duplicates">Aimsigh grianghraif dúbailte</string>
     <string name="setting_analyze_text">Aimsigh téacs i ngrianghraif</string>
     <string name="analysis_location_permission">Folaíonn Android ó aipeanna cá ndearnadh na grianghraif go dtí go gceadaíonn tú é.</string>
@@ -328,7 +328,7 @@
     <string name="person_remove_from_people">Ní aghaidh é</string>
     <string name="people_show_hidden">Taispeáin daoine folaithe (%1$d)</string>
     <string name="people_hide_hidden">Folaigh daoine folaithe</string>
-    <string name="people_empty_off">Tá Daoine múchta. Cuir “Aimsigh daoine i ngrianghraif” ar siúl in Socruithe, Anailís, agus grúpálfaidh eikon na haghaidheanna a aimsíonn sé. Fanann gach rud ar an bhfón seo.</string>
+    <string name="people_empty_off">Tá Daoine múchta. Cuir “Aimsigh daoine i ngrianghraif” ar siúl in Socruithe, Anailís, agus grúpálfaidh Echoes Gallery na haghaidheanna a aimsíonn sé. Fanann gach rud ar an bhfón seo.</string>
     <string name="people_empty_working">Níor aimsíodh aon aghaidh fós (%1$d %% de do ghrianghraif anailísithe). Ritheann an anailís sa chúlra le linn luchtaithe.</string>
     <string name="people_empty_done">Níor aimsíodh aon aghaidh i do ghrianghraif.</string>
     <string name="people_go_settings">Oscail na socruithe</string>
@@ -373,9 +373,9 @@
     <string name="collection_places">Áiteanna</string>
     <string name="places_map_note">Imlínte tíortha agus ainmneacha cathracha móra amháin: ní íoslódáiltear aon íomhánna léarscáile agus ní fhágann aon suíomh an fón riamh. Tarraing le dhá mhéar nó tapáil faoi dhó chun súmáil, tapáil marcóir chun a ghrianghraif a fheiceáil.</string>
     <string name="places_map_description">Léarscáil de na háiteanna inar tógadh do ghrianghraif, le marcóirí do ghrúpaí grianghraf</string>
-    <string name="places_empty_off">Tá Áiteanna múchta. Cuir “Aimsigh grianghraif de réir áite” ar siúl in Socruithe, Anailís, agus oibreoidh eikon amach as líne cá ndearnadh do ghrianghraif óna sonraí GPS.</string>
+    <string name="places_empty_off">Tá Áiteanna múchta. Cuir “Aimsigh grianghraif de réir áite” ar siúl in Socruithe, Anailís, agus oibreoidh Echoes Gallery amach as líne cá ndearnadh do ghrianghraif óna sonraí GPS.</string>
     <string name="places_empty_working">Níor aimsíodh aon áit fós (%1$d %% de do ghrianghraif anailísithe). Ritheann an anailís sa chúlra le linn luchtaithe.</string>
-    <string name="places_empty_done">Níl suíomh ag aon cheann de do ghrianghraif, nó b’fhéidir nach bhfuil cead ag eikon suímh grianghraf a léamh (Socruithe, Anailís).</string>
+    <string name="places_empty_done">Níl suíomh ag aon cheann de do ghrianghraif, nó b’fhéidir nach bhfuil cead ag Echoes Gallery suímh grianghraf a léamh (Socruithe, Anailís).</string>
     <string name="section_places">Áiteanna agus turais</string>
 
     <!-- Trips -->
@@ -391,7 +391,7 @@
         <item quantity="many">%d lá</item>
         <item quantity="other">%d lá</item>
     </plurals>
-    <string name="trips_empty">Níor aimsíodh aon turas. Is é turas ná sraith laethanta, le 10 ngrianghraf ar a laghad, a chaith tú 100 km ar a laghad ón áit ina dtógtar an chuid is mó de do ghrianghraif. Chuige sin, teastaíonn suímh na ngrianghraf ó eikon: cuir “Aimsigh grianghraif de réir áite” ar siúl in Socruithe, Anailís.</string>
+    <string name="trips_empty">Níor aimsíodh aon turas. Is é turas ná sraith laethanta, le 10 ngrianghraf ar a laghad, a chaith tú 100 km ar a laghad ón áit ina dtógtar an chuid is mó de do ghrianghraif. Chuige sin, teastaíonn suímh na ngrianghraf ó Echoes Gallery: cuir “Aimsigh grianghraif de réir áite” ar siúl in Socruithe, Anailís.</string>
 
     <!-- Duplicates and similar shots -->
     <string name="section_cleanup">Glanadh</string>
@@ -399,7 +399,7 @@
     <string name="collection_similar">Grianghraif chosúla</string>
     <string name="duplicates_title">Dúbláin</string>
     <string name="similar_title">Grianghraif chosúla</string>
-    <string name="duplicates_note">Ní dhéanann eikon ach iad a aimsiú. Ní bhaintear aon rud go dtí go ndeimhníonn tú i mbosca dialóige Android féin, agus téann grianghraif a bhaintear go “Scriosta le déanaí”, áit ar féidir leat iad a athchóiriú. I gcás cóipeanna de ghrianghraf a chuir tú le halbaim: cuirtear an chóip a choinníonn tú leis na halbaim sin.</string>
+    <string name="duplicates_note">Ní dhéanann Echoes Gallery ach iad a aimsiú. Ní bhaintear aon rud go dtí go ndeimhníonn tú i mbosca dialóige Android féin, agus téann grianghraif a bhaintear go “Scriosta le déanaí”, áit ar féidir leat iad a athchóiriú. I gcás cóipeanna de ghrianghraf a chuir tú le halbaim: cuirtear an chóip a choinníonn tú leis na halbaim sin.</string>
     <plurals name="duplicate_exact">
         <item quantity="one">%d chomhad comhionann</item>
         <item quantity="two">%d chomhad comhionann</item>
@@ -440,7 +440,7 @@
     <string name="duplicate_marked">Le bogadh</string>
     <string name="duplicate_dismiss">Ní dúbláin iad seo</string>
     <string name="similar_dismiss">Níl siad seo cosúil lena chéile</string>
-    <string name="duplicates_empty_off">Tá Dúbláin múchta. Cuir “Aimsigh grianghraif dúbailte” ar siúl in Socruithe, Anailís. Cruthaíonn eikon méarloirg de do ghrianghraif ar an bhfón seo amháin, gan samhail ar bith.</string>
+    <string name="duplicates_empty_off">Tá Dúbláin múchta. Cuir “Aimsigh grianghraif dúbailte” ar siúl in Socruithe, Anailís. Cruthaíonn Echoes Gallery méarloirg de do ghrianghraif ar an bhfón seo amháin, gan samhail ar bith.</string>
     <string name="similar_empty_off">Teastaíonn “Aimsigh grianghraif de réir an méid a thaispeánann siad” ó Grianghraif chosúla in Socruithe, Anailís: déanann sé comparáid idir an méid a thaispeánann gach grianghraf, do ghrianghraif a tógadh laistigh de dhá nóiméad óna chéile.</string>
     <string name="duplicates_empty_working">Níor aimsíodh aon rud fós (%1$d %% anailísithe). Ritheann an anailís sa chúlra le linn luchtaithe.</string>
     <string name="duplicates_empty_done">Níor aimsíodh aon dúbláin.</string>
@@ -469,7 +469,7 @@
     <string name="memory_replay">Seinn arís</string>
     <string name="memory_reset">Cealaigh mo roghanna</string>
     <string name="memory_done">Déanta. Is féidir leat do roghanna a chealú ó roghchlár na gCuimhní.</string>
-    <string name="memories_empty">Níl aon chuimhní ann fós. Cruthaíonn eikon iad ó dhátaí, turais, séasúir agus na daoine a d’ainmnigh tú: “Ar an lá seo”, “Bliain ó shin”, turais agus deireadh seachtainí ar shiúl, séasúr, duine éigin i mbliain. Teastaíonn Áiteanna ó thurais agus ó dheireadh seachtainí, teastaíonn Daoine ó dhaoine (Socruithe, Anailís). Ní fhágann aon rud an fón.</string>
+    <string name="memories_empty">Níl aon chuimhní ann fós. Cruthaíonn Echoes Gallery iad ó dhátaí, turais, séasúir agus na daoine a d’ainmnigh tú: “Ar an lá seo”, “Bliain ó shin”, turais agus deireadh seachtainí ar shiúl, séasúr, duine éigin i mbliain. Teastaíonn Áiteanna ó thurais agus ó dheireadh seachtainí, teastaíonn Daoine ó dhaoine (Socruithe, Anailís). Ní fhágann aon rud an fón.</string>
     <string name="memories_note">Cruthaithe ó dhátaí, áiteanna agus daoine ainmnithe le rialacha simplí; níl aon cheol ann, agus roghnaítear grianghraif de réir ceanán, méid agus aghaidheanna, ní de réir cé chomh maith agus a bhreathnaíonn siad.</string>
     <string name="memory_no_photos">Níl aon ghrianghraif fágtha ag an gcuimhne seo le taispeáint.</string>
 
@@ -575,7 +575,7 @@
     <string name="caption_edit">Cuir an fotheideal in eagar</string>
     <string name="caption_title">Fotheideal</string>
     <string name="caption_hint">Cúpla focal faoin ghrianghraf seo</string>
-    <string name="caption_note">Coinnítear in eikon amháin é; ní athraítear comhad an ghrianghraif. Aimsíonn an Cuardach é.</string>
+    <string name="caption_note">Coinnítear in Echoes Gallery amháin é; ní athraítear comhad an ghrianghraif. Aimsíonn an Cuardach é.</string>
     <string name="date_change">Athraigh an dáta agus an t-am</string>
     <string name="date_revert">Athchóirigh an bunáta</string>
     <string name="date_time_title">Am den lá</string>
@@ -591,7 +591,7 @@
     <string name="info_map_description">Léarscáil bheag a thaispeánann cá ndearnadh an grianghraf</string>
     <string name="metadata_done">Déanta. Deir an grianghraf seo anois; coinníodh an bunleagan ionas gur féidir leat é a athchóiriú.</string>
     <string name="metadata_not_writable">Ní féidir an cineál comhaid seo a athrú.</string>
-    <string name="metadata_needs_permission">Chun dáta nó suíomh grianghraif a athrú, caithfidh eikon a bheith in ann a léamh cá ndearnadh na grianghraif: gan é sin, taispeánann Android cóip dó gan an suíomh, agus scriosfadh an sábháil é.</string>
+    <string name="metadata_needs_permission">Chun dáta nó suíomh grianghraif a athrú, caithfidh Echoes Gallery a bheith in ann a léamh cá ndearnadh na grianghraif: gan é sin, taispeánann Android cóip dó gan an suíomh, agus scriosfadh an sábháil é.</string>
     <string name="metadata_nothing_to_revert">Níl aon rud le hathchóiriú.</string>
     <string name="metadata_interrupted">Níor críochnaíodh athrú roimhe seo ar an ngrianghraf seo. Coinníodh a bhunleagan: athchóirigh é sula n-athraíonn tú aon rud eile.</string>
     <string name="metadata_failed">Níor oibrigh an t-athrú. Cuireadh an grianghraf ar ais díreach mar a bhí sé.</string>
@@ -633,7 +633,7 @@
 
     <!-- Backup to your own server -->
     <string name="backup_title">Cúltaca chuig do fhreastalaí féin</string>
-    <string name="backup_intro">Cóipeálann sé do ghrianghraif agus do fhíseáin chuig freastalaí a reáchtálann tú féin, thar nasc criptithe. Ní fhágann aon rud an fón seo go dtí go gcuireann tú an cúltaca ar siúl, téann gach rud chuig an bhfreastalaí thíos amháin, agus ní scriosann ná ní athraíonn eikon aon rud air riamh. Coinnítear an focal faire nó an eochair criptithe in Android Keystore.</string>
+    <string name="backup_intro">Cóipeálann sé do ghrianghraif agus do fhíseáin chuig freastalaí a reáchtálann tú féin, thar nasc criptithe. Ní fhágann aon rud an fón seo go dtí go gcuireann tú an cúltaca ar siúl, téann gach rud chuig an bhfreastalaí thíos amháin, agus ní scriosann ná ní athraíonn Echoes Gallery aon rud air riamh. Coinnítear an focal faire nó an eochair criptithe in Android Keystore.</string>
     <string name="backup_kind_immich">Immich (an rud a shuiteálann Umbrel freisin)</string>
     <string name="backup_kind_nextcloud">Nextcloud, nó aon fhreastalaí WebDAV</string>
     <string name="backup_address">Seoladh an fhreastalaí (https://…)</string>
@@ -694,34 +694,34 @@
     <string name="backup_retry_refused">Bain triail eile as na cinn a diúltaíodh</string>
 
     <!-- Network consent -->
-    <string name="network_allow">Ceadaigh d’eikon an t-idirlíon a úsáid</string>
-    <string name="network_allow_note">Múchta go dtí go gcuireann tú ar siúl é. Ní úsáideann eikon an líonra ach chun do ghrianghraif a chóipeáil chuig an bhfreastalaí thíos, agus ach amháin tar éis duit ceann a shocrú agus an cúltaca a chur ar siúl. Nuair atá sé seo múchta, ní féidir le haon rud ceangal áit ar bith.</string>
-    <string name="settings_privacy_network">Ní féidir le eikon dul ar líne ach le haghaidh rud amháin: cúltaca roghnach de do ghrianghraif chuig freastalaí a reáchtálann tú féin. Tá sé múchta go dtí go gceadaíonn tú é (Socruithe, Cúltaca) agus go socraíonn tú an freastalaí. Gan anailísíocht úsáide, gan fógraí, gan cuntais, gan seirbhísí Google agus gan scamall dár gcuid féin: níl a leithéid ann.</string>
+    <string name="network_allow">Ceadaigh d’Echoes Gallery an t-idirlíon a úsáid</string>
+    <string name="network_allow_note">Múchta go dtí go gcuireann tú ar siúl é. Ní úsáideann Echoes Gallery an líonra ach chun do ghrianghraif a chóipeáil chuig an bhfreastalaí thíos, agus ach amháin tar éis duit ceann a shocrú agus an cúltaca a chur ar siúl. Nuair atá sé seo múchta, ní féidir le haon rud ceangal áit ar bith.</string>
+    <string name="settings_privacy_network">Ní féidir le Echoes Gallery dul ar líne ach le haghaidh rud amháin: cúltaca roghnach de do ghrianghraif chuig freastalaí a reáchtálann tú féin. Tá sé múchta go dtí go gceadaíonn tú é (Socruithe, Cúltaca) agus go socraíonn tú an freastalaí. Gan anailísíocht úsáide, gan fógraí, gan cuntais, gan seirbhísí Google agus gan scamall dár gcuid féin: níl a leithéid ann.</string>
 
     <!-- First-run screens -->
     <string name="onboarding_intro_title">Do ghrianghraif, ar d’fhón</string>
-    <string name="onboarding_intro_body">Is gailearaí grianghraf agus físeán é eikon d’Android. Taispeánann sé na híomhánna a choinníonn d’fhón cheana féin, aimsíonn sé iad de réir dáta, áite, daoine nó an méid a thaispeánann siad, agus cuireann sé in eagar iad gan teagmháil a dhéanamh leis na bunleaganacha riamh.</string>
+    <string name="onboarding_intro_body">Is gailearaí grianghraf agus físeán é Echoes Gallery d’Android. Taispeánann sé na híomhánna a choinníonn d’fhón cheana féin, aimsíonn sé iad de réir dáta, áite, daoine nó an méid a thaispeánann siad, agus cuireann sé in eagar iad gan teagmháil a dhéanamh leis na bunleaganacha riamh.</string>
     <string name="onboarding_point_local">Fanann gach rud ar an ngléas seo. Gan cuntas, gan anailísíocht úsáide, gan fógraí.</string>
     <string name="onboarding_point_independent">Ní bhíonn sé ag brath ar aon rud lasmuigh d’fhón: gan seirbhísí Google, gan scamall, gan freastalaithe tríú páirtí.</string>
     <string name="onboarding_point_yours">Más mian leat cúltaca, téann sé chuig freastalaí a reáchtálann tú féin amháin, agus mura socraíonn tú é ní théann.</string>
     <string name="onboarding_next">Ar aghaidh</string>
     <string name="onboarding_start">Tosaigh</string>
     <string name="onboarding_page">Leathanach %1$d as %2$d</string>
-    <string name="onboarding_permissions_title">Cad a iarrann eikon, agus cén fáth</string>
+    <string name="onboarding_permissions_title">Cad a iarrann Echoes Gallery, agus cén fáth</string>
     <string name="onboarding_permissions_intro">Ní theastaíonn ach an chéad cheann. Is féidir leat aon cheann acu a athrú níos déanaí, sna Socruithe nó i socruithe d’fhón.</string>
     <string name="onboarding_perm_media_title">Grianghraif agus físeáin</string>
-    <string name="onboarding_perm_media_body">Ionas gur féidir le eikon do leabharlann a thaispeáint. Léann sé na comhaid san áit a gcoinníonn Android iad cheana agus ní chóipeálann sé áit ar bith iad. Más fearr leat, is féidir leat roinnt grianghraf amháin a cheadú.</string>
+    <string name="onboarding_perm_media_body">Ionas gur féidir le Echoes Gallery do leabharlann a thaispeáint. Léann sé na comhaid san áit a gcoinníonn Android iad cheana agus ní chóipeálann sé áit ar bith iad. Más fearr leat, is féidir leat roinnt grianghraf amháin a cheadú.</string>
     <string name="onboarding_perm_location_title">Suímh grianghraf (roghnach)</string>
-    <string name="onboarding_perm_location_body">Folaíonn Android ó aipeanna cá ndearnadh grianghraf, mura gceadaíonn tú é. Úsáideann eikon é chun áit grianghraif a thaispeáint ar léarscáil as líne agus chun cuardach de réir áite. Oibrítear áiteanna amach ar an bhfón: ní sheoltar aon suíomh áit ar bith riamh.</string>
+    <string name="onboarding_perm_location_body">Folaíonn Android ó aipeanna cá ndearnadh grianghraf, mura gceadaíonn tú é. Úsáideann Echoes Gallery é chun áit grianghraif a thaispeáint ar léarscáil as líne agus chun cuardach de réir áite. Oibrítear áiteanna amach ar an bhfón: ní sheoltar aon suíomh áit ar bith riamh.</string>
     <string name="onboarding_perm_network_title">Idirlíon (roghnach)</string>
-    <string name="onboarding_perm_network_body">Úsáidtear é le haghaidh rud amháin: do ghrianghraif a chóipeáil chuig freastalaí a reáchtálann tú féin (Immich, Nextcloud), má shocraíonn tú riamh é. Seachas sin ní cheanglaíonn eikon le haon rud. Tá sé múchta go dtí go gcuireann tú ar siúl anseo é, agus is féidir leat é a mhúchadh arís am ar bith sna Socruithe.</string>
+    <string name="onboarding_perm_network_body">Úsáidtear é le haghaidh rud amháin: do ghrianghraif a chóipeáil chuig freastalaí a reáchtálann tú féin (Immich, Nextcloud), má shocraíonn tú riamh é. Seachas sin ní cheanglaíonn Echoes Gallery le haon rud. Tá sé múchta go dtí go gcuireann tú ar siúl anseo é, agus is féidir leat é a mhúchadh arís am ar bith sna Socruithe.</string>
     <string name="onboarding_allow">Ceadaigh</string>
     <string name="onboarding_allowed">Ceadaithe</string>
     <string name="onboarding_promise">Ní bhíonn aon rud anseo ag brath ar aon rud lasmuigh d’fhón: gan seirbhísí Google, gan cuntais, gan anailísíocht úsáide. Fanann do ghrianghraif ar an ngléas seo nó, má roghnaíonn tú é, téann siad chuig do fhreastalaí féin.</string>
 
     <!-- Support -->
     <string name="support_title">Tacaíocht</string>
-    <string name="support_body">Tá eikon saor in aisce, níl fógraí ann agus ní dhéanann sé do rianú. Má thaitníonn sé leat, is féidir leat cúpla sat a sheoladh tríd an líonra Lightning.</string>
+    <string name="support_body">Tá Echoes Gallery saor in aisce, níl fógraí ann agus ní dhéanann sé do rianú. Má thaitníonn sé leat, is féidir leat cúpla sat a sheoladh tríd an líonra Lightning.</string>
     <string name="support_button">Bronn tríd Lightning</string>
     <string name="support_copied">Níor aimsíodh aon sparán Lightning — cóipeáladh an seoladh: %1$s</string>
 

@@ -9,7 +9,7 @@ A sideloaded app is compiled lazily by Android's runtime, so the first sessions 
 had a 90th-percentile frame time of 14-19 ms until background compilation had finished, and 9 ms after. A *baseline profile* tells Android what to compile ahead of time, at install.
 
 - Compose, Paging, Room, Media3 and the other libraries already ship profiles; the build merges them (the release APK contains `assets/dexopt/baseline.prof`).
-- eikon's own code had none. `app/src/main/baseline-prof.txt` adds one, **written by hand**: it lists every class and method of `app.eikon.gallery` with wildcards, so all of the app's code is
+- Echoes Gallery's own code had none. `app/src/main/baseline-prof.txt` adds one, **written by hand**: it lists every class and method of `app.eikon.gallery` with wildcards, so all of the app's code is
   compiled at install (the grid, the viewer, the editor's renderer and the analysis steps all have hot loops). The build expands the wildcards against the classes that really exist and R8 rewrites
   them to the shrunk names.
 - Checked at build level: the compiled profile went from 11,042 to 14,299 entries (the app's classes and methods) and the profile in the APK from 11,388 to 12,739 bytes.
@@ -97,7 +97,7 @@ If a flight cannot be made (the cell is not on screen, the photo is not loaded y
 Over 90% of it is the three ONNX models (CLIP's two halves and the face recogniser, together about 260 MB) and the ONNX Runtime native library (28 MB), and both are already about as small as they get without a real
 quality or performance cost:
 
-- The models are **int8 quantised** already (see [ML.md](ML.md)); a further cut (the Multilingual CLIP text model's own vocabulary is far larger than the English/Italian words eikon's search
+- The models are **int8 quantised** already (see [ML.md](ML.md)); a further cut (the Multilingual CLIP text model's own vocabulary is far larger than the English/Italian words Echoes Gallery's search
   lexicon actually uses, an estimated 38 MB of it) needs re-exporting the model with a re-indexed embedding table, which needs the original training tooling and a fresh check against
   `ClipModelsTest`'s reference vectors — not something to do without being able to verify the result.
 - The models and `libonnxruntime.so` are stored **uncompressed** (`noCompress += "onnx"`, `extractNativeLibs="false"`) and read by memory-mapping the APK directly (`AssetModelStore`, `libonnxruntime.so`
@@ -106,7 +106,7 @@ quality or performance cost:
   `libonnxruntime.so` by about 63%, which is exactly the download saving traded for that cost; the `.so` is stored uncompressed for the same reason.
 - Every step above (int8, single ABI, `-keep` scoped to only what the native libraries call by name, `shrinkResources`) is already in the build. What is left, found by listing the APK's contents by
   size: about 90 KB of duplicate AndroidX `LICENSE.txt` files (one per module, same text; excluded, since NOTICE.md already credits them) and 130 KB of OkHttp's public-suffix list, unused because
-  eikon's own HTTP code never calls `HttpUrl.topPrivateDomain()` or uses a public-suffix-based cookie policy (left in place: removing an *asset*, as opposed to a packaged Java resource, needs a
+  Echoes Gallery's own HTTP code never calls `HttpUrl.topPrivateDomain()` or uses a public-suffix-based cookie policy (left in place: removing an *asset*, as opposed to a packaged Java resource, needs a
   global `ignoreAssetsPattern` this project has not verified is safe to set without also silently changing what other, unrelated assets get ignored).
 - Two ways to genuinely shrink the models exist and were not done here, because both are product decisions, not tuning: a **smaller or distilled model** (a real drop in search/face quality), or
   **fetching a model over the network the first time its analysis step is turned on**, instead of bundling it, which would need its own consent (analysis is opt-in already, but the models

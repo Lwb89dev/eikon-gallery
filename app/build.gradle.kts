@@ -125,8 +125,8 @@ val bundleNotice = tasks.register<BundleNoticeTask>("bundleNotice") {
     outputDir.set(layout.buildDirectory.dir("generated/notice"))
 }
 
-// Release signing material lives outside the repository. Keep both the keystore and its
-// properties file in ../eikon-gallery-release-keystore so they cannot be committed by accident.
+// Release signing material lives outside the repository. The properties file stays in
+// ../eikon-gallery-release-keystore. storeFile inside it points at the keystore.
 val releaseKeystorePropertiesFile = rootProject.file("../eikon-gallery-release-keystore/keystore.properties")
 check(releaseKeystorePropertiesFile.isFile) {
     "Missing release signing properties: ${releaseKeystorePropertiesFile.absolutePath}"
@@ -145,9 +145,9 @@ android {
         applicationId = "app.eikon.gallery"
         minSdk = 30
         targetSdk = 36
-        // 1.2.1 is 10201 (major * 10000 + minor * 100 + patch), so later releases always sort higher.
-        versionCode = 10301
-        versionName = "1.3.1"
+        // 1.4.0 is 10400 (major * 10000 + minor * 100 + patch), so later releases always sort higher.
+        versionCode = 10400
+        versionName = "1.4.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

@@ -14,7 +14,7 @@
 
     <!-- Permissions -->
     <string name="permission_title">Twoje zdjęcia zostają na urządzeniu</string>
-    <string name="permission_body">eikon potrzebuje dostępu do Twoich zdjęć i filmów, aby je wyświetlać. Zostają one na urządzeniu: nic nie jest przesyłane, chyba że skonfigurujesz kopię zapasową na własnym serwerze.</string>
+    <string name="permission_body">Echoes Gallery potrzebuje dostępu do Twoich zdjęć i filmów, aby je wyświetlać. Zostają one na urządzeniu: nic nie jest przesyłane, chyba że skonfigurujesz kopię zapasową na własnym serwerze.</string>
     <string name="permission_grant">Zezwól na dostęp</string>
     <string name="permission_denied">Odmówiono dostępu. Możesz na niego zezwolić w ustawieniach systemu.</string>
     <string name="permission_open_settings">Otwórz ustawienia</string>
@@ -127,11 +127,11 @@
     <string name="theme_light">Jasny</string>
     <string name="theme_dark">Ciemny</string>
     <string name="settings_privacy">Prywatność</string>
-    <string name="settings_privacy_body">eikon działa na Twoim urządzeniu. Nie ma konta ani analityki, a jego dane są wyłączone z kopii zapasowych Androida.\n\nTwoje zdjęcia nigdy nie są kopiowane: eikon prowadzi lokalny indeks ze szczegółami plików (nazwa, data, rozmiar, folder), dzięki czemu biblioteka otwiera się natychmiast. Usunięcie aplikacji usuwa indeks.</string>
+    <string name="settings_privacy_body">Echoes Gallery działa na Twoim urządzeniu. Nie ma konta ani analityki, a jego dane są wyłączone z kopii zapasowych Androida.\n\nTwoje zdjęcia nigdy nie są kopiowane: Echoes Gallery prowadzi lokalny indeks ze szczegółami plików (nazwa, data, rozmiar, folder), dzięki czemu biblioteka otwiera się natychmiast. Usunięcie aplikacji usuwa indeks.</string>
     <string name="settings_storage_encrypted">Baza danych biblioteki (indeks, albumy, edycje, opisy i to, co znalazła analiza) jest zaszyfrowana na tym telefonie algorytmem AES-256. Jej klucz przechowuje Android Keystore.</string>
-    <string name="settings_storage_not_encrypted">Nie udało się zaszyfrować bazy danych biblioteki (%1$s), więc nadal jest przechowywana bez szyfrowania. eikon ponawia próbę przy każdym uruchomieniu.</string>
+    <string name="settings_storage_not_encrypted">Nie udało się zaszyfrować bazy danych biblioteki (%1$s), więc nadal jest przechowywana bez szyfrowania. Echoes Gallery ponawia próbę przy każdym uruchomieniu.</string>
     <string name="settings_storage_reset_title">Baza danych biblioteki utworzona od nowa</string>
-    <string name="settings_storage_reset">Klucz chroniący bazę danych biblioteki został utracony, więc eikon musiał utworzyć nową. Dodane przez Ciebie albumy, edycje, opisy i nazwy zniknęły. Twoje zdjęcia są nienaruszone, a analiza zostanie uruchomiona ponownie.</string>
+    <string name="settings_storage_reset">Klucz chroniący bazę danych biblioteki został utracony, więc Echoes Gallery musiał utworzyć nową. Dodane przez Ciebie albumy, edycje, opisy i nazwy zniknęły. Twoje zdjęcia są nienaruszone, a analiza zostanie uruchomiona ponownie.</string>
     <string name="settings_storage_reset_ok">Rozumiem</string>
     <string name="settings_about">Informacje o aplikacji</string>
     <string name="settings_licenses">Licencje open source</string>
@@ -256,7 +256,7 @@
     <string name="setting_lock_hidden">Wymagaj uwierzytelnienia dla „Ukryte”</string>
     <string name="setting_lock_trash">Wymagaj uwierzytelnienia dla „Ostatnio usunięte”</string>
     <string name="setting_show_hidden">Pokazuj „Ukryte” w Kolekcjach</string>
-    <string name="setting_secure_screens">Ukryj eikon w ostatnich aplikacjach i blokuj zrzuty ekranu</string>
+    <string name="setting_secure_screens">Ukryj Echoes Gallery w ostatnich aplikacjach i blokuj zrzuty ekranu</string>
     <string name="settings_security_body">Ukryte elementy nie pojawiają się w bibliotece, kolekcjach ani wyszukiwaniu, a otwarcie „Ukryte” wymaga odcisku palca, twarzy lub blokady ekranu. Same pliki nie są szyfrowane i pozostają w zwykłej pamięci telefonu, gdzie inne aplikacje z dostępem do zdjęć nadal mogą je widzieć.</string>
 
     <!-- Search -->
@@ -286,7 +286,7 @@
     <string name="setting_analyze_places">Znajdowanie zdjęć według miejsca</string>
     <string name="setting_analyze_semantic">Znajdowanie zdjęć według tego, co przedstawiają</string>
     <string name="setting_analyze_people">Znajdowanie osób na zdjęciach</string>
-    <string name="setting_analyze_people_note">Twarze są znajdowane i porównywane tylko na tym telefonie. Nic o twarzy nigdy go nie opuszcza, a eikon nigdy nie próbuje nikogo rozpoznać: jedynie grupuje twarze, które są do siebie podobne, a grupom nazwy nadajesz Ty.</string>
+    <string name="setting_analyze_people_note">Twarze są znajdowane i porównywane tylko na tym telefonie. Nic o twarzy nigdy go nie opuszcza, a Echoes Gallery nigdy nie próbuje nikogo rozpoznać: jedynie grupuje twarze, które są do siebie podobne, a grupom nazwy nadajesz Ty.</string>
     <string name="setting_analyze_duplicates">Znajdowanie zduplikowanych zdjęć</string>
     <string name="setting_analyze_text">Znajdowanie tekstu na zdjęciach</string>
     <string name="analysis_location_permission">Android ukrywa przed aplikacjami, gdzie zrobiono zdjęcia, dopóki na to nie zezwolisz.</string>
@@ -318,7 +318,7 @@
     <string name="person_remove_from_people">To nie twarz</string>
     <string name="people_show_hidden">Pokaż ukryte osoby (%1$d)</string>
     <string name="people_hide_hidden">Ukryj ukryte osoby</string>
-    <string name="people_empty_off">Osoby są wyłączone. Włącz „Znajdowanie osób na zdjęciach” w Ustawienia, Analiza, a eikon zgrupuje znalezione twarze. Wszystko zostaje na tym telefonie.</string>
+    <string name="people_empty_off">Osoby są wyłączone. Włącz „Znajdowanie osób na zdjęciach” w Ustawienia, Analiza, a Echoes Gallery zgrupuje znalezione twarze. Wszystko zostaje na tym telefonie.</string>
     <string name="people_empty_working">Nie znaleziono jeszcze twarzy (przeanalizowano %1$d %% Twoich zdjęć). Analiza działa w tle podczas ładowania.</string>
     <string name="people_empty_done">Na Twoich zdjęciach nie znaleziono twarzy.</string>
     <string name="people_go_settings">Otwórz ustawienia</string>
@@ -360,9 +360,9 @@
     <string name="collection_places">Miejsca</string>
     <string name="places_map_note">Tylko zarysy państw i nazwy większych miast: nie są pobierane żadne obrazy map, a żadna pozycja nigdy nie opuszcza telefonu. Aby powiększyć, ściągnij lub rozsuń palce albo dotknij dwukrotnie; dotknij znacznika, aby zobaczyć jego zdjęcia.</string>
     <string name="places_map_description">Mapa miejsc, w których zrobiono Twoje zdjęcia, ze znacznikami grup zdjęć</string>
-    <string name="places_empty_off">Miejsca są wyłączone. Włącz „Znajdowanie zdjęć według miejsca” w Ustawienia, Analiza, a eikon ustali offline, gdzie zrobiono Twoje zdjęcia, na podstawie danych GPS.</string>
+    <string name="places_empty_off">Miejsca są wyłączone. Włącz „Znajdowanie zdjęć według miejsca” w Ustawienia, Analiza, a Echoes Gallery ustali offline, gdzie zrobiono Twoje zdjęcia, na podstawie danych GPS.</string>
     <string name="places_empty_working">Nie znaleziono jeszcze miejsc (przeanalizowano %1$d %% Twoich zdjęć). Analiza działa w tle podczas ładowania.</string>
-    <string name="places_empty_done">Żadne z Twoich zdjęć nie ma pozycji albo eikon może nie mieć zgody na odczyt lokalizacji zdjęć (Ustawienia, Analiza).</string>
+    <string name="places_empty_done">Żadne z Twoich zdjęć nie ma pozycji albo Echoes Gallery może nie mieć zgody na odczyt lokalizacji zdjęć (Ustawienia, Analiza).</string>
     <string name="section_places">Miejsca i podróże</string>
 
     <!-- Trips -->
@@ -377,7 +377,7 @@
         <item quantity="many">%d dni</item>
         <item quantity="other">%d dnia</item>
     </plurals>
-    <string name="trips_empty">Nie znaleziono podróży. Podróż to ciąg dni, z co najmniej 10 zdjęciami, spędzonych co najmniej 100 km od miejsca, w którym robisz większość zdjęć. Do tego eikon potrzebuje pozycji zdjęć: włącz „Znajdowanie zdjęć według miejsca” w Ustawienia, Analiza.</string>
+    <string name="trips_empty">Nie znaleziono podróży. Podróż to ciąg dni, z co najmniej 10 zdjęciami, spędzonych co najmniej 100 km od miejsca, w którym robisz większość zdjęć. Do tego Echoes Gallery potrzebuje pozycji zdjęć: włącz „Znajdowanie zdjęć według miejsca” w Ustawienia, Analiza.</string>
 
     <!-- Duplicates and similar shots -->
     <string name="section_cleanup">Porządkowanie</string>
@@ -385,7 +385,7 @@
     <string name="collection_similar">Podobne zdjęcia</string>
     <string name="duplicates_title">Duplikaty</string>
     <string name="similar_title">Podobne zdjęcia</string>
-    <string name="duplicates_note">eikon tylko je znajduje. Nic nie jest usuwane, dopóki nie potwierdzisz w oknie dialogowym samego Androida, a usunięte zdjęcia trafiają do „Ostatnio usunięte”, skąd możesz je przywrócić. Kopie zdjęcia dodanego do albumów: kopia, którą zachowasz, dołącza do tych albumów.</string>
+    <string name="duplicates_note">Echoes Gallery tylko je znajduje. Nic nie jest usuwane, dopóki nie potwierdzisz w oknie dialogowym samego Androida, a usunięte zdjęcia trafiają do „Ostatnio usunięte”, skąd możesz je przywrócić. Kopie zdjęcia dodanego do albumów: kopia, którą zachowasz, dołącza do tych albumów.</string>
     <plurals name="duplicate_exact">
         <item quantity="one">%d identyczny plik</item>
         <item quantity="few">%d identyczne pliki</item>
@@ -421,7 +421,7 @@
     <string name="duplicate_marked">Do przeniesienia</string>
     <string name="duplicate_dismiss">To nie są duplikaty</string>
     <string name="similar_dismiss">To nie są podobne zdjęcia</string>
-    <string name="duplicates_empty_off">Duplikaty są wyłączone. Włącz „Znajdowanie zduplikowanych zdjęć” w Ustawienia, Analiza. eikon tworzy odciski zdjęć tylko na tym telefonie, bez żadnego modelu.</string>
+    <string name="duplicates_empty_off">Duplikaty są wyłączone. Włącz „Znajdowanie zduplikowanych zdjęć” w Ustawienia, Analiza. Echoes Gallery tworzy odciski zdjęć tylko na tym telefonie, bez żadnego modelu.</string>
     <string name="similar_empty_off">Podobne zdjęcia wymagają „Znajdowanie zdjęć według tego, co przedstawiają” w Ustawienia, Analiza: porównuje to, co przedstawia każde zdjęcie, dla zdjęć wykonanych w odstępie do dwóch minut.</string>
     <string name="duplicates_empty_working">Nic jeszcze nie znaleziono (przeanalizowano %1$d %%). Analiza działa w tle podczas ładowania.</string>
     <string name="duplicates_empty_done">Nie znaleziono duplikatów.</string>
@@ -450,7 +450,7 @@
     <string name="memory_replay">Odtwórz ponownie</string>
     <string name="memory_reset">Cofnij moje wybory</string>
     <string name="memory_done">Gotowe. Swoje wybory możesz cofnąć z menu Wspomnień.</string>
-    <string name="memories_empty">Nie ma jeszcze wspomnień. eikon tworzy je z dat, podróży, pór roku i osób, którym nadałeś nazwy: „Tego dnia”, „Rok temu”, podróże i weekendy poza domem, pora roku, ktoś w danym roku. Podróże i weekendy wymagają Miejsc, osoby wymagają Osób (Ustawienia, Analiza). Nic nie opuszcza telefonu.</string>
+    <string name="memories_empty">Nie ma jeszcze wspomnień. Echoes Gallery tworzy je z dat, podróży, pór roku i osób, którym nadałeś nazwy: „Tego dnia”, „Rok temu”, podróże i weekendy poza domem, pora roku, ktoś w danym roku. Podróże i weekendy wymagają Miejsc, osoby wymagają Osób (Ustawienia, Analiza). Nic nie opuszcza telefonu.</string>
     <string name="memories_note">Tworzone z dat, miejsc i nazwanych osób według prostych reguł; nie ma muzyki, a zdjęcia są wybierane według ulubionych, rozmiaru i twarzy, a nie według tego, jak dobrze wyglądają.</string>
     <string name="memory_no_photos">To wspomnienie nie ma już zdjęć do pokazania.</string>
 
@@ -554,7 +554,7 @@
     <string name="caption_edit">Edytuj opis</string>
     <string name="caption_title">Opis</string>
     <string name="caption_hint">Kilka słów o tym zdjęciu</string>
-    <string name="caption_note">Przechowywany tylko w eikon; plik zdjęcia nie jest zmieniany. Wyszukiwanie go znajduje.</string>
+    <string name="caption_note">Przechowywany tylko w Echoes Gallery; plik zdjęcia nie jest zmieniany. Wyszukiwanie go znajduje.</string>
     <string name="date_change">Zmień datę i godzinę</string>
     <string name="date_revert">Przywróć oryginalną datę</string>
     <string name="date_time_title">Pora dnia</string>
@@ -570,7 +570,7 @@
     <string name="info_map_description">Mała mapa pokazująca, gdzie zrobiono zdjęcie</string>
     <string name="metadata_done">Gotowe. Zdjęcie mówi teraz to; oryginał jest zachowany, abyś mógł go przywrócić.</string>
     <string name="metadata_not_writable">Tego rodzaju pliku nie można zmienić.</string>
-    <string name="metadata_needs_permission">Aby zmienić datę lub lokalizację zdjęcia, eikon musi mieć możliwość odczytu, gdzie zrobiono zdjęcia: bez tego Android pokazuje mu kopię bez lokalizacji, a zapis by ją wymazał.</string>
+    <string name="metadata_needs_permission">Aby zmienić datę lub lokalizację zdjęcia, Echoes Gallery musi mieć możliwość odczytu, gdzie zrobiono zdjęcia: bez tego Android pokazuje mu kopię bez lokalizacji, a zapis by ją wymazał.</string>
     <string name="metadata_nothing_to_revert">Nie ma nic do przywrócenia.</string>
     <string name="metadata_interrupted">Wcześniejsza zmiana tego zdjęcia nie została dokończona. Jego oryginał jest zachowany: przywróć go, zanim zmienisz cokolwiek innego.</string>
     <string name="metadata_failed">Zmiana się nie powiodła. Zdjęcie przywrócono dokładnie do stanu sprzed zmiany.</string>
@@ -612,7 +612,7 @@
 
     <!-- Backup to your own server -->
     <string name="backup_title">Kopia zapasowa na własnym serwerze</string>
-    <string name="backup_intro">Kopiuje Twoje zdjęcia i filmy na serwer, który sam prowadzisz, przez szyfrowane połączenie. Nic nie opuszcza tego telefonu, dopóki nie włączysz kopii zapasowej, dane trafiają tylko na serwer podany poniżej, a eikon nigdy niczego na nim nie usuwa ani nie zmienia. Hasło lub klucz jest przechowywane w formie zaszyfrowanej w Android Keystore.</string>
+    <string name="backup_intro">Kopiuje Twoje zdjęcia i filmy na serwer, który sam prowadzisz, przez szyfrowane połączenie. Nic nie opuszcza tego telefonu, dopóki nie włączysz kopii zapasowej, dane trafiają tylko na serwer podany poniżej, a Echoes Gallery nigdy niczego na nim nie usuwa ani nie zmienia. Hasło lub klucz jest przechowywane w formie zaszyfrowanej w Android Keystore.</string>
     <string name="backup_kind_immich">Immich (to także to, co instaluje Umbrel)</string>
     <string name="backup_kind_nextcloud">Nextcloud lub dowolny serwer WebDAV</string>
     <string name="backup_address">Adres serwera (https://…)</string>
@@ -671,34 +671,34 @@
     <string name="backup_retry_refused">Spróbuj ponownie odrzucone</string>
 
     <!-- Network consent -->
-    <string name="network_allow">Zezwól eikon na korzystanie z internetu</string>
-    <string name="network_allow_note">Wyłączone, dopóki tego nie włączysz. eikon używa sieci tylko do kopiowania Twoich zdjęć na serwer poniżej i tylko po tym, jak skonfigurujesz serwer i włączysz kopię zapasową. Gdy to jest wyłączone, nic nie może się nigdzie połączyć.</string>
-    <string name="settings_privacy_network">eikon może łączyć się z internetem tylko w jednym celu: opcjonalnej kopii zapasowej Twoich zdjęć na serwerze, który sam prowadzisz. Jest ona wyłączona, dopóki na nią nie zezwolisz (Ustawienia, Kopia zapasowa) i nie skonfigurujesz serwera. Bez analityki, bez reklam, bez kont, bez usług Google i bez naszej chmury: żadnej nie ma.</string>
+    <string name="network_allow">Zezwól Echoes Gallery na korzystanie z internetu</string>
+    <string name="network_allow_note">Wyłączone, dopóki tego nie włączysz. Echoes Gallery używa sieci tylko do kopiowania Twoich zdjęć na serwer poniżej i tylko po tym, jak skonfigurujesz serwer i włączysz kopię zapasową. Gdy to jest wyłączone, nic nie może się nigdzie połączyć.</string>
+    <string name="settings_privacy_network">Echoes Gallery może łączyć się z internetem tylko w jednym celu: opcjonalnej kopii zapasowej Twoich zdjęć na serwerze, który sam prowadzisz. Jest ona wyłączona, dopóki na nią nie zezwolisz (Ustawienia, Kopia zapasowa) i nie skonfigurujesz serwera. Bez analityki, bez reklam, bez kont, bez usług Google i bez naszej chmury: żadnej nie ma.</string>
 
     <!-- First-run screens -->
     <string name="onboarding_intro_title">Twoje zdjęcia, na Twoim telefonie</string>
-    <string name="onboarding_intro_body">eikon to galeria zdjęć i filmów na Androida. Pokazuje obrazy, które telefon już przechowuje, znajduje je według daty, miejsca, osób lub tego, co przedstawiają, i edytuje je bez dotykania oryginałów.</string>
+    <string name="onboarding_intro_body">Echoes Gallery to galeria zdjęć i filmów na Androida. Pokazuje obrazy, które telefon już przechowuje, znajduje je według daty, miejsca, osób lub tego, co przedstawiają, i edytuje je bez dotykania oryginałów.</string>
     <string name="onboarding_point_local">Wszystko zostaje na tym urządzeniu. Bez konta, bez analityki, bez reklam.</string>
     <string name="onboarding_point_independent">Nie polega na niczym spoza telefonu: bez usług Google, bez chmury, bez serwerów osób trzecich.</string>
     <string name="onboarding_point_yours">Jeśli chcesz kopię zapasową, trafia ona tylko na serwer, który sam prowadzisz, i tylko wtedy, gdy ją skonfigurujesz.</string>
     <string name="onboarding_next">Dalej</string>
     <string name="onboarding_start">Zaczynamy</string>
     <string name="onboarding_page">Strona %1$d z %2$d</string>
-    <string name="onboarding_permissions_title">O co prosi eikon i dlaczego</string>
+    <string name="onboarding_permissions_title">O co prosi Echoes Gallery i dlaczego</string>
     <string name="onboarding_permissions_intro">Potrzebne jest tylko pierwsze. Każde z nich możesz później zmienić w Ustawieniach lub w ustawieniach telefonu.</string>
     <string name="onboarding_perm_media_title">Zdjęcia i filmy</string>
-    <string name="onboarding_perm_media_body">Aby eikon mógł pokazywać Twoją bibliotekę. Odczytuje pliki tam, gdzie Android już je przechowuje, i nigdzie ich nie kopiuje. Jeśli wolisz, możesz zezwolić tylko na niektóre zdjęcia.</string>
+    <string name="onboarding_perm_media_body">Aby Echoes Gallery mógł pokazywać Twoją bibliotekę. Odczytuje pliki tam, gdzie Android już je przechowuje, i nigdzie ich nie kopiuje. Jeśli wolisz, możesz zezwolić tylko na niektóre zdjęcia.</string>
     <string name="onboarding_perm_location_title">Lokalizacja zdjęć (opcjonalnie)</string>
-    <string name="onboarding_perm_location_body">Android ukrywa przed aplikacjami, gdzie zrobiono zdjęcie, chyba że na to zezwolisz. eikon używa tego do pokazania miejsca zdjęcia na mapie offline i do wyszukiwania według miejsca. Miejsca są ustalane na telefonie: żadna pozycja nigdy nie jest nigdzie wysyłana.</string>
+    <string name="onboarding_perm_location_body">Android ukrywa przed aplikacjami, gdzie zrobiono zdjęcie, chyba że na to zezwolisz. Echoes Gallery używa tego do pokazania miejsca zdjęcia na mapie offline i do wyszukiwania według miejsca. Miejsca są ustalane na telefonie: żadna pozycja nigdy nie jest nigdzie wysyłana.</string>
     <string name="onboarding_perm_network_title">Internet (opcjonalnie)</string>
-    <string name="onboarding_perm_network_body">Używany do jednej rzeczy: kopiowania Twoich zdjęć na serwer, który sam prowadzisz (Immich, Nextcloud), jeśli kiedyś go skonfigurujesz. W przeciwnym razie eikon nigdy z niczym się nie łączy. Jest wyłączony, dopóki nie włączysz go tutaj, a w każdej chwili możesz go ponownie wyłączyć w Ustawieniach.</string>
+    <string name="onboarding_perm_network_body">Używany do jednej rzeczy: kopiowania Twoich zdjęć na serwer, który sam prowadzisz (Immich, Nextcloud), jeśli kiedyś go skonfigurujesz. W przeciwnym razie Echoes Gallery nigdy z niczym się nie łączy. Jest wyłączony, dopóki nie włączysz go tutaj, a w każdej chwili możesz go ponownie wyłączyć w Ustawieniach.</string>
     <string name="onboarding_allow">Zezwól</string>
     <string name="onboarding_allowed">Dozwolone</string>
     <string name="onboarding_promise">Nic tutaj nie zależy od niczego spoza Twojego telefonu: bez usług Google, bez kont, bez analityki. Twoje zdjęcia zostają na tym urządzeniu lub, jeśli tak wybierzesz, trafiają na Twój własny serwer.</string>
 
     <!-- Support -->
     <string name="support_title">Wsparcie</string>
-    <string name="support_body">eikon jest darmowy, nie ma reklam i Cię nie śledzi. Jeśli Ci się podoba, możesz wysłać kilka satoshi przez sieć Lightning.</string>
+    <string name="support_body">Echoes Gallery jest darmowy, nie ma reklam i Cię nie śledzi. Jeśli Ci się podoba, możesz wysłać kilka satoshi przez sieć Lightning.</string>
     <string name="support_button">Wesprzyj przez Lightning</string>
     <string name="support_copied">Nie znaleziono portfela Lightning — skopiowano adres: %1$s</string>
 

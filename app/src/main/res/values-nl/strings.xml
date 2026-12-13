@@ -14,7 +14,7 @@
 
     <!-- Permissions -->
     <string name="permission_title">Je foto’s blijven op je apparaat</string>
-    <string name="permission_body">eikon heeft toegang nodig tot je foto’s en video’s om ze te tonen. Ze blijven op je apparaat: er wordt niets geüpload, tenzij je een back-up naar een eigen server instelt.</string>
+    <string name="permission_body">Echoes Gallery heeft toegang nodig tot je foto’s en video’s om ze te tonen. Ze blijven op je apparaat: er wordt niets geüpload, tenzij je een back-up naar een eigen server instelt.</string>
     <string name="permission_grant">Toegang toestaan</string>
     <string name="permission_denied">De toegang is geweigerd. Je kunt die toestaan in de systeeminstellingen.</string>
     <string name="permission_open_settings">Instellingen openen</string>
@@ -123,11 +123,11 @@
     <string name="theme_light">Licht</string>
     <string name="theme_dark">Donker</string>
     <string name="settings_privacy">Privacy</string>
-    <string name="settings_privacy_body">eikon werkt op je apparaat. Er is geen account en geen gebruiksanalyse, en de gegevens zijn uitgesloten van Android-back-ups.\n\nJe foto’s worden nooit gekopieerd: eikon houdt een lokale index bij met bestandsgegevens (naam, datum, grootte, map) zodat de bibliotheek meteen opent. Als je de app verwijdert, verdwijnt ook de index.</string>
+    <string name="settings_privacy_body">Echoes Gallery werkt op je apparaat. Er is geen account en geen gebruiksanalyse, en de gegevens zijn uitgesloten van Android-back-ups.\n\nJe foto’s worden nooit gekopieerd: Echoes Gallery houdt een lokale index bij met bestandsgegevens (naam, datum, grootte, map) zodat de bibliotheek meteen opent. Als je de app verwijdert, verdwijnt ook de index.</string>
     <string name="settings_storage_encrypted">De database van de bibliotheek (de index, albums, bewerkingen, bijschriften en wat de analyse heeft gevonden) is op deze telefoon versleuteld met AES-256. De sleutel wordt bewaard door de Android Keystore.</string>
-    <string name="settings_storage_not_encrypted">De database van de bibliotheek kon niet worden versleuteld (%1$s) en is dus nog steeds onversleuteld opgeslagen. eikon probeert het bij elke start opnieuw.</string>
+    <string name="settings_storage_not_encrypted">De database van de bibliotheek kon niet worden versleuteld (%1$s) en is dus nog steeds onversleuteld opgeslagen. Echoes Gallery probeert het bij elke start opnieuw.</string>
     <string name="settings_storage_reset_title">Database van de bibliotheek opnieuw begonnen</string>
-    <string name="settings_storage_reset">De sleutel die de database van de bibliotheek beschermde is verloren gegaan, dus eikon moest een nieuwe beginnen. Albums, bewerkingen, bijschriften en namen die je had toegevoegd zijn weg. Je foto’s zijn onaangeroerd en de analyse wordt opnieuw uitgevoerd.</string>
+    <string name="settings_storage_reset">De sleutel die de database van de bibliotheek beschermde is verloren gegaan, dus Echoes Gallery moest een nieuwe beginnen. Albums, bewerkingen, bijschriften en namen die je had toegevoegd zijn weg. Je foto’s zijn onaangeroerd en de analyse wordt opnieuw uitgevoerd.</string>
     <string name="settings_storage_reset_ok">Begrepen</string>
     <string name="settings_about">Over</string>
     <string name="settings_licenses">Open-sourcelicenties</string>
@@ -236,7 +236,7 @@
     <string name="setting_lock_hidden">Verificatie vereisen voor “Verborgen”</string>
     <string name="setting_lock_trash">Verificatie vereisen voor “Recent verwijderd”</string>
     <string name="setting_show_hidden">“Verborgen” tonen bij Collecties</string>
-    <string name="setting_secure_screens">eikon verbergen bij recente apps en schermafbeeldingen blokkeren</string>
+    <string name="setting_secure_screens">Echoes Gallery verbergen bij recente apps en schermafbeeldingen blokkeren</string>
     <string name="settings_security_body">Verborgen items blijven buiten de bibliotheek, de collecties en het zoeken, en om “Verborgen” te openen wordt je vingerafdruk, gezicht of schermvergrendeling gevraagd. De bestanden zelf zijn niet versleuteld en blijven in de gewone opslag van je telefoon, waar andere apps met toegang tot foto’s ze nog steeds kunnen zien.</string>
 
     <!-- Search -->
@@ -266,7 +266,7 @@
     <string name="setting_analyze_places">Foto’s zoeken op plaats</string>
     <string name="setting_analyze_semantic">Foto’s zoeken op wat ze tonen</string>
     <string name="setting_analyze_people">Personen in foto’s vinden</string>
-    <string name="setting_analyze_people_note">Gezichten worden alleen op deze telefoon gevonden en vergeleken. Niets over een gezicht verlaat de telefoon ooit, en eikon probeert nooit iemand te herkennen: het groepeert alleen gezichten die op elkaar lijken, en jij geeft de groepen een naam.</string>
+    <string name="setting_analyze_people_note">Gezichten worden alleen op deze telefoon gevonden en vergeleken. Niets over een gezicht verlaat de telefoon ooit, en Echoes Gallery probeert nooit iemand te herkennen: het groepeert alleen gezichten die op elkaar lijken, en jij geeft de groepen een naam.</string>
     <string name="setting_analyze_duplicates">Dubbele foto’s vinden</string>
     <string name="setting_analyze_text">Tekst in foto’s vinden</string>
     <string name="analysis_location_permission">Android verbergt voor apps waar foto’s zijn genomen totdat je dit toestaat.</string>
@@ -298,7 +298,7 @@
     <string name="person_remove_from_people">Geen gezicht</string>
     <string name="people_show_hidden">Verborgen personen tonen (%1$d)</string>
     <string name="people_hide_hidden">Verborgen personen verbergen</string>
-    <string name="people_empty_off">Personen staat uit. Zet “Personen in foto’s vinden” aan bij Instellingen, Analyse, en eikon groepeert de gezichten die het vindt. Alles blijft op deze telefoon.</string>
+    <string name="people_empty_off">Personen staat uit. Zet “Personen in foto’s vinden” aan bij Instellingen, Analyse, en Echoes Gallery groepeert de gezichten die het vindt. Alles blijft op deze telefoon.</string>
     <string name="people_empty_working">Nog geen gezichten gevonden (%1$d %% van je foto’s geanalyseerd). De analyse draait op de achtergrond tijdens het opladen.</string>
     <string name="people_empty_done">Geen gezichten gevonden in je foto’s.</string>
     <string name="people_go_settings">Instellingen openen</string>
@@ -334,9 +334,9 @@
     <string name="collection_places">Plaatsen</string>
     <string name="places_map_note">Alleen contouren van landen en de namen van grotere steden: er worden geen kaartafbeeldingen gedownload en er verlaat nooit een positie de telefoon. Knijp of tik dubbel om te zoomen, tik op een markering om de foto’s ervan te zien.</string>
     <string name="places_map_description">Kaart van waar je foto’s zijn genomen, met markeringen voor groepen foto’s</string>
-    <string name="places_empty_off">Plaatsen staat uit. Zet “Foto’s zoeken op plaats” aan bij Instellingen, Analyse, en eikon bepaalt offline waar je foto’s zijn genomen aan de hand van hun gps-gegevens.</string>
+    <string name="places_empty_off">Plaatsen staat uit. Zet “Foto’s zoeken op plaats” aan bij Instellingen, Analyse, en Echoes Gallery bepaalt offline waar je foto’s zijn genomen aan de hand van hun gps-gegevens.</string>
     <string name="places_empty_working">Nog geen plaatsen gevonden (%1$d %% van je foto’s geanalyseerd). De analyse draait op de achtergrond tijdens het opladen.</string>
-    <string name="places_empty_done">Geen van je foto’s heeft een positie, of eikon mag de fotolocaties misschien niet lezen (Instellingen, Analyse).</string>
+    <string name="places_empty_done">Geen van je foto’s heeft een positie, of Echoes Gallery mag de fotolocaties misschien niet lezen (Instellingen, Analyse).</string>
     <string name="section_places">Plaatsen en reizen</string>
 
     <!-- Trips -->
@@ -349,7 +349,7 @@
         <item quantity="one">%d dag</item>
         <item quantity="other">%d dagen</item>
     </plurals>
-    <string name="trips_empty">Geen reizen gevonden. Een reis is een reeks dagen, met minstens 10 foto’s, doorgebracht op minstens 100 km van waar de meeste van je foto’s worden genomen. Daarvoor heeft eikon de posities van de foto’s nodig: zet “Foto’s zoeken op plaats” aan bij Instellingen, Analyse.</string>
+    <string name="trips_empty">Geen reizen gevonden. Een reis is een reeks dagen, met minstens 10 foto’s, doorgebracht op minstens 100 km van waar de meeste van je foto’s worden genomen. Daarvoor heeft Echoes Gallery de posities van de foto’s nodig: zet “Foto’s zoeken op plaats” aan bij Instellingen, Analyse.</string>
 
     <!-- Duplicates and similar shots -->
     <string name="section_cleanup">Opruimen</string>
@@ -357,7 +357,7 @@
     <string name="collection_similar">Vergelijkbare opnamen</string>
     <string name="duplicates_title">Dubbele foto’s</string>
     <string name="similar_title">Vergelijkbare opnamen</string>
-    <string name="duplicates_note">eikon vindt ze alleen. Er wordt niets verwijderd totdat je het bevestigt in het eigen dialoogvenster van Android, en verwijderde foto’s gaan naar Recent verwijderd, waar je ze kunt herstellen. Kopieën van een foto die je aan albums hebt toegevoegd: de kopie die je bewaart komt in die albums.</string>
+    <string name="duplicates_note">Echoes Gallery vindt ze alleen. Er wordt niets verwijderd totdat je het bevestigt in het eigen dialoogvenster van Android, en verwijderde foto’s gaan naar Recent verwijderd, waar je ze kunt herstellen. Kopieën van een foto die je aan albums hebt toegevoegd: de kopie die je bewaart komt in die albums.</string>
     <plurals name="duplicate_exact">
         <item quantity="one">%d identiek bestand</item>
         <item quantity="other">%d identieke bestanden</item>
@@ -383,7 +383,7 @@
     <string name="duplicate_marked">Wordt verplaatst</string>
     <string name="duplicate_dismiss">Dit zijn geen dubbele foto’s</string>
     <string name="similar_dismiss">Dit zijn geen vergelijkbare opnamen</string>
-    <string name="duplicates_empty_off">Dubbele foto’s staat uit. Zet “Dubbele foto’s vinden” aan bij Instellingen, Analyse. eikon maakt vingerafdrukken van je foto’s alleen op deze telefoon, zonder enig model.</string>
+    <string name="duplicates_empty_off">Dubbele foto’s staat uit. Zet “Dubbele foto’s vinden” aan bij Instellingen, Analyse. Echoes Gallery maakt vingerafdrukken van je foto’s alleen op deze telefoon, zonder enig model.</string>
     <string name="similar_empty_off">Vergelijkbare opnamen heeft “Foto’s zoeken op wat ze tonen” nodig bij Instellingen, Analyse: het vergelijkt wat elke foto toont, voor foto’s die binnen twee minuten na elkaar zijn genomen.</string>
     <string name="duplicates_empty_working">Nog niets gevonden (%1$d %% geanalyseerd). De analyse draait op de achtergrond tijdens het opladen.</string>
     <string name="duplicates_empty_done">Geen dubbele foto’s gevonden.</string>
@@ -412,7 +412,7 @@
     <string name="memory_replay">Opnieuw afspelen</string>
     <string name="memory_reset">Mijn keuzes ongedaan maken</string>
     <string name="memory_done">Klaar. Je kunt je keuzes ongedaan maken via het menu van Herinneringen.</string>
-    <string name="memories_empty">Nog geen herinneringen. eikon maakt ze op basis van datums, reizen, seizoenen en de personen die je een naam hebt gegeven: “Op deze dag”, “Een jaar geleden”, reizen en weekendjes weg, een seizoen, iemand in een jaar. Reizen en weekenden hebben Plaatsen nodig, personen hebben Personen nodig (Instellingen, Analyse). Er verlaat niets de telefoon.</string>
+    <string name="memories_empty">Nog geen herinneringen. Echoes Gallery maakt ze op basis van datums, reizen, seizoenen en de personen die je een naam hebt gegeven: “Op deze dag”, “Een jaar geleden”, reizen en weekendjes weg, een seizoen, iemand in een jaar. Reizen en weekenden hebben Plaatsen nodig, personen hebben Personen nodig (Instellingen, Analyse). Er verlaat niets de telefoon.</string>
     <string name="memories_note">Gemaakt op basis van datums, plaatsen en benoemde personen met eenvoudige regels; er is geen muziek, en foto’s worden gekozen op favorieten, grootte en gezichten, niet op hoe goed ze eruitzien.</string>
     <string name="memory_no_photos">Deze herinnering heeft geen foto’s meer om te tonen.</string>
 
@@ -512,7 +512,7 @@
     <string name="caption_edit">Het bijschrift bewerken</string>
     <string name="caption_title">Bijschrift</string>
     <string name="caption_hint">Een paar woorden over deze foto</string>
-    <string name="caption_note">Alleen bewaard in eikon; het bestand van de foto wordt niet gewijzigd. Zoeken vindt het.</string>
+    <string name="caption_note">Alleen bewaard in Echoes Gallery; het bestand van de foto wordt niet gewijzigd. Zoeken vindt het.</string>
     <string name="date_change">Datum en tijd wijzigen</string>
     <string name="date_revert">De oorspronkelijke datum herstellen</string>
     <string name="date_time_title">Tijdstip</string>
@@ -528,7 +528,7 @@
     <string name="info_map_description">Een kleine kaart die toont waar de foto is genomen</string>
     <string name="metadata_done">Klaar. De foto zegt nu dit; het origineel wordt bewaard zodat je het kunt herstellen.</string>
     <string name="metadata_not_writable">Dit soort bestand kan niet worden gewijzigd.</string>
-    <string name="metadata_needs_permission">Om de datum of locatie van een foto te wijzigen moet eikon kunnen lezen waar foto’s zijn genomen: anders toont Android een kopie zonder de locatie, en zou opslaan die wissen.</string>
+    <string name="metadata_needs_permission">Om de datum of locatie van een foto te wijzigen moet Echoes Gallery kunnen lezen waar foto’s zijn genomen: anders toont Android een kopie zonder de locatie, en zou opslaan die wissen.</string>
     <string name="metadata_nothing_to_revert">Er is niets om te herstellen.</string>
     <string name="metadata_interrupted">Een eerdere wijziging aan deze foto is niet afgerond. Het origineel wordt bewaard: herstel het voordat je iets anders wijzigt.</string>
     <string name="metadata_failed">De wijziging is niet gelukt. De foto is precies zo teruggezet als hij was.</string>
@@ -570,7 +570,7 @@
 
     <!-- Backup to your own server -->
     <string name="backup_title">Back-up naar je eigen server</string>
-    <string name="backup_intro">Kopieert je foto’s en video’s via een versleutelde verbinding naar een server die je zelf beheert. Er verlaat niets deze telefoon totdat je de back-up aanzet, alles gaat alleen naar de server hieronder, en eikon verwijdert of wijzigt er nooit iets op. Het wachtwoord of de sleutel wordt versleuteld bewaard in de Android Keystore.</string>
+    <string name="backup_intro">Kopieert je foto’s en video’s via een versleutelde verbinding naar een server die je zelf beheert. Er verlaat niets deze telefoon totdat je de back-up aanzet, alles gaat alleen naar de server hieronder, en Echoes Gallery verwijdert of wijzigt er nooit iets op. Het wachtwoord of de sleutel wordt versleuteld bewaard in de Android Keystore.</string>
     <string name="backup_kind_immich">Immich (ook wat Umbrel installeert)</string>
     <string name="backup_kind_nextcloud">Nextcloud, of een andere WebDAV-server</string>
     <string name="backup_address">Serveradres (https://…)</string>
@@ -625,34 +625,34 @@
     <string name="backup_retry_refused">De geweigerde opnieuw proberen</string>
 
     <!-- Network consent -->
-    <string name="network_allow">eikon toestaan internet te gebruiken</string>
-    <string name="network_allow_note">Uit totdat je het aanzet. eikon gebruikt het netwerk alleen om je foto’s naar de server hieronder te kopiëren, en pas nadat je er een hebt ingesteld en de back-up hebt aangezet. Als dit uit staat, kan niets ergens verbinding mee maken.</string>
-    <string name="settings_privacy_network">eikon kan voor één ding online gaan: de optionele back-up van je foto’s naar een server die je zelf beheert. Die staat uit totdat je hem toestaat (Instellingen, Back-up) en de server instelt. Geen gebruiksanalyse, geen advertenties, geen accounts, geen Google-diensten en geen cloud van ons: die is er niet.</string>
+    <string name="network_allow">Echoes Gallery toestaan internet te gebruiken</string>
+    <string name="network_allow_note">Uit totdat je het aanzet. Echoes Gallery gebruikt het netwerk alleen om je foto’s naar de server hieronder te kopiëren, en pas nadat je er een hebt ingesteld en de back-up hebt aangezet. Als dit uit staat, kan niets ergens verbinding mee maken.</string>
+    <string name="settings_privacy_network">Echoes Gallery kan voor één ding online gaan: de optionele back-up van je foto’s naar een server die je zelf beheert. Die staat uit totdat je hem toestaat (Instellingen, Back-up) en de server instelt. Geen gebruiksanalyse, geen advertenties, geen accounts, geen Google-diensten en geen cloud van ons: die is er niet.</string>
 
     <!-- First-run screens -->
     <string name="onboarding_intro_title">Je foto’s, op je telefoon</string>
-    <string name="onboarding_intro_body">eikon is een foto- en videogalerij voor Android. Ze toont de afbeeldingen die je telefoon al bewaart, vindt ze op datum, plaats, personen of wat ze tonen, en bewerkt ze zonder de originelen ooit aan te raken.</string>
+    <string name="onboarding_intro_body">Echoes Gallery is een foto- en videogalerij voor Android. Ze toont de afbeeldingen die je telefoon al bewaart, vindt ze op datum, plaats, personen of wat ze tonen, en bewerkt ze zonder de originelen ooit aan te raken.</string>
     <string name="onboarding_point_local">Alles blijft op dit apparaat. Geen account, geen gebruiksanalyse, geen advertenties.</string>
     <string name="onboarding_point_independent">Ze is van niets buiten je telefoon afhankelijk: geen Google-diensten, geen cloud, geen servers van derden.</string>
     <string name="onboarding_point_yours">Als je een back-up wilt, gaat die alleen naar een server die je zelf beheert, en alleen als je die instelt.</string>
     <string name="onboarding_next">Volgende</string>
     <string name="onboarding_start">Aan de slag</string>
     <string name="onboarding_page">Pagina %1$d van %2$d</string>
-    <string name="onboarding_permissions_title">Waar eikon om vraagt, en waarom</string>
+    <string name="onboarding_permissions_title">Waar Echoes Gallery om vraagt, en waarom</string>
     <string name="onboarding_permissions_intro">Alleen de eerste is nodig. Je kunt elk ervan later wijzigen, in Instellingen of in de instellingen van je telefoon.</string>
     <string name="onboarding_perm_media_title">Foto’s en video’s</string>
-    <string name="onboarding_perm_media_body">Zodat eikon je bibliotheek kan tonen. Het leest de bestanden waar Android ze al bewaart en kopieert ze nergens naartoe. Als je wilt, kun je ook alleen sommige foto’s toestaan.</string>
+    <string name="onboarding_perm_media_body">Zodat Echoes Gallery je bibliotheek kan tonen. Het leest de bestanden waar Android ze al bewaart en kopieert ze nergens naartoe. Als je wilt, kun je ook alleen sommige foto’s toestaan.</string>
     <string name="onboarding_perm_location_title">Fotolocaties (optioneel)</string>
-    <string name="onboarding_perm_location_body">Android verbergt voor apps waar een foto is genomen, tenzij je dit toestaat. eikon gebruikt het om de plaats van een foto op een offlinekaart te tonen en om op plaats te zoeken. Plaatsen worden op de telefoon bepaald: er wordt nooit een positie ergens naartoe gestuurd.</string>
+    <string name="onboarding_perm_location_body">Android verbergt voor apps waar een foto is genomen, tenzij je dit toestaat. Echoes Gallery gebruikt het om de plaats van een foto op een offlinekaart te tonen en om op plaats te zoeken. Plaatsen worden op de telefoon bepaald: er wordt nooit een positie ergens naartoe gestuurd.</string>
     <string name="onboarding_perm_network_title">Internet (optioneel)</string>
-    <string name="onboarding_perm_network_body">Wordt voor één ding gebruikt: je foto’s kopiëren naar een server die je zelf beheert (Immich, Nextcloud), als je dat ooit instelt. Anders maakt eikon nergens verbinding mee. Het staat uit totdat je het hier aanzet, en je kunt het op elk moment weer uitzetten in Instellingen.</string>
+    <string name="onboarding_perm_network_body">Wordt voor één ding gebruikt: je foto’s kopiëren naar een server die je zelf beheert (Immich, Nextcloud), als je dat ooit instelt. Anders maakt Echoes Gallery nergens verbinding mee. Het staat uit totdat je het hier aanzet, en je kunt het op elk moment weer uitzetten in Instellingen.</string>
     <string name="onboarding_allow">Toestaan</string>
     <string name="onboarding_allowed">Toegestaan</string>
     <string name="onboarding_promise">Niets hier is afhankelijk van iets buiten je telefoon: geen Google-diensten, geen accounts, geen gebruiksanalyse. Je foto’s blijven op dit apparaat of gaan, als je dat kiest, naar je eigen server.</string>
 
     <!-- Support -->
     <string name="support_title">Steun</string>
-    <string name="support_body">eikon is gratis, heeft geen advertenties en volgt je niet. Als je het leuk vindt, kun je een paar sats sturen via het Lightning-netwerk.</string>
+    <string name="support_body">Echoes Gallery is gratis, heeft geen advertenties en volgt je niet. Als je het leuk vindt, kun je een paar sats sturen via het Lightning-netwerk.</string>
     <string name="support_button">Doneren met Lightning</string>
     <string name="support_copied">Geen Lightning-wallet gevonden — adres gekopieerd: %1$s</string>
 

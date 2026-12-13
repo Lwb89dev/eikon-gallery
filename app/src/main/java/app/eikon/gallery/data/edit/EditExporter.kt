@@ -118,7 +118,7 @@ class EditExporter @Inject constructor(
         resolver.openFileDescriptor(copy, "rw")?.use { pfd ->
             val target = ExifInterface(pfd.fileDescriptor)
             tags.forEach { (tag, value) -> target.setAttribute(tag, value) }
-            target.setAttribute(ExifInterface.TAG_SOFTWARE, "eikon")
+            target.setAttribute(ExifInterface.TAG_SOFTWARE, "Echoes Gallery")
             target.setAttribute(ExifInterface.TAG_ORIENTATION, ExifInterface.ORIENTATION_NORMAL.toString())
             target.setAttribute(ExifInterface.TAG_PIXEL_X_DIMENSION, width.toString())
             target.setAttribute(ExifInterface.TAG_PIXEL_Y_DIMENSION, height.toString())

@@ -14,7 +14,7 @@
 
     <!-- Permissions -->
     <string name="permission_title">Vaše fotky zůstávají v zařízení</string>
-    <string name="permission_body">eikon potřebuje přístup k vašim fotkám a videím, aby je mohl zobrazit. Zůstávají ve vašem zařízení: nic se nenahrává, pokud si nenastavíte zálohu na vlastní server.</string>
+    <string name="permission_body">Echoes Gallery potřebuje přístup k vašim fotkám a videím, aby je mohl zobrazit. Zůstávají ve vašem zařízení: nic se nenahrává, pokud si nenastavíte zálohu na vlastní server.</string>
     <string name="permission_grant">Povolit přístup</string>
     <string name="permission_denied">Přístup byl odepřen. Můžete ho povolit v nastavení systému.</string>
     <string name="permission_open_settings">Otevřít nastavení</string>
@@ -127,11 +127,11 @@
     <string name="theme_light">Světlý</string>
     <string name="theme_dark">Tmavý</string>
     <string name="settings_privacy">Soukromí</string>
-    <string name="settings_privacy_body">eikon pracuje ve vašem zařízení. Nemá účet ani analytiku a jeho data jsou vyloučena ze záloh Androidu.\n\nVaše fotky se nikdy nekopírují: eikon si vede místní index s údaji o souborech (název, datum, velikost, složka), aby se knihovna otevřela okamžitě. Smazáním aplikace se smaže i index.</string>
+    <string name="settings_privacy_body">Echoes Gallery pracuje ve vašem zařízení. Nemá účet ani analytiku a jeho data jsou vyloučena ze záloh Androidu.\n\nVaše fotky se nikdy nekopírují: Echoes Gallery si vede místní index s údaji o souborech (název, datum, velikost, složka), aby se knihovna otevřela okamžitě. Smazáním aplikace se smaže i index.</string>
     <string name="settings_storage_encrypted">Databáze knihovny (index, alba, úpravy, popisky a to, co našla analýza) je v tomto telefonu šifrována pomocí AES-256. Její klíč uchovává Android Keystore.</string>
-    <string name="settings_storage_not_encrypted">Databázi knihovny se nepodařilo zašifrovat (%1$s), takže je stále uložena nešifrovaně. eikon to zkusí znovu při každém spuštění.</string>
+    <string name="settings_storage_not_encrypted">Databázi knihovny se nepodařilo zašifrovat (%1$s), takže je stále uložena nešifrovaně. Echoes Gallery to zkusí znovu při každém spuštění.</string>
     <string name="settings_storage_reset_title">Databáze knihovny založena znovu</string>
-    <string name="settings_storage_reset">Klíč, který chránil databázi knihovny, se ztratil, proto musel eikon založit novou. Alba, úpravy, popisky a jména, která jste přidali, jsou pryč. Vaše fotky zůstaly nedotčeny a analýza proběhne znovu.</string>
+    <string name="settings_storage_reset">Klíč, který chránil databázi knihovny, se ztratil, proto musel Echoes Gallery založit novou. Alba, úpravy, popisky a jména, která jste přidali, jsou pryč. Vaše fotky zůstaly nedotčeny a analýza proběhne znovu.</string>
     <string name="settings_storage_reset_ok">Rozumím</string>
     <string name="settings_about">O aplikaci</string>
     <string name="settings_licenses">Open-source licence</string>
@@ -256,7 +256,7 @@
     <string name="setting_lock_hidden">Vyžadovat ověření pro „Skryté“</string>
     <string name="setting_lock_trash">Vyžadovat ověření pro „Nedávno smazané“</string>
     <string name="setting_show_hidden">Zobrazovat „Skryté“ v Kolekcích</string>
-    <string name="setting_secure_screens">Skrýt eikon v posledních aplikacích a blokovat snímky obrazovky</string>
+    <string name="setting_secure_screens">Skrýt Echoes Gallery v posledních aplikacích a blokovat snímky obrazovky</string>
     <string name="settings_security_body">Skryté položky se nezobrazují v knihovně, v kolekcích ani ve vyhledávání a otevření „Skryté“ vyžaduje otisk prstu, obličej nebo zámek obrazovky. Samotné soubory nejsou šifrovány a zůstávají v běžném úložišti telefonu, kde je mohou nadále vidět jiné aplikace s přístupem k fotkám.</string>
 
     <!-- Search -->
@@ -286,7 +286,7 @@
     <string name="setting_analyze_places">Hledat fotky podle místa</string>
     <string name="setting_analyze_semantic">Hledat fotky podle toho, co zobrazují</string>
     <string name="setting_analyze_people">Hledat lidi na fotkách</string>
-    <string name="setting_analyze_people_note">Obličeje se hledají a porovnávají jen v tomto telefonu. Nic o obličeji ho nikdy neopustí a eikon se nikdy nepokouší nikoho rozpoznat: jen seskupuje obličeje, které si jsou podobné, a skupiny pojmenováváte vy.</string>
+    <string name="setting_analyze_people_note">Obličeje se hledají a porovnávají jen v tomto telefonu. Nic o obličeji ho nikdy neopustí a Echoes Gallery se nikdy nepokouší nikoho rozpoznat: jen seskupuje obličeje, které si jsou podobné, a skupiny pojmenováváte vy.</string>
     <string name="setting_analyze_duplicates">Hledat duplicitní fotky</string>
     <string name="setting_analyze_text">Hledat text ve fotkách</string>
     <string name="analysis_location_permission">Android skrývá před aplikacemi, kde byly fotky pořízeny, dokud to nepovolíte.</string>
@@ -318,7 +318,7 @@
     <string name="person_remove_from_people">Není to obličej</string>
     <string name="people_show_hidden">Zobrazit skryté osoby (%1$d)</string>
     <string name="people_hide_hidden">Skrýt skryté osoby</string>
-    <string name="people_empty_off">Lidé jsou vypnuti. Zapněte „Hledat lidi na fotkách“ v Nastavení, Analýza, a eikon seskupí nalezené obličeje. Vše zůstane v tomto telefonu.</string>
+    <string name="people_empty_off">Lidé jsou vypnuti. Zapněte „Hledat lidi na fotkách“ v Nastavení, Analýza, a Echoes Gallery seskupí nalezené obličeje. Vše zůstane v tomto telefonu.</string>
     <string name="people_empty_working">Zatím nebyly nalezeny žádné obličeje (analyzováno %1$d %% vašich fotek). Analýza běží na pozadí při nabíjení.</string>
     <string name="people_empty_done">Na vašich fotkách nebyly nalezeny žádné obličeje.</string>
     <string name="people_go_settings">Otevřít nastavení</string>
@@ -360,9 +360,9 @@
     <string name="collection_places">Místa</string>
     <string name="places_map_note">Jen obrysy zemí a názvy větších měst: nestahují se žádné obrázky map a žádná poloha nikdy neopustí telefon. Přiblížíte ji stažením prstů nebo dvojitým klepnutím, klepnutím na značku zobrazíte její fotky.</string>
     <string name="places_map_description">Mapa míst, kde byly vaše fotky pořízeny, se značkami pro skupiny fotek</string>
-    <string name="places_empty_off">Místa jsou vypnuta. Zapněte „Hledat fotky podle místa“ v Nastavení, Analýza, a eikon offline určí, kde byly vaše fotky pořízeny, z jejich dat GPS.</string>
+    <string name="places_empty_off">Místa jsou vypnuta. Zapněte „Hledat fotky podle místa“ v Nastavení, Analýza, a Echoes Gallery offline určí, kde byly vaše fotky pořízeny, z jejich dat GPS.</string>
     <string name="places_empty_working">Zatím nebyla nalezena žádná místa (analyzováno %1$d %% vašich fotek). Analýza běží na pozadí při nabíjení.</string>
-    <string name="places_empty_done">Žádná z vašich fotek nemá polohu, nebo eikon možná nesmí číst polohu fotek (Nastavení, Analýza).</string>
+    <string name="places_empty_done">Žádná z vašich fotek nemá polohu, nebo Echoes Gallery možná nesmí číst polohu fotek (Nastavení, Analýza).</string>
     <string name="section_places">Místa a cesty</string>
 
     <!-- Trips -->
@@ -377,7 +377,7 @@
         <item quantity="many">%d dne</item>
         <item quantity="other">%d dní</item>
     </plurals>
-    <string name="trips_empty">Nebyly nalezeny žádné cesty. Cesta je řada dní, s alespoň 10 fotkami, strávených nejméně 100 km od místa, kde pořizujete většinu fotek. K tomu eikon potřebuje polohy fotek: zapněte „Hledat fotky podle místa“ v Nastavení, Analýza.</string>
+    <string name="trips_empty">Nebyly nalezeny žádné cesty. Cesta je řada dní, s alespoň 10 fotkami, strávených nejméně 100 km od místa, kde pořizujete většinu fotek. K tomu Echoes Gallery potřebuje polohy fotek: zapněte „Hledat fotky podle místa“ v Nastavení, Analýza.</string>
 
     <!-- Duplicates and similar shots -->
     <string name="section_cleanup">Úklid</string>
@@ -385,7 +385,7 @@
     <string name="collection_similar">Podobné snímky</string>
     <string name="duplicates_title">Duplicity</string>
     <string name="similar_title">Podobné snímky</string>
-    <string name="duplicates_note">eikon je pouze najde. Nic se neodstraní, dokud to nepotvrdíte v dialogu samotného Androidu, a odstraněné fotky jdou do „Nedávno smazané“, kde je můžete obnovit. U kopií fotky, kterou jste přidali do alb: kopie, kterou ponecháte, se přidá do těchto alb.</string>
+    <string name="duplicates_note">Echoes Gallery je pouze najde. Nic se neodstraní, dokud to nepotvrdíte v dialogu samotného Androidu, a odstraněné fotky jdou do „Nedávno smazané“, kde je můžete obnovit. U kopií fotky, kterou jste přidali do alb: kopie, kterou ponecháte, se přidá do těchto alb.</string>
     <plurals name="duplicate_exact">
         <item quantity="one">%d shodný soubor</item>
         <item quantity="few">%d shodné soubory</item>
@@ -421,7 +421,7 @@
     <string name="duplicate_marked">K přesunutí</string>
     <string name="duplicate_dismiss">Nejsou to duplicity</string>
     <string name="similar_dismiss">Nejsou si podobné</string>
-    <string name="duplicates_empty_off">Duplicity jsou vypnuty. Zapněte „Hledat duplicitní fotky“ v Nastavení, Analýza. eikon vytváří otisky vašich fotek jen v tomto telefonu, bez jakéhokoli modelu.</string>
+    <string name="duplicates_empty_off">Duplicity jsou vypnuty. Zapněte „Hledat duplicitní fotky“ v Nastavení, Analýza. Echoes Gallery vytváří otisky vašich fotek jen v tomto telefonu, bez jakéhokoli modelu.</string>
     <string name="similar_empty_off">Podobné snímky potřebují „Hledat fotky podle toho, co zobrazují“ v Nastavení, Analýza: porovnávají, co každá fotka zobrazuje, u fotek pořízených s odstupem do dvou minut.</string>
     <string name="duplicates_empty_working">Zatím nic nenalezeno (analyzováno %1$d %%). Analýza běží na pozadí při nabíjení.</string>
     <string name="duplicates_empty_done">Nebyly nalezeny žádné duplicity.</string>
@@ -450,7 +450,7 @@
     <string name="memory_replay">Přehrát znovu</string>
     <string name="memory_reset">Vrátit zpět mé volby</string>
     <string name="memory_done">Hotovo. Své volby můžete vrátit zpět v nabídce Vzpomínek.</string>
-    <string name="memories_empty">Zatím žádné vzpomínky. eikon je vytváří z dat, cest, ročních období a lidí, které jste pojmenovali: „V tento den“, „Před rokem“, cesty a víkendy mimo domov, roční období, někdo v určitém roce. Cesty a víkendy potřebují Místa, lidé potřebují Lidi (Nastavení, Analýza). Nic neopustí telefon.</string>
+    <string name="memories_empty">Zatím žádné vzpomínky. Echoes Gallery je vytváří z dat, cest, ročních období a lidí, které jste pojmenovali: „V tento den“, „Před rokem“, cesty a víkendy mimo domov, roční období, někdo v určitém roce. Cesty a víkendy potřebují Místa, lidé potřebují Lidi (Nastavení, Analýza). Nic neopustí telefon.</string>
     <string name="memories_note">Vytvořeno z dat, míst a pojmenovaných lidí podle jednoduchých pravidel; není tu žádná hudba a fotky se vybírají podle oblíbených, velikosti a obličejů, ne podle toho, jak dobře vypadají.</string>
     <string name="memory_no_photos">Tato vzpomínka už nemá žádné fotky k zobrazení.</string>
 
@@ -554,7 +554,7 @@
     <string name="caption_edit">Upravit popisek</string>
     <string name="caption_title">Popisek</string>
     <string name="caption_hint">Pár slov o této fotce</string>
-    <string name="caption_note">Uchováno jen v eikonu; soubor fotky se nemění. Hledání ho najde.</string>
+    <string name="caption_note">Uchováno jen v Echoes Gallery; soubor fotky se nemění. Hledání ho najde.</string>
     <string name="date_change">Změnit datum a čas</string>
     <string name="date_revert">Obnovit původní datum</string>
     <string name="date_time_title">Denní doba</string>
@@ -570,7 +570,7 @@
     <string name="info_map_description">Malá mapa ukazující, kde byla fotka pořízena</string>
     <string name="metadata_done">Hotovo. Fotka teď uvádí toto; originál je zachován, abyste ho mohli obnovit.</string>
     <string name="metadata_not_writable">Tento druh souboru nelze změnit.</string>
-    <string name="metadata_needs_permission">Aby eikon mohl změnit datum nebo polohu fotky, musí umět číst, kde byly fotky pořízeny: bez toho mu Android ukáže kopii bez polohy a uložení by ji smazalo.</string>
+    <string name="metadata_needs_permission">Aby Echoes Gallery mohl změnit datum nebo polohu fotky, musí umět číst, kde byly fotky pořízeny: bez toho mu Android ukáže kopii bez polohy a uložení by ji smazalo.</string>
     <string name="metadata_nothing_to_revert">Není co obnovit.</string>
     <string name="metadata_interrupted">Předchozí změna této fotky nebyla dokončena. Její originál je zachován: obnovte ho, než cokoli dalšího změníte.</string>
     <string name="metadata_failed">Změna se nezdařila. Fotka byla vrácena přesně tak, jak byla.</string>
@@ -612,7 +612,7 @@
 
     <!-- Backup to your own server -->
     <string name="backup_title">Záloha na vlastní server</string>
-    <string name="backup_intro">Kopíruje vaše fotky a videa na server, který sami provozujete, přes šifrované spojení. Nic neopustí tento telefon, dokud zálohu nezapnete, vše jde jen na server uvedený níže a eikon na něm nikdy nic nemaže ani nemění. Heslo nebo klíč je uloženo zašifrovaně v Android Keystore.</string>
+    <string name="backup_intro">Kopíruje vaše fotky a videa na server, který sami provozujete, přes šifrované spojení. Nic neopustí tento telefon, dokud zálohu nezapnete, vše jde jen na server uvedený níže a Echoes Gallery na něm nikdy nic nemaže ani nemění. Heslo nebo klíč je uloženo zašifrovaně v Android Keystore.</string>
     <string name="backup_kind_immich">Immich (také to, co instaluje Umbrel)</string>
     <string name="backup_kind_nextcloud">Nextcloud nebo jakýkoli server WebDAV</string>
     <string name="backup_address">Adresa serveru (https://…)</string>
@@ -671,34 +671,34 @@
     <string name="backup_retry_refused">Zkusit znovu odmítnuté</string>
 
     <!-- Network consent -->
-    <string name="network_allow">Povolit eikonu používat internet</string>
-    <string name="network_allow_note">Vypnuto, dokud to nezapnete. eikon používá síť jen ke kopírování vašich fotek na server níže, a to až poté, co nějaký nastavíte a zapnete zálohování. Když je toto vypnuto, nic se nemůže nikam připojit.</string>
-    <string name="settings_privacy_network">eikon může jít online jen kvůli jedné věci: volitelné záloze vašich fotek na server, který sami provozujete. Ta je vypnutá, dokud ji nepovolíte (Nastavení, Záloha) a nenastavíte server. Žádná analytika, žádné reklamy, žádné účty, žádné služby Googlu a žádný náš cloud: žádný neexistuje.</string>
+    <string name="network_allow">Povolit Echoes Gallery používat internet</string>
+    <string name="network_allow_note">Vypnuto, dokud to nezapnete. Echoes Gallery používá síť jen ke kopírování vašich fotek na server níže, a to až poté, co nějaký nastavíte a zapnete zálohování. Když je toto vypnuto, nic se nemůže nikam připojit.</string>
+    <string name="settings_privacy_network">Echoes Gallery může jít online jen kvůli jedné věci: volitelné záloze vašich fotek na server, který sami provozujete. Ta je vypnutá, dokud ji nepovolíte (Nastavení, Záloha) a nenastavíte server. Žádná analytika, žádné reklamy, žádné účty, žádné služby Googlu a žádný náš cloud: žádný neexistuje.</string>
 
     <!-- First-run screens -->
     <string name="onboarding_intro_title">Vaše fotky, ve vašem telefonu</string>
-    <string name="onboarding_intro_body">eikon je galerie fotek a videí pro Android. Zobrazuje obrázky, které váš telefon už uchovává, najde je podle data, místa, lidí nebo toho, co zobrazují, a upravuje je, aniž by se kdy dotkl originálů.</string>
+    <string name="onboarding_intro_body">Echoes Gallery je galerie fotek a videí pro Android. Zobrazuje obrázky, které váš telefon už uchovává, najde je podle data, místa, lidí nebo toho, co zobrazují, a upravuje je, aniž by se kdy dotkl originálů.</string>
     <string name="onboarding_point_local">Vše zůstává v tomto zařízení. Žádný účet, žádná analytika, žádné reklamy.</string>
     <string name="onboarding_point_independent">Nespoléhá na nic mimo váš telefon: žádné služby Googlu, žádný cloud, žádné servery třetích stran.</string>
     <string name="onboarding_point_yours">Pokud chcete zálohu, jde jen na server, který sami provozujete, a jen pokud ji nastavíte.</string>
     <string name="onboarding_next">Další</string>
     <string name="onboarding_start">Začít</string>
     <string name="onboarding_page">Strana %1$d z %2$d</string>
-    <string name="onboarding_permissions_title">O co eikon žádá a proč</string>
+    <string name="onboarding_permissions_title">O co Echoes Gallery žádá a proč</string>
     <string name="onboarding_permissions_intro">Potřebné je jen první. Kterékoli z nich můžete později změnit v Nastavení nebo v nastavení telefonu.</string>
     <string name="onboarding_perm_media_title">Fotky a videa</string>
-    <string name="onboarding_perm_media_body">Aby eikon mohl zobrazit vaši knihovnu. Čte soubory tam, kde je Android už uchovává, a nekopíruje je nikam. Pokud chcete, můžete povolit jen některé fotky.</string>
+    <string name="onboarding_perm_media_body">Aby Echoes Gallery mohl zobrazit vaši knihovnu. Čte soubory tam, kde je Android už uchovává, a nekopíruje je nikam. Pokud chcete, můžete povolit jen některé fotky.</string>
     <string name="onboarding_perm_location_title">Poloha fotek (volitelné)</string>
-    <string name="onboarding_perm_location_body">Android skrývá před aplikacemi, kde byla fotka pořízena, pokud to nepovolíte. eikon to používá k zobrazení místa fotky na offline mapě a k vyhledávání podle místa. Místa se určují v telefonu: žádná poloha se nikdy nikam neodesílá.</string>
+    <string name="onboarding_perm_location_body">Android skrývá před aplikacemi, kde byla fotka pořízena, pokud to nepovolíte. Echoes Gallery to používá k zobrazení místa fotky na offline mapě a k vyhledávání podle místa. Místa se určují v telefonu: žádná poloha se nikdy nikam neodesílá.</string>
     <string name="onboarding_perm_network_title">Internet (volitelné)</string>
-    <string name="onboarding_perm_network_body">Používá se jen k jedné věci: kopírování vašich fotek na server, který sami provozujete (Immich, Nextcloud), pokud to někdy nastavíte. Jinak se eikon k ničemu nepřipojuje. Je to vypnuto, dokud to tady nezapnete, a kdykoli to můžete v Nastavení znovu vypnout.</string>
+    <string name="onboarding_perm_network_body">Používá se jen k jedné věci: kopírování vašich fotek na server, který sami provozujete (Immich, Nextcloud), pokud to někdy nastavíte. Jinak se Echoes Gallery k ničemu nepřipojuje. Je to vypnuto, dokud to tady nezapnete, a kdykoli to můžete v Nastavení znovu vypnout.</string>
     <string name="onboarding_allow">Povolit</string>
     <string name="onboarding_allowed">Povoleno</string>
     <string name="onboarding_promise">Nic tu nezávisí na ničem mimo váš telefon: žádné služby Googlu, žádné účty, žádná analytika. Vaše fotky zůstávají v tomto zařízení nebo, pokud se tak rozhodnete, jdou na váš vlastní server.</string>
 
     <!-- Support -->
     <string name="support_title">Podpora</string>
-    <string name="support_body">eikon je zdarma, nemá reklamy a nesleduje vás. Pokud se vám líbí, můžete poslat pár satoshi přes síť Lightning.</string>
+    <string name="support_body">Echoes Gallery je zdarma, nemá reklamy a nesleduje vás. Pokud se vám líbí, můžete poslat pár satoshi přes síť Lightning.</string>
     <string name="support_button">Přispět přes Lightning</string>
     <string name="support_copied">Nebyla nalezena žádná peněženka Lightning — adresa zkopírována: %1$s</string>
 
